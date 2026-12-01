@@ -5,6 +5,8 @@ on:
       tekst:
         description: Tekst om in te spreken
         required: true
+permissions:
+  contents: write
 jobs:
   proef:
     runs-on: ubuntu-latest
@@ -17,8 +19,12 @@ jobs:
           AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
           TEKST: ${{ inputs.tekst }}
         run: python3 stemmen/proef.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: proefopname
-          path: proef/
-          retention-days: 7
+      - name: Op een aparte tak zetten (niet in de app)
+        run: |
+          git config user.name "stemmen-bot"
+          git config user.email "stemmen-bot@users.noreply.github.com"
+          git checkout --orphan proefopnames
+          git rm -rq --cached .
+          git add proef
+          git commit -qm "Proefopname"
+          git push -f origin proefopnames
