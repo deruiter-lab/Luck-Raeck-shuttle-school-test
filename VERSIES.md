@@ -10,19 +10,19 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
-| 1.033 | 2 dec 2026 | ✓ |  | Diploma: handtekening niet meer in de app; lege vakken voor speler en trainer om na het printen te ondertekenen |
-| 1.032 | 2 dec 2026 | ✓ |  | Diploma: eigen handtekening zetten (vinger of muis), vakken voor datum, handtekening speler en trainer; bewaren in printkwaliteit (3600 × 2520, A4 liggend 300 dpi) met de echte lettertypes |
-| 1.031 | 2 dec 2026 | ✓ |  | Diploma: twee oranje rozetten met het niveaunummer, 'Niveau N' in het oranje; forehand/backhand Engels uitgesproken |
-| 1.030 | 2 dec 2026 | ✓ |  | Voorleessnelheid: de standaard (werkelijk 1,15×) heet op de schuif 1,0× (schuif 0,6–1,25×) |
-| 1.029 | 2 dec 2026 | ✓ |  | Rondleiding loopt vanzelf door (na de stem, of na leestijd zonder stem); aan het eind kiezen: *Nog een keer* of *Aan de slag!* |
-| 1.028 | 2 dec 2026 | ✓ |  | Standaard voorleessnelheid 1,15× in de hele app; de schuif toont de echte snelheid (0,7–1,45×) |
-| 1.027 | 2 dec 2026 | ✓ |  | Nieuwe standaard voorleessnelheid: wat eerst 1,15 was heet nu 1,0× (schuif 0,6–1,25×); geldt overal, ook in de rondleiding |
-| 1.026 | 2 dec 2026 | ✓ |  | Ingestelde voorleessnelheid geldt nu overal, ook in de rondleiding (Safari zette hem per fragment terug naar 1) |
-| 1.025 | 2 dec 2026 | ✓ |  | Nieuwe versies komen meteen binnen: de app haalt zich langs de browsercache op (die gaf tot 10 minuten de oude versie) en zoekt naar een update zodra je hem weer opent |
-| 1.024 | 2 dec 2026 | ✓ |  | Trainingen: na de animatie staat de situatie klein boven de vraag in plaats van nog eens groot; lijnrechter: 'Rally · dubbelspel' alleen in het label |
-| 1.023 | 2 dec 2026 | ✓ |  | Trainingen: na de animatie leest Maarten alleen nog de vraag, niet opnieuw de hele situatie (luidspreker leest wel alles) |
-| 1.022 | 2 dec 2026 | ✓ |  | Maarten weer op zijn gewone snelheid (1,0); de snelheid blijft zelf in te stellen (0,7–1,4) |
-| 1.021 | 2 dec 2026 | ✓ |  | Vlotter: goed antwoord = kort compliment en vanzelf door (uitleg via *Waarom?*), fout = alleen de foute vragen overdoen, Maarten 15% sneller, tik op een animatie om hem over te slaan |
+| 1.033 | 2 dec 2026 | ✓ | ✓ | Diploma: handtekening niet meer in de app; lege vakken voor speler en trainer om na het printen te ondertekenen |
+| 1.032 | 2 dec 2026 | ✓ | ✓ | Diploma: eigen handtekening zetten (vinger of muis), vakken voor datum, handtekening speler en trainer; bewaren in printkwaliteit (3600 × 2520, A4 liggend 300 dpi) met de echte lettertypes |
+| 1.031 | 2 dec 2026 | ✓ | ✓ | Diploma: twee oranje rozetten met het niveaunummer, 'Niveau N' in het oranje; forehand/backhand Engels uitgesproken |
+| 1.030 | 2 dec 2026 | ✓ | ✓ | Voorleessnelheid: de standaard (werkelijk 1,15×) heet op de schuif 1,0× (schuif 0,6–1,25×) |
+| 1.029 | 2 dec 2026 | ✓ | ✓ | Rondleiding loopt vanzelf door (na de stem, of na leestijd zonder stem); aan het eind kiezen: *Nog een keer* of *Aan de slag!* |
+| 1.028 | 2 dec 2026 | ✓ | ✓ | Standaard voorleessnelheid 1,15× in de hele app; de schuif toont de echte snelheid (0,7–1,45×) |
+| 1.027 | 2 dec 2026 | ✓ | ✓ | Nieuwe standaard voorleessnelheid: wat eerst 1,15 was heet nu 1,0× (schuif 0,6–1,25×); geldt overal, ook in de rondleiding |
+| 1.026 | 2 dec 2026 | ✓ | ✓ | Ingestelde voorleessnelheid geldt nu overal, ook in de rondleiding (Safari zette hem per fragment terug naar 1) |
+| 1.025 | 2 dec 2026 | ✓ | ✓ | Nieuwe versies komen meteen binnen: de app haalt zich langs de browsercache op (die gaf tot 10 minuten de oude versie) en zoekt naar een update zodra je hem weer opent |
+| 1.024 | 2 dec 2026 | ✓ | ✓ | Trainingen: na de animatie staat de situatie klein boven de vraag in plaats van nog eens groot; lijnrechter: 'Rally · dubbelspel' alleen in het label |
+| 1.023 | 2 dec 2026 | ✓ | ✓ | Trainingen: na de animatie leest Maarten alleen nog de vraag, niet opnieuw de hele situatie (luidspreker leest wel alles) |
+| 1.022 | 2 dec 2026 | ✓ | ✓ | Maarten weer op zijn gewone snelheid (1,0); de snelheid blijft zelf in te stellen (0,7–1,4) |
+| 1.021 | 2 dec 2026 | ✓ | ✓ | Vlotter: goed antwoord = kort compliment en vanzelf door (uitleg via *Waarom?*), fout = alleen de foute vragen overdoen, Maarten 15% sneller, tik op een animatie om hem over te slaan |
 | 1.020 | 25 nov 2026 | ✓ | ✓ | Stem: overal Maarten — 25 ontbrekende zinnen opgenomen (o.a. rondleiding, toss, uitleg terugkijken), ontbrekende zinsdelen worden slimmer opgeknipt, voorlezen wacht tot de opnames geladen zijn; hij/zij klopt nu bij tegenstander Mo |
 | 1.019 | 20 nov 2026 | ✓ | ✓ | Lanceringstest ronde 2: telvragen passen na het antwoord ook op iPhone 14 en kleine Android, bij 29 – 29 en 20 – 20 alleen 'het volgende punt beslist' |
 | 1.018 | 20 nov 2026 | ✓ | ✓ | Lanceringstest: duel-instellingen en uitslag passen zonder scrollen, scorebord na antwoord op één regel, '1 punt' i.p.v. '1 punten', net-uitleg niveau 1 preciezer, foutenbak loopt niet vast op oude vragen, training-klok foutvrij bij wegklikken, 15 nieuwe opnames |
