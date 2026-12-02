@@ -10,6 +10,7 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
+| 1.022 | 2 dec 2026 | ✓ |  | Maarten weer op zijn gewone snelheid (1,0); de snelheid blijft zelf in te stellen (0,7–1,4) |
 | 1.021 | 2 dec 2026 | ✓ |  | Vlotter: goed antwoord = kort compliment en vanzelf door (uitleg via *Waarom?*), fout = alleen de foute vragen overdoen, Maarten 15% sneller, tik op een animatie om hem over te slaan |
 | 1.020 | 25 nov 2026 | ✓ | ✓ | Stem: overal Maarten — 25 ontbrekende zinnen opgenomen (o.a. rondleiding, toss, uitleg terugkijken), ontbrekende zinsdelen worden slimmer opgeknipt, voorlezen wacht tot de opnames geladen zijn; hij/zij klopt nu bij tegenstander Mo |
 | 1.019 | 20 nov 2026 | ✓ | ✓ | Lanceringstest ronde 2: telvragen passen na het antwoord ook op iPhone 14 en kleine Android, bij 29 – 29 en 20 – 20 alleen 'het volgende punt beslist' |

@@ -1313,12 +1313,12 @@ const ic=(n,w)=>I[n].replace('<svg',`<svg width="${w||22}" height="${w||22}"`);
 /* =========================================================
    OPSLAG (per apparaat, per speler)
    ========================================================= */
-const APP_VERSION='1.021';
+const APP_VERSION='1.022';
 const IS_TEST=/-test(\/|$)/i.test(location.pathname)||/^test[.-]/i.test(location.hostname);
 const KEY=IS_TEST?'shuttleschool-test-v1':'shuttleschool-v1';
 if(IS_TEST){document.documentElement.classList.add('envtest');try{document.title='TEST · '+document.title;}catch(e){}}
 const TRAINER_CODE='luckraeck';
-let S={profiles:{},current:null,voice:'',rate:1.15,auto:false};
+let S={profiles:{},current:null,voice:'',rate:1,auto:false};
 try{const raw=localStorage.getItem(KEY); if(raw) S=Object.assign(S,JSON.parse(raw));}catch(e){}
 if(!S.cfg2){S.auto=false;S.cfg2=true;}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
@@ -1501,7 +1501,7 @@ function playClips(items,btn,force){
   const done=()=>{clear(); if(btn) btn.classList.remove('on');};
   const next=()=>{ if(id!==playId) return; clear(); if(i>=items.length){done();return;}
     const it=items[i], url=urls[i]; i++; if(it.el) it.el.classList.add('reading');
-    if(url){ player.src=url; player.playbackRate=S.rate||1; try{player.preservesPitch=true;}catch(e){}
+    if(url){ player.src=url; player.playbackRate=S.rate||1; try{player.preservesPitch=true;player.webkitPreservesPitch=true;player.mozPreservesPitch=true;}catch(e){}
       player.onended=()=>{ if(id===playId) next(); }; player.onerror=()=>{ if(id===playId) next(); };
       const pr=player.play(); if(pr&&pr.catch) pr.catch(()=>{ if(id===playId) done(); }); }
     else if(synth){ const v=pickVoice(); const u=new SpeechSynthesisUtterance(spoken(it.t)); u.lang=v?v.lang:'nl-NL'; if(v) u.voice=v; u.rate=S.rate; u.pitch=1;
@@ -2950,7 +2950,7 @@ document.getElementById('home-btn').onclick=()=>nav({view:'home'},'back');
 document.getElementById('hpl').onclick=()=>{ if(cur.view==='settings'){cur.tab='spelers';render();return;} nav({view:'settings',tab:'spelers'}); };
 document.getElementById('set-btn').onclick=()=>{ if(cur.view==='settings'){cur.tab='algemeen';render();return;} nav({view:'settings',tab:'algemeen'}); };
 function migrateRate(){ if(!S.r1){ if(S.rate===0.9) S.rate=1; S.r1=1; try{save();}catch(e){} }
-  /* 1.021: Maarten standaard iets vlotter */ if(!S.r2){ if(!S.rate||S.rate===1) S.rate=1.15; S.r2=1; try{save();}catch(e){} } }
+  /* 1.022: weer de gewone opnamesnelheid; wie zelf iets anders kiest, houdt dat */ if(!S.r3){ if(!S.rate||(S.r2&&S.rate===1.15)) S.rate=1; S.r3=1; try{save();}catch(e){} } }
 let autoNx=null;
 function render(){ clearTimeout(autoNx); migrateRate(); guard=null;
   setPot(); document.body.classList.toggle('bigtext',!!S.big); tabBar();
