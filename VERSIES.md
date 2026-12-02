@@ -10,6 +10,7 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
+| 1.023 | 2 dec 2026 | ✓ |  | Trainingen: na de animatie leest Maarten alleen nog de vraag, niet opnieuw de hele situatie (luidspreker leest wel alles) |
 | 1.022 | 2 dec 2026 | ✓ |  | Maarten weer op zijn gewone snelheid (1,0); de snelheid blijft zelf in te stellen (0,7–1,4) |
 | 1.021 | 2 dec 2026 | ✓ |  | Vlotter: goed antwoord = kort compliment en vanzelf door (uitleg via *Waarom?*), fout = alleen de foute vragen overdoen, Maarten 15% sneller, tik op een animatie om hem over te slaan |
 | 1.020 | 25 nov 2026 | ✓ | ✓ | Stem: overal Maarten — 25 ontbrekende zinnen opgenomen (o.a. rondleiding, toss, uitleg terugkijken), ontbrekende zinsdelen worden slimmer opgeknipt, voorlezen wacht tot de opnames geladen zijn; hij/zij klopt nu bij tegenstander Mo |

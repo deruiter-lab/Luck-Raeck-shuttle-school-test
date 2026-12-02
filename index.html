@@ -1313,7 +1313,7 @@ const ic=(n,w)=>I[n].replace('<svg',`<svg width="${w||22}" height="${w||22}"`);
 /* =========================================================
    OPSLAG (per apparaat, per speler)
    ========================================================= */
-const APP_VERSION='1.022';
+const APP_VERSION='1.023';
 const IS_TEST=/-test(\/|$)/i.test(location.pathname)||/^test[.-]/i.test(location.hostname);
 const KEY=IS_TEST?'shuttleschool-test-v1':'shuttleschool-v1';
 if(IS_TEST){document.documentElement.classList.add('envtest');try{document.title='TEST · '+document.title;}catch(e){}}
@@ -3102,9 +3102,11 @@ function ask(html,o={}){
   const q=$('qrow'); q.hidden=false;
   $('say').innerHTML=`<span class="label">${o.sit||t[0]}</span>${html}`;
   lastSay=plain(html)+(o.read?' '+o.read:'');
+  /* wat al eerder is voorgelezen, hoeft niet nog eens: dan alleen de vraag (de luidspreker leest wel alles) */
+  const autoSay=o.autoSay!=null?plain(o.autoSay)+(o.read?' '+o.read:''):lastSay;
   const hb=$('hb'); hb.hidden=!o.hint; $('hint').hidden=true;
   if(o.hint){ $('hint').innerHTML=`${lucky('hint')}<span>${o.hint}</span>`; hb.onclick=()=>{ const h=$('hint'); h.hidden=!h.hidden; if(!h.hidden&&S.auto) speak(o.hint,hb); }; }
-  if(S.auto) speak(lastSay,$('sp'));
+  if(S.auto) speak(autoSay,$('sp'));
 }
 function clearTaps(){ if($('taps')) $('taps').innerHTML=''; }
 function choose(html,opts,o={}){
@@ -3709,7 +3711,7 @@ async function lijnRound(){
   await tw(fly(c.from,c.p,c.phase==='service'?.6:.9,900));
   restAt(c.p,ang); showLoupe(c.p);
   const v=await timedChoose(`<strong>${phaseTxt}</strong> · ${mode}spel. Is de shuttle in of uit?`,[{v:'in',label:'In'},{v:'uit',label:'Uit'}],
-    {topic:'lijnen',sit:`${phaseTxt} · ${mode}spel`,cols:'two',
+    {topic:'lijnen',sit:`${phaseTxt} · ${mode}spel`,cols:'two',autoSay:'Is de shuttle in of uit?',
      hint:c.phase==='service'?(mode==='enkel'?'Service bij enkelspel: lang en smal. Voorbij de korte serveerlijn, binnen de binnenste zijlijn, tot de buitenste achterlijn.':'Service bij dubbelspel: kort en breed. Voorbij de korte serveerlijn, tot de binnenste achterlijn, tot de buitenste zijlijn.')
        :(mode==='enkel'?'Rally bij enkelspel: binnenste zijlijnen, buitenste achterlijn.':'Rally bij dubbelspel: de hele baan telt.')+' Op de lijn is in.'});
   const ok=(v==='in')===c.isIn;
@@ -3856,7 +3858,7 @@ async function sceneQuestion(c,opts,topic,sitTxt,hint){
   $('ctl').innerHTML=''; $('qrow').hidden=true;
   ask(`${c.txt} <em>Kijk goed…</em>`,{topic,sit:sitTxt}); $('ctl').innerHTML='';
   await playScene(c.k,c.o);
-  const v=await timedChoose(`${c.txt} ${c.q}`,opts,{topic,sit:sitTxt,cols:'three',readOpts:true,hint});
+  const v=await timedChoose(`${c.txt} ${c.q}`,opts,{topic,sit:sitTxt,cols:'three',readOpts:true,hint,autoSay:c.q});
   reveal();
   return v;
 }
