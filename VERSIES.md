@@ -10,6 +10,7 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
+| 1.025 | 2 dec 2026 | ✓ |  | Nieuwe versies komen meteen binnen: de app haalt zich langs de browsercache op (die gaf tot 10 minuten de oude versie) en zoekt naar een update zodra je hem weer opent |
 | 1.024 | 2 dec 2026 | ✓ |  | Trainingen: na de animatie staat de situatie klein boven de vraag in plaats van nog eens groot; lijnrechter: 'Rally · dubbelspel' alleen in het label |
 | 1.023 | 2 dec 2026 | ✓ |  | Trainingen: na de animatie leest Maarten alleen nog de vraag, niet opnieuw de hele situatie (luidspreker leest wel alles) |
 | 1.022 | 2 dec 2026 | ✓ |  | Maarten weer op zijn gewone snelheid (1,0); de snelheid blijft zelf in te stellen (0,7–1,4) |
