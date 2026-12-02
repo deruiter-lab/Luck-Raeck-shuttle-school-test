@@ -10,6 +10,7 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
+| 1.027 | 2 dec 2026 | ✓ |  | Nieuwe standaard voorleessnelheid: wat eerst 1,15 was heet nu 1,0× (schuif 0,6–1,25×); geldt overal, ook in de rondleiding |
 | 1.026 | 2 dec 2026 | ✓ |  | Ingestelde voorleessnelheid geldt nu overal, ook in de rondleiding (Safari zette hem per fragment terug naar 1) |
 | 1.025 | 2 dec 2026 | ✓ |  | Nieuwe versies komen meteen binnen: de app haalt zich langs de browsercache op (die gaf tot 10 minuten de oude versie) en zoekt naar een update zodra je hem weer opent |
 | 1.024 | 2 dec 2026 | ✓ |  | Trainingen: na de animatie staat de situatie klein boven de vraag in plaats van nog eens groot; lijnrechter: 'Rally · dubbelspel' alleen in het label |

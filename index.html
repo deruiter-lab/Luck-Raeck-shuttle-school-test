@@ -1315,12 +1315,14 @@ const ic=(n,w)=>I[n].replace('<svg',`<svg width="${w||22}" height="${w||22}"`);
 /* =========================================================
    OPSLAG (per apparaat, per speler)
    ========================================================= */
-const APP_VERSION='1.026';
+const APP_VERSION='1.027';
 const IS_TEST=/-test(\/|$)/i.test(location.pathname)||/^test[.-]/i.test(location.hostname);
 const KEY=IS_TEST?'shuttleschool-test-v1':'shuttleschool-v1';
 if(IS_TEST){document.documentElement.classList.add('envtest');try{document.title='TEST · '+document.title;}catch(e){}}
 const TRAINER_CODE='luckraeck';
-let S={profiles:{},current:null,voice:'',rate:1,auto:false};
+/* RATE_BASE: wat de schuif '1,0×' noemt, is in werkelijkheid 1,15× zo snel als de opname */
+const RATE_BASE=1.15;
+let S={profiles:{},current:null,voice:'',rate:RATE_BASE,auto:false};
 try{const raw=localStorage.getItem(KEY); if(raw) S=Object.assign(S,JSON.parse(raw));}catch(e){}
 if(!S.cfg2){S.auto=false;S.cfg2=true;}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
@@ -2954,7 +2956,8 @@ document.getElementById('home-btn').onclick=()=>nav({view:'home'},'back');
 document.getElementById('hpl').onclick=()=>{ if(cur.view==='settings'){cur.tab='spelers';render();return;} nav({view:'settings',tab:'spelers'}); };
 document.getElementById('set-btn').onclick=()=>{ if(cur.view==='settings'){cur.tab='algemeen';render();return;} nav({view:'settings',tab:'algemeen'}); };
 function migrateRate(){ if(!S.r1){ if(S.rate===0.9) S.rate=1; S.r1=1; try{save();}catch(e){} }
-  /* 1.022: weer de gewone opnamesnelheid; wie zelf iets anders kiest, houdt dat */ if(!S.r3){ if(!S.rate||(S.r2&&S.rate===1.15)) S.rate=1; S.r3=1; try{save();}catch(e){} } }
+  /* 1.022: weer de gewone opnamesnelheid; wie zelf iets anders kiest, houdt dat */ if(!S.r3){ if(!S.rate||(S.r2&&S.rate===1.15)) S.rate=1; S.r3=1; try{save();}catch(e){} }
+  /* 1.027: nieuwe standaard is 1,15× (de schuif noemt dat 1,0×) */ if(!S.r4){ if(!S.rate||S.rate===1) S.rate=RATE_BASE; S.r4=1; try{save();}catch(e){} } }
 let autoNx=null;
 function render(){ clearTimeout(autoNx); migrateRate(); guard=null;
   setPot(); document.body.classList.toggle('bigtext',!!S.big); tabBar();
@@ -4694,8 +4697,8 @@ function settingsView(){
     <label class="swrow"><span>Grotere letters</span><input type="checkbox" class="swi" id="bg" ${S.big?'checked':''}></label>
     <div class="swrow"><label for="sps" class="swl">Openingsscherm <button type="button" class="linkbtn swlink" id="spv">bekijk</button></label><input type="checkbox" class="swi" id="sps" ${S.nosplash?'':'checked'}></div>
     <div class="vbox"><div class="vb-t"><b>Voorleesstem: Maarten</b><small>Alle uitleg en vragen zijn door hem ingesproken.</small></div><button class="btn go small" id="vmhear" type="button">${I.speaker} Luister</button></div>
-    <label for="rt" class="note">Voorleessnelheid: <span id="rtv">${S.rate.toFixed(2)}</span></label>
-    <input type="range" id="rt" min="0.7" max="1.4" step="0.05" value="${S.rate}">
+    <label for="rt" class="note">Voorleessnelheid: <span id="rtv">${(S.rate/RATE_BASE).toFixed(2)}×</span></label>
+    <input type="range" id="rt" min="0.6" max="1.25" step="0.05" value="${(S.rate/RATE_BASE).toFixed(2)}">
     <details class="vdet" id="vdet" ${S.vopen?'open':''}><summary>Reservestem voor namen en getallen</summary><div class="stack">
     <p class="note">Een paar dingen wisselen steeds, zoals je naam en scores. Die kon Maarten niet vooraf inspreken. Die leest de stem van dit apparaat voor.</p>`+(opts.length?`
     <label for="vs" class="note">Stem van dit apparaat</label>
@@ -4762,7 +4765,7 @@ function settingsView(){
   const vs=document.getElementById('vs'); if(vs) vs.onchange=()=>{S.voice=opts[+vs.value].name;save();speak('Hoi! Zal ik jou de spelregels van badminton uitleggen?',null,opts[+vs.value]);};
   const hb=document.getElementById('hear'); if(hb) hb.onclick=()=>speak('Hoi! Zal ik jou de spelregels van badminton uitleggen? De lijn is in!',hb,opts[+vs.value]);
   const rs=document.getElementById('rescan'); if(rs) rs.onclick=()=>{if(synth){try{synth.cancel();speak(' ');synth.getVoices();}catch(e){}} setTimeout(render,600); setTimeout(render,1800);};
-  const rt=document.getElementById('rt'); if(rt) rt.oninput=()=>{S.rate=+rt.value;document.getElementById('rtv').textContent=S.rate.toFixed(2);save();};
+  const rt=document.getElementById('rt'); if(rt) rt.oninput=()=>{S.rate=Math.round(+rt.value*RATE_BASE*1000)/1000;document.getElementById('rtv').textContent=(+rt.value).toFixed(2)+'×';save();};
   const au=document.getElementById('au'); if(au) au.onchange=e=>{S.auto=e.target.checked;save();};
   const vd=document.getElementById('vdet'); if(vd) vd.ontoggle=()=>{S.vopen=vd.open;save();};
   const av=document.getElementById('allv'); if(av) av.onchange=e=>{S.allv=e.target.checked;save();render();};
