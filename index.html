@@ -1159,6 +1159,9 @@ body.onsplash .tbar{display:none}
 /* na het antwoord is er minder ruimte: het scorebord dan op één regel, zodat beide standen zichtbaar blijven */
 @media (max-height:900px){.qstage.answered .board{grid-template-columns:auto auto 1fr auto auto 1fr;gap:4px 8px;padding:6px 14px;font-size:17px}.qstage.answered .board .sc{font-size:22px;text-align:left}.qstage.answered .board .sv{width:20px;height:20px}.qstage.answered .art:has(.board){flex:none!important;height:auto!important;min-height:0!important}}
 @media (max-height:660px){main{gap:6px;padding-block:8px}.lvhero{padding:10px 14px}.swrow{padding:1px 0}.vdet summary{font-size:15px}.qstage .fb{padding-block:8px}}
+
+/* goed antwoord: de Verder-knop loopt vol en gaat dan vanzelf */
+#nx.autogo{position:relative;overflow:hidden}#nx.autogo::after{content:'';position:absolute;left:0;bottom:0;height:4px;width:100%;background:rgba(255,255,255,.85);transform-origin:left;animation:agfill var(--ag,1300ms) linear forwards}@keyframes agfill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 </style>
 
 <header class="bar"><div class="bar-in">
@@ -1310,12 +1313,12 @@ const ic=(n,w)=>I[n].replace('<svg',`<svg width="${w||22}" height="${w||22}"`);
 /* =========================================================
    OPSLAG (per apparaat, per speler)
    ========================================================= */
-const APP_VERSION='1.020';
+const APP_VERSION='1.021';
 const IS_TEST=/-test(\/|$)/i.test(location.pathname)||/^test[.-]/i.test(location.hostname);
 const KEY=IS_TEST?'shuttleschool-test-v1':'shuttleschool-v1';
 if(IS_TEST){document.documentElement.classList.add('envtest');try{document.title='TEST · '+document.title;}catch(e){}}
 const TRAINER_CODE='luckraeck';
-let S={profiles:{},current:null,voice:'',rate:1,auto:false};
+let S={profiles:{},current:null,voice:'',rate:1.15,auto:false};
 try{const raw=localStorage.getItem(KEY); if(raw) S=Object.assign(S,JSON.parse(raw));}catch(e){}
 if(!S.cfg2){S.auto=false;S.cfg2=true;}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
@@ -1932,8 +1935,8 @@ function proAnim(sv,done){
   timed.forEach(m=>{const a=+m.dataset.at, z=m.dataset.to?+m.dataset.to:1e9; m.style.opacity=e<a?0:e>z?Math.max(0,1-(e-z)/200):Math.min(1,(e-a)/200);});
  };
  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){apply(TOTAL);done();return;}
- const t0=performance.now(); sv.dataset.run=t0;
- (function step(now){ if(sv.dataset.run!=String(t0)) return; const e=Math.max(0,now-t0); apply(Math.min(e,TOTAL)); if(e<TOTAL) requestAnimationFrame(step); else done(); })(t0);
+ const t0=performance.now(); sv.dataset.run=t0; sv.__skip=false;
+ (function step(now){ if(sv.dataset.run!=String(t0)) return; const e=sv.__skip?TOTAL:Math.max(0,now-t0); apply(Math.min(e,TOTAL)); if(e<TOTAL) requestAnimationFrame(step); else done(); })(t0);
 }
 
 /* ---------- alle scènes ---------- */
@@ -2946,8 +2949,10 @@ window.addEventListener('popstate',()=>{
 document.getElementById('home-btn').onclick=()=>nav({view:'home'},'back');
 document.getElementById('hpl').onclick=()=>{ if(cur.view==='settings'){cur.tab='spelers';render();return;} nav({view:'settings',tab:'spelers'}); };
 document.getElementById('set-btn').onclick=()=>{ if(cur.view==='settings'){cur.tab='algemeen';render();return;} nav({view:'settings',tab:'algemeen'}); };
-function migrateRate(){ if(!S.r1){ if(S.rate===0.9) S.rate=1; S.r1=1; try{save();}catch(e){} } }
-function render(){ migrateRate(); guard=null;
+function migrateRate(){ if(!S.r1){ if(S.rate===0.9) S.rate=1; S.r1=1; try{save();}catch(e){} }
+  /* 1.021: Maarten standaard iets vlotter */ if(!S.r2){ if(!S.rate||S.rate===1) S.rate=1.15; S.r2=1; try{save();}catch(e){} } }
+let autoNx=null;
+function render(){ clearTimeout(autoNx); migrateRate(); guard=null;
   setPot(); document.body.classList.toggle('bigtext',!!S.big); tabBar();
   const v=cur.view;
   if(v!=='duel'&&v!=='train') DUEL.stop(); /* wedstrijd of training stopt zodra je het scherm verlaat */
@@ -4270,7 +4275,7 @@ function startQuiz(o){
   const qs=[]; (o.src()||[]).forEach(q0=>{ try{ const q=prep(q0); if(!quizOk(q)) throw 0; q.raw=q0; qs.push(q); }
     catch(e){ if(o.kind==='bak'){ const p=P(); p.bak=p.bak.filter(b=>b.r!==q0); save(); } } });
   if(!qs.length){go({view:'home'});return;}
-  go({view:'quiz',n:o.n,title:o.title,kind:o.kind,li:o.li,gid:o.gid,src:o.src,qs,k:0,good:0,streak:0,earned:0,answered:null,missed:[]});
+  go({view:'quiz',n:o.n,title:o.title,kind:o.kind,li:o.li,gid:o.gid,src:o.src,full:o.full||o.src,retry:!!o.retry,qs,k:0,good:0,streak:0,earned:0,answered:null,missed:[],wrong:[]});
 }
 function quizOk(q){ if(!q||typeof q!=='object') return false; if(q.tap) return typeof q.check==='function'&&!!q.art; if(typeof q.q!=='string'||!q.q.trim()) return false; if(q.t==='vak') return q.a===0||q.a===1; return Array.isArray(q.opts)&&q.opts.length>1&&q.a>=0&&q.a<q.opts.length&&typeof q.why==='string'; }
 function questionText(q){return (q.pre?q.pre+': ':'')+q.q;}
@@ -4309,7 +4314,7 @@ function quizView(){
     ${q.timer&&ans==null?`<div class="timer" aria-hidden="true"><i id="tbar"></i></div>`:''}
     ${q.opts&&!q.tap?`<div class="opts ${cols}">${q.opts.map((o,i)=>`<button class="opt ${q.colored?o.toLowerCase():''} ${ans!=null?(i===q.a?'right':(i===ans?'wrong':'')):''}" data-i="${i}" ${ans!=null||q.land?'disabled':''}>${optLabel(q,o,i)}</button>`).join('')}</div>`:''}
     ${q.t==='ref'&&ans==null?`<p class="note"><b>Fout</b> = punt voor de tegenstander · <b>Let</b> = rally opnieuw · <b>Geen fout</b> = alles is goed</p>`:''}
-    ${ans!=null?`<div class="fb ${ok?'good':'bad'}" role="status">${lucky(ok?'cheer':'oops','lk-fb')}<div class="fbt"><b>${ans===-1?'Te laat!':ok?pick(['Goed zo!','Top!','Helemaal goed!','Knap!']):'Bijna!'}</b> ${q.tap?q.result[1]:q.why}</div><button class="btn go small" id="nx">${c.k===c.qs.length-1?'Klaar':'Verder'} ${I.next}</button></div>`:''}
+    ${ans!=null?`<div class="fb ${ok?'good':'bad'}" role="status">${lucky(ok?'cheer':'oops','lk-fb')}<div class="fbt"><b>${ans===-1?'Te laat!':ok?c.praise:'Bijna!'}</b> ${ok&&!c.why?`<button type="button" class="linkbtn" id="why">Waarom?</button>`:(q.tap?q.result[1]:q.why)}</div><button class="btn go small" id="nx">${c.k===c.qs.length-1?'Klaar':'Verder'} ${I.next}</button></div>`:''}
   </div>`;
   const tsk=document.getElementById('tskip'); if(tsk) tsk.onclick=()=>{hush(); try{stopTimer();}catch(e){} if(c.k===c.qs.length-1) finish(); else {c.k++;c.answered=null;render();}};
   const sp=document.getElementById('sp');
@@ -4342,12 +4347,20 @@ function quizView(){
       const [mx,my]=svgPoint(svg,e);
       q.tapped=[mx,my]; q.result=q.check(mx,my); answer(q.result[0]?1:0,{getBoundingClientRect:()=>({left:e.clientX-10,top:e.clientY-10,width:20,height:20})});
     });}
+    if(!q.tap&&!isVak){const a=document.getElementById('art'); if(a) a.addEventListener('click',e=>{ if(e.target.closest('.replay')) return; skipAnim(); });}
     if(q.land) landAnim(()=>{app.querySelectorAll('.opt').forEach(b=>b.disabled=false); if(q.timer) startTimer(q.timer);});
     else { landAnim(); if(q.timer) startTimer(q.timer); }
   } else {
     if(q.tap) landAnim(); else ensureReplay();
-    document.getElementById('nx').onclick=()=>{ if(c.k===c.qs.length-1) finish(); else {c.k++;c.answered=null;hush();render();} };
-    if(S.auto) speak((ok?'Goed zo! ':ans===-1?'Te laat! ':'Bijna! ')+(q.tap?q.result[1]:q.why),sp);
+    const next=()=>{ clearTimeout(autoNx); if(cur!==c||c.answered==null) return; if(c.k===c.qs.length-1) finish(); else {c.k++;c.answered=null;hush();render();} };
+    document.getElementById('nx').onclick=next;
+    if(ok&&!c.why){
+      /* goed: kort compliment en vanzelf door; wie wil weten waarom, tikt op Waarom? */
+      document.getElementById('why').onclick=()=>{ clearTimeout(autoNx); c.why=true; hush(); render(); };
+      if(S.auto) speak(c.praise,sp);
+      const ms=S.auto?1700:1300, nb=document.getElementById('nx'); nb.classList.add('autogo'); nb.style.setProperty('--ag',ms+'ms');
+      autoNx=setTimeout(next, ms);
+    } else if(S.auto) speak((ok?c.praise+' ':ans===-1?'Te laat! ':'Bijna! ')+(q.tap?q.result[1]:q.why),sp);
   }
 }
 function ensureReplay(){
@@ -4356,8 +4369,10 @@ function ensureReplay(){
   const b=document.createElement('button'); b.className='replay'; b.type='button'; b.setAttribute('aria-label','Animatie opnieuw afspelen'); b.title='Opnieuw afspelen'; b.innerHTML=I.redo;
   b.onclick=e=>{e.stopPropagation(); landAnim();}; a.appendChild(b);
 }
+let ANIM_SKIP=false;
+function skipAnim(){ ANIM_SKIP=true; document.querySelectorAll('#art svg.pro').forEach(sv=>sv.__skip=true); }
 function landAnim(done){
-  done=done||function(){};
+  done=done||function(){}; ANIM_SKIP=false;
   ensureReplay();
   const root=document.getElementById('art'); if(!root){done();return;}
   const pr=root.querySelector('svg.pro'); if(pr){proAnim(pr,done);return;}
@@ -4373,7 +4388,7 @@ function landAnim(done){
     const tx=+g.dataset.tx,ty=+g.dataset.ty,sx=+g.dataset.sx,sy=+g.dataset.sy,a=+g.dataset.a,k0=+g.dataset.k;
     const dist=Math.hypot(tx-sx,ty-sy), D=Math.max(700,Math.min(1400,dist*3.2)), t0=performance.now();
     mk.forEach(m=>m.style.opacity=0);
-    (function step(t){const k=Math.min(1,(t-t0)/D), e=1-Math.pow(1-k,2), lift=Math.sin(Math.PI*k);
+    (function step(t){const k=ANIM_SKIP?1:Math.min(1,(t-t0)/D), e=1-Math.pow(1-k,2), lift=Math.sin(Math.PI*k);
       const x=sx+(tx-sx)*e, y=sy+(ty-sy)*e-lift*Math.min(40,dist*.18);
       sh.setAttribute('transform',`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${a.toFixed(1)}) scale(${(k0*(1+lift*.7)).toFixed(2)}) translate(-16 -22.5)`);
       if(sd){const gy=sy+(ty-sy)*e;sd.setAttribute('cx',x.toFixed(1));sd.setAttribute('cy',gy.toFixed(1));sd.setAttribute('opacity',(.12+.18*(1-lift)).toFixed(2));sd.setAttribute('rx',(k0*10*(1-lift*.4)).toFixed(1));}
@@ -4387,7 +4402,7 @@ function landAnim(done){
     const tr=g.previousElementSibling, SEG=1000, DS=g.dataset.t?g.dataset.t.split(',').map(Number):segs.map(()=>SEG), D=DS.reduce((a,b)=>a+b,0), t0=performance.now();
     const pt=(q,t)=>[(1-t)*(1-t)*q[0]+2*(1-t)*t*q[2]+t*t*q[4],(1-t)*(1-t)*q[1]+2*(1-t)*t*q[3]+t*t*q[5]];
     const ang=(q,t)=>{const dx=2*(1-t)*(q[2]-q[0])+2*t*(q[4]-q[2]), dy=2*(1-t)*(q[3]-q[1])+2*t*(q[5]-q[3]); return Math.atan2(dy,dx)*180/Math.PI-90;};
-    (function step(now){const K=Math.max(0,Math.min(1,(now-t0)/D)); let el=K*D, si=0; while(si<segs.length-1&&el>DS[si]){el-=DS[si];si++;} const t=K>=1?1:Math.min(1,el/DS[si]), q=segs[si];
+    (function step(now){const K=ANIM_SKIP?1:Math.max(0,Math.min(1,(now-t0)/D)); let el=K*D, si=0; while(si<segs.length-1&&el>DS[si]){el-=DS[si];si++;} const t=K>=1?1:Math.min(1,el/DS[si]), q=segs[si];
       const [x,y]=pt(q,t); let a=ang(q,Math.min(t,.999));
       if(er!=null&&si===segs.length-1&&t>.88){let d=((er-a+540)%360)-180; a=a+d*((t-.88)/.12);}
       g.setAttribute('transform',`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${a.toFixed(1)}) scale(1.3) translate(-16 -16)`);
@@ -4401,7 +4416,7 @@ function landAnim(done){
   sws.forEach(g=>{
     const [px,py,a0,a1,a2,th]=g.dataset.p.split(',').map(Number), t0=performance.now(), D=th+500;
     const ez=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
-    (function step(now){const e=now-t0; let a;
+    (function step(now){const e=ANIM_SKIP?D:now-t0; let a;
       if(e<th-380) a=a0; else if(e<th) a=a0+(a1-a0)*ez((e-(th-380))/380); else if(e<th+320) a=a1+(a2-a1)*ez((e-th)/320); else a=a2;
       g.setAttribute('transform',`rotate(${a.toFixed(1)} ${px} ${py})`);
       if(e<D) requestAnimationFrame(step); else fin();
@@ -4410,7 +4425,7 @@ function landAnim(done){
   /* racket dat het net raakt */
   rks.forEach(g=>{
     const [px,py,fx,fy,tx,ty]=g.dataset.p.split(',').map(Number), ln=g.querySelector('line'), el=g.querySelector('ellipse'), t0=performance.now(), D=1100;
-    (function step(now){const k=Math.min(1,(now-t0)/D), e=k<.55?0:Math.min(1,(k-.55)/.3);
+    (function step(now){const k=ANIM_SKIP?1:Math.min(1,(now-t0)/D), e=k<.55?0:Math.min(1,(k-.55)/.3);
       const x=fx+(tx-fx)*e, y=fy+(ty-fy)*e; ln.setAttribute('x2',x.toFixed(1)); ln.setAttribute('y2',y.toFixed(1)); el.setAttribute('cx',x.toFixed(1)); el.setAttribute('cy',y.toFixed(1));
       if(k<1) requestAnimationFrame(step); else fin();
     })(t0);
@@ -4423,9 +4438,9 @@ function startTimer(sec){
 function answer(i,el){
   const c=cur, q=c.qs[c.k]; if(c.answered!=null) return;
   stopTimer();
-  c.answered=i; const ok=q.tap?q.result[0]:i===q.a; if(!c.res) c.res=[]; c.res[c.k]=ok;
+  c.answered=i; const ok=q.tap?q.result[0]:i===q.a; if(!c.res) c.res=[]; c.res[c.k]=ok; c.praise=pick(['Goed zo!','Top!','Helemaal goed!','Knap!']); c.why=false;
   if(ok){c.good++;c.streak++;let gain=1;if(c.streak%3===0){gain++;setTimeout(()=>toast(`${I.shuttle}<span>${c.streak} op rij! <small>+1 extra</small></span>`),250);}c.earned+=gain;award(gain,el);}
-  else {bonk();c.streak=0;c.missed.push({q:questionText(q).replace(/<[^>]+>/g,''),a:q.tap?'':q.opts[q.a],why:q.tap?q.result[1]:q.why});}
+  else {bonk();c.streak=0;(c.wrong=c.wrong||[]).push(q.raw);c.missed.push({q:questionText(q).replace(/<[^>]+>/g,''),a:q.tap?'':q.opts[q.a],why:q.tap?q.result[1]:q.why});}
   if(q.raw&&!q.sim&&!S.testmode){
     if(c.kind==='bak'){const p=P(),k=bakKey(q.raw),it=p.bak.find(b=>b.k===k);
       if(it){ if(ok){it.ok++;it.due=Date.now()+H44; if(it.ok>=2) p.bak=p.bak.filter(b=>b!==it);} else {it.ok=0;it.due=Date.now()+H20;} }}
@@ -4459,13 +4474,13 @@ function award(n,el){
 }
 function finish(){
   const c=cur, p=P(); const perfect=c.good===c.qs.length; let bonus=0;
-  if(S.testmode){go({view:'result',n:c.n,title:c.title,kind:c.kind,li:c.li,gid:c.gid,src:c.src,good:c.good,tot:c.qs.length,earned:0,bonus:0,perfect,missed:c.missed});return;}
+  if(S.testmode){go({view:'result',n:c.n,title:c.title,kind:c.kind,li:c.li,gid:c.gid,src:c.src,full:c.full,retry:c.retry,wrong:c.wrong,good:c.good,tot:c.qs.length,earned:0,bonus:0,perfect,missed:c.missed});return;}
   if(c.kind==='lesson'&&perfect){const id=LEVELS[c.n-1].lessons[c.li].id; if(!p.lessons[id]) bonus=3; p.lessons[id]=true;}
   if(c.kind==='opfris'&&perfect){p.opfris[c.n]=true;}
   if(c.kind==='exam'&&perfect){ if(!p.passed[c.n]){bonus=12;p.passedAt[c.n]=new Date().toISOString().slice(0,10);} p.passed[c.n]=true; }
   if(c.kind==='game') p.best[c.gid]=bestStr(p.best[c.gid],c.good,c.qs.length);
   p.shuttles+=bonus; save();
-  go({view:'result',n:c.n,title:c.title,kind:c.kind,li:c.li,gid:c.gid,src:c.src,good:c.good,tot:c.qs.length,earned:c.earned+bonus,bonus,perfect,missed:c.missed});
+  go({view:'result',n:c.n,title:c.title,kind:c.kind,li:c.li,gid:c.gid,src:c.src,full:c.full,retry:c.retry,wrong:c.wrong,good:c.good,tot:c.qs.length,earned:c.earned+bonus,bonus,perfect,missed:c.missed});
 }
 function bestStr(prev,good,tot){const pg=typeof prev==='string'?parseInt(prev):(prev||0);return Math.max(pg||0,good)+'/'+tot;}
 function celebrate(){
@@ -4486,7 +4501,7 @@ function resultView(){
   if(c.kind==='exam'&&c.perfect) msg=c.n<5?`Foutloos! Je hebt niveau ${c.n} gehaald. Niveau ${c.n+1} is open!`:`Foutloos! Je hebt niveau ${c.n} gehaald en kent het hele reglement. Wat een kampioen!`;
   else if(c.kind==='lesson'&&c.perfect){const l=LEVELS[c.n-1]; msg=c.li<l.lessons.length-1?'Foutloos! De volgende les is open.':'Foutloos! Alle lessen zijn klaar. Nu de eindtoets!';}
   else if(c.kind==='opfris'&&c.perfect) msg='Foutloos! Je weet het nog. Op naar de eerste les.';
-  else if(graded) msg=`${c.good} van de ${c.tot} goed. Om verder te mogen moet alles goed zijn. Bekijk wat er misging en probeer het opnieuw.`;
+  else if(graded) msg=`${c.good} van de ${c.tot} goed. Oefen nu alleen de vragen die fout gingen. Heb je die goed, dan ben je klaar.`;
   else if(c.kind==='bak') msg=c.good===c.tot?'Alles goed! Nog één keer goed, en die vragen zijn uit de foutenbak.':'Goed geoefend. De foute vragen komen later nog eens terug.';
   else msg=c.good===c.tot?'Alles goed! Super gespeeld.':c.good>=c.tot/2?'Goed gespeeld! Nog een potje?':'Goed geprobeerd. Nog een keer?';
   const l=LEVELS[c.n-1];
@@ -4496,6 +4511,7 @@ function resultView(){
     :c.kind==='lesson'&&c.perfect?['toexam','Naar de eindtoets']
     :c.kind==='opfris'&&c.perfect?['firstles','Naar de eerste les']
     :c.kind==='bak'?['home','Terug naar start']
+    :graded&&!c.perfect&&c.wrong&&c.wrong.length?['retry',c.wrong.length===1?'Oefen de foute vraag':`Oefen de ${c.wrong.length} foute vragen`]
     :graded&&!c.perfect?['again','Toets opnieuw']:['again','Nog een keer'];
   app.innerHTML=`
   <div class="resstage">
@@ -4521,7 +4537,8 @@ function resultView(){
     if(rm) cnt.textContent=N; else {let k=0; const step=Math.max(60,Math.min(160,1400/N)); setTimeout(function tick(){ if(!cnt.isConnected) return; k++; cnt.textContent=k; if(k<=12) try{kaching(.25);}catch(e){} if(k<N) setTimeout(tick,step);},900);}}
   const on=(id,fn)=>{const e=document.getElementById(id); if(e) e.onclick=fn;};
   on('lv',()=>go({view:'level',n:c.n,tab:c.kind==='game'?'spel':'les'}));
-  on('again',()=>startQuiz({n:c.n,title:c.title,kind:c.kind,li:c.li,gid:c.gid,src:c.src}));
+  on('again',()=>startQuiz({n:c.n,title:c.title,kind:c.kind,li:c.li,gid:c.gid,src:c.full||c.src}));
+  on('retry',()=>{const w=(c.wrong||[]).slice(); startQuiz({n:c.n,title:c.title,kind:c.kind,li:c.li,gid:c.gid,src:()=>w.slice(),full:c.full||c.src,retry:true});});
   on('home',()=>go({view:'home'}));
   on('uitleg',()=>go({view:'lesson',n:c.n,li:c.li,i:0}));
   on('nextles',()=>go({view:'lesson',n:c.n,li:c.li+1,i:0}));
@@ -4671,7 +4688,7 @@ function settingsView(){
     <div class="swrow"><label for="sps" class="swl">Openingsscherm <button type="button" class="linkbtn swlink" id="spv">bekijk</button></label><input type="checkbox" class="swi" id="sps" ${S.nosplash?'':'checked'}></div>
     <div class="vbox"><div class="vb-t"><b>Voorleesstem: Maarten</b><small>Alle uitleg en vragen zijn door hem ingesproken.</small></div><button class="btn go small" id="vmhear" type="button">${I.speaker} Luister</button></div>
     <label for="rt" class="note">Voorleessnelheid: <span id="rtv">${S.rate.toFixed(2)}</span></label>
-    <input type="range" id="rt" min="0.6" max="1.2" step="0.05" value="${S.rate}">
+    <input type="range" id="rt" min="0.7" max="1.4" step="0.05" value="${S.rate}">
     <details class="vdet" id="vdet" ${S.vopen?'open':''}><summary>Reservestem voor namen en getallen</summary><div class="stack">
     <p class="note">Een paar dingen wisselen steeds, zoals je naam en scores. Die kon Maarten niet vooraf inspreken. Die leest de stem van dit apparaat voor.</p>`+(opts.length?`
     <label for="vs" class="note">Stem van dit apparaat</label>
@@ -4684,7 +4701,7 @@ function settingsView(){
   if(tab==='ouders') body=`
     <h3>Voor ouders</h3>
     <p class="small">Shuttle-school leert de spelregels van badminton, stap voor stap, in 5 niveaus. Op elk niveau komen dezelfde 9 onderwerpen terug, steeds een beetje dieper.</p>
-    <p class="small"><b>Foutloos = verder.</b> Een les gaat pas open als de toets van de vorige les helemaal goed is. Zo blijft niets half hangen. Fout? Dan ziet je kind wat er misging en probeert het opnieuw.</p>
+    <p class="small"><b>Foutloos = verder.</b> Een les gaat pas open als de toets van de vorige les helemaal goed is. Zo blijft niets half hangen. Fout? Dan ziet je kind wat er misging en oefent het alleen de foute vragen opnieuw, tot alles goed is. Een goed antwoord gaat meteen door naar de volgende vraag; met <i>Waarom?</i> komt de uitleg erbij.</p>
     <p class="small"><b>Hulp:</b> met de oranje luidspreker laat je elke tekst voorlezen (of zet automatisch voorlezen aan bij Algemeen), en het gloeilampje geeft een hint zonder het antwoord te verklappen. Foute vragen komen later terug in de foutenbak.</p>
     <p class="small"><b>Als app op je telefoon of tablet:</b> open de Shuttle-school in Safari (iPhone/iPad) of Chrome (Android). Kies <b>Deel › Zet op beginscherm</b> of <b>⋮ › App installeren</b>. Daarna start je de app met het shuttle-icoon, ook zonder internet.</p>
     <p class="small"><b>Gegevens:</b> voortgang, shuttles en een eventuele foto van je kind staan alleen op dit apparaat, per voornaam. Er gaat niets naar de club of naar internet.</p>
