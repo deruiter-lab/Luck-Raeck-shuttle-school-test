@@ -1315,7 +1315,7 @@ const ic=(n,w)=>I[n].replace('<svg',`<svg width="${w||22}" height="${w||22}"`);
 /* =========================================================
    OPSLAG (per apparaat, per speler)
    ========================================================= */
-const APP_VERSION='1.028';
+const APP_VERSION='1.029';
 const IS_TEST=/-test(\/|$)/i.test(location.pathname)||/^test[.-]/i.test(location.hostname);
 const KEY=IS_TEST?'shuttleschool-test-v1':'shuttleschool-v1';
 if(IS_TEST){document.documentElement.classList.add('envtest');try{document.title='TEST · '+document.title;}catch(e){}}
@@ -4637,25 +4637,38 @@ function startTour(){
   steps.push({sel:'#next',t:'Hier leer je de spelregels, les voor les. Tik op de oranje kaart om te beginnen.'});
   steps.push({sel:'#tbar [data-t="mijn"]',t:'Bij elk goed antwoord verdien je shuttles. Hier zie je hoeveel je er hebt.'});
   steps.push({sel:'#tbar [data-t="spel"]',t:'Hier speel je een wedstrijd of doe je een training. Zo vaak als je wilt!'});
+  const first=steps.findIndex(x=>!x.ask);
+  steps.push({fin:true,t:'Dat was het! Wil je het nog een keer zien, of ga je beginnen?'});
   const ov=document.createElement('div'); ov.className='tour'; ov.setAttribute('role','dialog'); ov.setAttribute('aria-modal','true'); ov.setAttribute('aria-label','Rondleiding');
-  document.body.appendChild(ov); let k=0;
-  const end=()=>{P().toured=true;S.autoAsked=true;save();hush();ov.remove();};
-  const show=()=>{ const st=steps[k]; hush(); let spot='', pos='center';
+  document.body.appendChild(ov); let k=0, gen=0;
+  const end=()=>{gen++;P().toured=true;S.autoAsked=true;save();hush();ov.remove();};
+  const show=()=>{ const st=steps[k], my=++gen; hush(); let spot='', pos='center';
     if(st.sel){ const el=document.querySelector(st.sel); if(el){ const r=el.getBoundingClientRect(); const pad=6;
       spot=`<div class="tr-spot" style="left:${r.left-pad}px;top:${r.top-pad}px;width:${r.width+pad*2}px;height:${r.height+pad*2}px"></div>`; pos=r.top>innerHeight/2?'above':'below';
       var top=pos==='below'?r.bottom+18:null, bot=pos==='above'?innerHeight-r.top+18:null; } }
-    const last=k===steps.length-1;
+    const last=!!st.fin, flow=!st.ask&&!st.fin;
     ov.className='tour'+(st.sel?'':' tr-dim');
     ov.innerHTML=`${spot}<div class="tr-b ${pos}" style="${top!=null?`top:${top}px`:''}${bot!=null?`bottom:${bot}px`:''}">${lucky(st.ask?'happy':last?'cheer':'hint','lk-tour')}<div class="tr-c"><p>${esc(st.t)}</p>
       ${st.ask?`<div class="tr-bt"><button class="btn go small" id="tya">${I.speaker} Ja, lees voor</button><button class="btn alt small" id="tno">Nee, ik lees zelf</button></div>`
-      :`<div class="tr-bt"><button class="btn go small" id="tnx">${last?'Aan de slag!':'Volgende'}</button>${last?'':'<button class="linkbtn" id="tsk">Overslaan</button>'}</div>`}
+      :last?`<div class="tr-bt"><button class="btn go small" id="tnx">Aan de slag!</button><button class="btn alt small" id="tag">${I.replay||''} Nog een keer</button></div>`
+      :`<div class="tr-bt"><button class="linkbtn" id="tsk">Overslaan</button></div>`}
       <span class="tr-d">${steps.map((_,j)=>`<i class="${j===k?'on':''}"></i>`).join('')}</span></div></div>`;
     const nx=()=>{k++; if(k>=steps.length) end(); else show();};
     const ya=ov.querySelector('#tya'); if(ya) ya.onclick=()=>{S.auto=true;S.autoAsked=true;save();nx();};
     const no=ov.querySelector('#tno'); if(no) no.onclick=()=>{S.auto=false;S.autoAsked=true;save();nx();};
     const tn=ov.querySelector('#tnx'); if(tn){ tn.onclick=nx; tn.focus(); }
+    const ag=ov.querySelector('#tag'); if(ag) ag.onclick=()=>{k=first;show();};
     const sk=ov.querySelector('#tsk'); if(sk) sk.onclick=end;
-    if(S.auto||st.ask) speak(st.say||st.t);
+    /* de uitleg loopt vanzelf door: na de stem (of na leestijd zonder stem) naar de volgende stap */
+    const mark=document.createElement('i');
+    if(S.auto||st.ask) speak(st.say||st.t,mark);
+    if(flow){
+      if(S.auto){ const t0=Date.now(); let seen=false;
+        const poll=()=>{ if(my!==gen) return; if(mark.classList.contains('on')) seen=true;
+          const el=Date.now()-t0; if((seen&&!mark.classList.contains('on'))||(!seen&&el>4500)||el>20000) setTimeout(()=>{ if(my===gen) nx(); },700); else setTimeout(poll,150); };
+        setTimeout(poll,150); }
+      else setTimeout(()=>{ if(my===gen) nx(); }, Math.max(3500,st.t.split(/\s+/).length*330));
+    }
   };
   show();
 }

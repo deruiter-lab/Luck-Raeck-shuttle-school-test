@@ -10,6 +10,7 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
+| 1.029 | 2 dec 2026 | ✓ |  | Rondleiding loopt vanzelf door (na de stem, of na leestijd zonder stem); aan het eind kiezen: *Nog een keer* of *Aan de slag!* |
 | 1.028 | 2 dec 2026 | ✓ |  | Standaard voorleessnelheid 1,15× in de hele app; de schuif toont de echte snelheid (0,7–1,45×) |
 | 1.027 | 2 dec 2026 | ✓ |  | Nieuwe standaard voorleessnelheid: wat eerst 1,15 was heet nu 1,0× (schuif 0,6–1,25×); geldt overal, ook in de rondleiding |
 | 1.026 | 2 dec 2026 | ✓ |  | Ingestelde voorleessnelheid geldt nu overal, ook in de rondleiding (Safari zette hem per fragment terug naar 1) |
