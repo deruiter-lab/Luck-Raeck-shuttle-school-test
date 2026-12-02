@@ -1,6 +1,12 @@
 """Spreekt ontbrekende teksten in met Azure (Maarten) en zet ze in audio/m2.
-Leest stemmen/nieuw.tsv (hash TAB tekst). Bestaat audio/m2/<hash>.mp3 al, dan wordt die overgeslagen."""
-import json, os, sys, time, subprocess, urllib.request, urllib.error
+Leest stemmen/nieuw.tsv (hash TAB tekst). Bestaat audio/m2/<hash>.mp3 al, dan wordt die overgeslagen,
+behalve als de regel met '!' begint (!hash TAB tekst): dan wordt hij opnieuw ingesproken."""
+import json, os, re, sys, time, subprocess, urllib.request, urllib.error
+# Engelse badmintonwoorden zoals een Nederlandse speler ze uitspreekt
+UITSPRAAK=[(r'\bforehand\b','foorhend'),(r'\bbackhand\b','bekhend')]
+def uitspraak(t):
+    for a,b in UITSPRAAK: t=re.sub(a,b,t,flags=re.I)
+    return t
 from xml.sax.saxutils import escape
 KEY=os.environ.get('AZURE_SPEECH_KEY','').strip(); REG=os.environ.get('AZURE_SPEECH_REGION','westeurope').strip().lower()
 if not KEY: sys.exit('AZURE_SPEECH_KEY ontbreekt (Settings > Secrets and variables > Actions).')
@@ -14,10 +20,12 @@ def kort(pad):
 URL=f'https://{REG}.tts.speech.microsoft.com/cognitiveservices/v1'
 D='audio/m2'; idxf=os.path.join(D,'index.json'); idx=json.load(open(idxf,encoding='utf-8')); have=set(idx['h'])
 rows=[l.rstrip('\r\n').lstrip('﻿').split('\t',1) for l in open('stemmen/nieuw.tsv',encoding='utf-8') if '\t' in l]
-todo=[(h,t) for h,t in rows if not os.path.exists(os.path.join(D,h+'.mp3'))]
+opnieuw={h[1:] for h,t in rows if h.startswith('!')}
+rows=[(h.lstrip('!'),t) for h,t in rows]
+todo=[(h,t) for h,t in rows if h in opnieuw or not os.path.exists(os.path.join(D,h+'.mp3'))]
 print(f'{len(rows)} teksten, {len(todo)} nog in te spreken')
 for n,(h,t) in enumerate(todo,1):
-    say=t.replace(' = ',' is ').replace(' .','.').replace(' ,',',')
+    say=uitspraak(t.replace(' = ',' is ').replace(' .','.').replace(' ,',','))
     ssml=f"<speak version='1.0' xmlns='http://www.w3.org/2001/10/synthesis' xml:lang='nl-NL'><voice name='nl-NL-MaartenNeural'><prosody rate='-6%'>{escape(say)}</prosody></voice></speak>"
     for poging in range(8):
         req=urllib.request.Request(URL,data=ssml.encode('utf-8'),method='POST',headers={'Ocp-Apim-Subscription-Key':KEY,'Content-Type':'application/ssml+xml; charset=utf-8','X-Microsoft-OutputFormat':'audio-24khz-48kbitrate-mono-mp3'})
