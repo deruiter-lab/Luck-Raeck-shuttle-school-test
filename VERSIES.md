@@ -10,6 +10,7 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
+| 1.032 | 2 dec 2026 | ✓ |  | Diploma: eigen handtekening zetten (vinger of muis), vakken voor datum, handtekening speler en trainer; bewaren in printkwaliteit (3600 × 2520, A4 liggend 300 dpi) met de echte lettertypes |
 | 1.031 | 2 dec 2026 | ✓ |  | Diploma: twee oranje rozetten met het niveaunummer, 'Niveau N' in het oranje; forehand/backhand Engels uitgesproken |
 | 1.030 | 2 dec 2026 | ✓ |  | Voorleessnelheid: de standaard (werkelijk 1,15×) heet op de schuif 1,0× (schuif 0,6–1,25×) |
 | 1.029 | 2 dec 2026 | ✓ |  | Rondleiding loopt vanzelf door (na de stem, of na leestijd zonder stem); aan het eind kiezen: *Nog een keer* of *Aan de slag!* |

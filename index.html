@@ -1164,6 +1164,8 @@ body.onsplash .tbar{display:none}
 #nx.autogo{position:relative;overflow:hidden}#nx.autogo::after{content:'';position:absolute;left:0;bottom:0;height:4px;width:100%;background:rgba(255,255,255,.85);transform-origin:left;animation:agfill var(--ag,1300ms) linear forwards}@keyframes agfill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 
 .sitprev{display:block;font-size:.7em;font-weight:600;opacity:.78;line-height:1.3;margin-bottom:2px}
+
+.sigov{position:fixed;inset:0;z-index:60;background:rgba(15,18,60,.55);display:grid;place-items:center;padding:16px}.sigbox{background:var(--surface,#fff);border-radius:22px;padding:18px;width:min(560px,100%);display:flex;flex-direction:column;gap:10px;box-shadow:0 20px 60px rgba(0,0,0,.3)}.sigbox h3{margin:0}.sigbox .note{margin:0}#sigc{width:100%;aspect-ratio:3/1;border-radius:14px;background:linear-gradient(transparent 76%,rgba(255,255,255,.45) 76%,rgba(255,255,255,.45) calc(76% + 2px),transparent calc(76% + 2px)),#2b3bd8;touch-action:none;cursor:crosshair}.sigbt{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
 </style>
 
 <header class="bar"><div class="bar-in">
@@ -1315,7 +1317,7 @@ const ic=(n,w)=>I[n].replace('<svg',`<svg width="${w||22}" height="${w||22}"`);
 /* =========================================================
    OPSLAG (per apparaat, per speler)
    ========================================================= */
-const APP_VERSION='1.031';
+const APP_VERSION='1.032';
 const IS_TEST=/-test(\/|$)/i.test(location.pathname)||/^test[.-]/i.test(location.hostname);
 const KEY=IS_TEST?'shuttleschool-test-v1':'shuttleschool-v1';
 if(IS_TEST){document.documentElement.classList.add('envtest');try{document.title='TEST · '+document.title;}catch(e){}}
@@ -4604,14 +4606,19 @@ function diplomaSVG(n){
     <text y="27" text-anchor="middle" font-family="Fredoka,Trebuchet MS,sans-serif" font-weight="700" font-size="46" fill="#1d1d55">${n}</text></g>`).join('')}
   <text x="300" y="146" text-anchor="middle" font-family="Fredoka,Trebuchet MS,sans-serif" font-weight="700" font-size="44" fill="#ff9a3d" textLength="318" lengthAdjust="spacingAndGlyphs">Shuttle-diploma</text>
   <text x="300" y="172" text-anchor="middle" font-family="Fredoka,Trebuchet MS,sans-serif" font-weight="600" font-size="16" fill="#dbe2ff">spelregels van badminton</text>
-  <text x="300" y="206" text-anchor="middle" font-family="Verdana,sans-serif" font-size="14" fill="#dbe2ff">Dit diploma is voor</text>
+  <text x="300" y="206" text-anchor="middle" font-family="Atkinson Hyperlegible,Verdana,sans-serif" font-size="14" fill="#dbe2ff">Dit diploma is voor</text>
   <text x="300" y="${236+nfs*.35}" text-anchor="middle" font-family="Fredoka,Trebuchet MS,sans-serif" font-weight="700" font-size="${nfs}" fill="#ffffff">${nm}</text>
   <rect x="${300-(l.name.length*5.6+110)}" y="276" width="${(l.name.length*5.6+110)*2}" height="34" rx="17" fill="#ffffff" fill-opacity=".14"/>
   <text x="300" y="298" text-anchor="middle" font-family="Fredoka,Trebuchet MS,sans-serif" font-weight="600" font-size="16" fill="#ffffff"><tspan font-weight="700" fill="#ff9a3d">Niveau ${n}</tspan> · ${esc(l.name)} · foutloos gehaald</text>
-  <g transform="translate(276 318) scale(1.2)">${I.medal.replace(/<\/?svg[^>]*>/g,'')}</g>
-  <text x="56" y="378" font-family="Verdana,sans-serif" font-size="13" fill="#dbe2ff">${ds}</text>
-  <text x="544" y="378" text-anchor="end" font-family="Verdana,sans-serif" font-size="13" fill="#dbe2ff">trainer: ..................</text>
-  <text x="300" y="398" text-anchor="middle" font-family="Verdana,sans-serif" font-size="10" letter-spacing="2" fill="#aab4e8">© BV LUCK RAECK</text>
+  <text x="120" y="364" text-anchor="middle" font-family="Atkinson Hyperlegible,Verdana,sans-serif" font-size="14" fill="#ffffff">${ds}</text>
+  <line x1="56" y1="370" x2="184" y2="370" stroke="#dbe2ff" stroke-opacity=".7" stroke-width="1"/>
+  <text x="120" y="384" text-anchor="middle" font-family="Atkinson Hyperlegible,Verdana,sans-serif" font-size="10" letter-spacing="1" fill="#aab4e8">DATUM</text>
+  ${p.sign?`<image href="${p.sign}" x="226" y="322" width="148" height="46" preserveAspectRatio="xMidYMax meet"/>`:''}
+  <line x1="226" y1="370" x2="374" y2="370" stroke="#dbe2ff" stroke-opacity=".7" stroke-width="1"/>
+  <text x="300" y="384" text-anchor="middle" font-family="Atkinson Hyperlegible,Verdana,sans-serif" font-size="10" letter-spacing="1" fill="#aab4e8">HANDTEKENING ${nm.toUpperCase()}</text>
+  <line x1="416" y1="370" x2="544" y2="370" stroke="#dbe2ff" stroke-opacity=".7" stroke-width="1"/>
+  <text x="480" y="384" text-anchor="middle" font-family="Atkinson Hyperlegible,Verdana,sans-serif" font-size="10" letter-spacing="1" fill="#aab4e8">HANDTEKENING TRAINER</text>
+  <text x="300" y="399" text-anchor="middle" font-family="Atkinson Hyperlegible,Verdana,sans-serif" font-size="9" letter-spacing="2" fill="#aab4e8">© BV LUCK RAECK</text>
   </svg>`;
 }
 function diplomaView(){
@@ -4619,17 +4626,56 @@ function diplomaView(){
   app.innerHTML=`
   <div class="topline"><button class="back" id="bk">${I.back} Terug</button><span class="label">Diploma</span></div>
   <div class="stage"><div class="art">${diplomaSVG(n)}</div></div>
-  <div class="navcol"><button class="btn go" id="save" hidden>Bewaar als afbeelding</button><p class="note" id="dmsg">Laat dit diploma aan je trainer zien. Hij of zij kan het uitreiken.</p></div>`;
+  <div class="navcol"><button class="btn alt" id="sign">${I.pencil} ${P().sign?'Handtekening opnieuw zetten':'Zet je handtekening'}</button><button class="btn go" id="save" hidden>Bewaar als afbeelding</button><p class="note" id="dmsg">Laat dit diploma aan je trainer zien. Hij of zij kan het uitreiken.</p></div>`;
+  document.getElementById('sign').onclick=()=>signPad(()=>render());
   document.getElementById('bk').onclick=()=>{hush();const b=cur.back;cur=b;render();};
   (async()=>{const sv=await getSaver();
     const btn=document.getElementById('save'); if(!btn) return;
     if(!sv){document.getElementById('dmsg').textContent='Laat dit diploma aan je trainer zien, of maak er een schermafbeelding van.';return;}
     btn.hidden=false;
     btn.onclick=async()=>{const m=document.getElementById('dmsg');
-      try{ const blob=await svgToPng(diplomaSVG(n),1200,840);
+      m.textContent='Diploma wordt gemaakt…';
+      try{ /* 3600 × 2520 pixels: scherp genoeg om op A4 liggend te printen (300 dpi) */ const blob=await svgToPng(await withFonts(diplomaSVG(n)),3600,2520);
         await sv(`shuttle-diploma-niveau-${n}-${S.current.replace(/[^\w-]+/g,'_')}.png`,blob); m.textContent='Diploma bewaard.'; }
       catch(e){ m.textContent=e&&e.code==='declined'?'Niet bewaard.':'Bewaren lukt hier niet. Maak een schermafbeelding.'; }};
   })();
+}
+/* lettertypes in de afbeelding stoppen, anders valt een bewaard diploma terug op een standaardletter */
+let FONTCSS=null;
+async function withFonts(svg){
+  try{ if(FONTCSS===null){ FONTCSS='';
+      const css=await (await fetch('https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Atkinson+Hyperlegible:wght@400&display=swap')).text();
+      const blocks=css.match(/@font-face\s*{[^}]*}/g)||[]; const out=[];
+      for(const b of blocks){ if(/unicode-range:[^;]*U\+0000-00FF/i.test(b)===false&&/unicode-range/i.test(b)) continue;
+        const u=(b.match(/url\(([^)]+)\)/)||[])[1]; if(!u) continue; const buf=new Uint8Array(await (await fetch(u.replace(/['"]/g,''))).arrayBuffer());
+        let bin=''; for(let i=0;i<buf.length;i+=8192) bin+=String.fromCharCode.apply(null,buf.subarray(i,i+8192));
+        out.push(b.replace(/url\([^)]+\)/,`url(data:font/woff2;base64,${btoa(bin)})`)); }
+      FONTCSS=out.join('\n'); }
+    if(FONTCSS) return svg.replace(/(<svg[^>]*>)/,`$1<style>${FONTCSS}</style>`); }catch(e){ FONTCSS=''; }
+  return svg; }
+/* handtekening zetten: met je vinger of muis in een vlak tekenen */
+function signPad(after){
+  const ov=document.createElement('div'); ov.className='sigov'; ov.setAttribute('role','dialog'); ov.setAttribute('aria-label','Handtekening zetten');
+  ov.innerHTML=`<div class="sigbox"><h3>Zet je handtekening</h3><p class="note">Schrijf je naam met je vinger in het vak.</p>
+    <canvas id="sigc" width="900" height="300"></canvas>
+    <div class="sigbt"><button class="btn alt small" id="sgw">Wissen</button><button class="btn alt small" id="sgx">Annuleren</button><button class="btn go small" id="sgk" disabled>Klaar</button></div></div>`;
+  document.body.appendChild(ov);
+  const c=ov.querySelector('#sigc'), x=c.getContext('2d'); let draw=false, any=false, last=null;
+  x.lineCap='round'; x.lineJoin='round'; x.lineWidth=7; x.strokeStyle='#ffffff';
+  const pt=e=>{const r=c.getBoundingClientRect();return {x:(e.clientX-r.left)*c.width/r.width,y:(e.clientY-r.top)*c.height/r.height};};
+  c.onpointerdown=e=>{draw=true;last=pt(e);c.setPointerCapture(e.pointerId);x.beginPath();x.arc(last.x,last.y,3.5,0,7);x.fillStyle='#fff';x.fill();any=true;ov.querySelector('#sgk').disabled=false;e.preventDefault();};
+  c.onpointermove=e=>{if(!draw)return;const p=pt(e);x.beginPath();x.moveTo(last.x,last.y);x.lineTo(p.x,p.y);x.stroke();last=p;e.preventDefault();};
+  c.onpointerup=c.onpointercancel=()=>{draw=false;};
+  const close=()=>ov.remove();
+  ov.querySelector('#sgw').onclick=()=>{x.clearRect(0,0,c.width,c.height);any=false;ov.querySelector('#sgk').disabled=true;};
+  ov.querySelector('#sgx').onclick=close;
+  ov.querySelector('#sgk').onclick=()=>{ if(!any) return;
+    /* bijsnijden tot de getekende lijnen */
+    const d=x.getImageData(0,0,c.width,c.height).data; let x0=c.width,y0=c.height,x1=0,y1=0;
+    for(let yy=0;yy<c.height;yy+=2)for(let xx=0;xx<c.width;xx+=2){ if(d[(yy*c.width+xx)*4+3]>20){ if(xx<x0)x0=xx; if(xx>x1)x1=xx; if(yy<y0)y0=yy; if(yy>y1)y1=yy; } }
+    const pad=8; x0=Math.max(0,x0-pad); y0=Math.max(0,y0-pad); x1=Math.min(c.width,x1+pad); y1=Math.min(c.height,y1+pad);
+    const o=document.createElement('canvas'); o.width=x1-x0; o.height=y1-y0; o.getContext('2d').drawImage(c,x0,y0,o.width,o.height,0,0,o.width,o.height);
+    P().sign=o.toDataURL('image/png'); save(); close(); after&&after(); };
 }
 function svgToPng(svg,w,h){return new Promise((res,rej)=>{const img=new Image();const url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}));
   img.onload=()=>{const cv=document.createElement('canvas');cv.width=w;cv.height=h;const x=cv.getContext('2d');x.drawImage(img,0,0,w,h);URL.revokeObjectURL(url);cv.toBlob(b=>b?res(b):rej({code:'bad'}),'image/png');};
@@ -4679,7 +4725,7 @@ function startTour(){
 }
 
 /* bewaarcode: voortgang van één speler als tekst, om over te zetten naar een ander apparaat */
-async function makeSaveCode(nm){ const q=Object.assign({},S.profiles[nm]); delete q.photo; const json=JSON.stringify({v:1,n:nm,p:q});
+async function makeSaveCode(nm){ const q=Object.assign({},S.profiles[nm]); delete q.photo; delete q.sign; const json=JSON.stringify({v:1,n:nm,p:q});
   const b64=u=>{let s='';u.forEach(c=>s+=String.fromCharCode(c));return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');};
   try{ if(typeof CompressionStream!=='undefined'){ const cs=new Blob([json]).stream().pipeThrough(new CompressionStream('deflate-raw')); const buf=new Uint8Array(await new Response(cs).arrayBuffer()); return 'LR2-'+b64(buf); } }catch(e){}
   return 'LR1-'+b64(new TextEncoder().encode(json)); }
