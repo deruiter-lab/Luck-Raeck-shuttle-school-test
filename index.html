@@ -1315,7 +1315,7 @@ const ic=(n,w)=>I[n].replace('<svg',`<svg width="${w||22}" height="${w||22}"`);
 /* =========================================================
    OPSLAG (per apparaat, per speler)
    ========================================================= */
-const APP_VERSION='1.030';
+const APP_VERSION='1.031';
 const IS_TEST=/-test(\/|$)/i.test(location.pathname)||/^test[.-]/i.test(location.hostname);
 const KEY=IS_TEST?'shuttleschool-test-v1':'shuttleschool-v1';
 if(IS_TEST){document.documentElement.classList.add('envtest');try{document.title='TEST · '+document.title;}catch(e){}}
@@ -4597,12 +4597,17 @@ function diplomaSVG(n){
   <rect x="14" y="14" width="572" height="392" rx="14" fill="none" stroke="#ff9a3d" stroke-width="3"/>
   <rect x="24" y="24" width="552" height="372" rx="9" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="6 6"/>
   <image href="${LOGO_W}" x="225" y="34" width="150" height="66" preserveAspectRatio="xMidYMid meet"/>
-  <text x="300" y="146" text-anchor="middle" font-family="Fredoka,Trebuchet MS,sans-serif" font-weight="700" font-size="44" fill="#ff9a3d">Shuttle-diploma</text>
+  ${[84,516].map(cx=>`<g transform="translate(${cx} 88) scale(.86)">
+    <path d="M-26 30 L-34 74 L-18 64 L-8 78 L0 36 Z M26 30 L34 74 L18 64 L8 78 L0 36 Z" fill="#ff9a3d" stroke="#1d1d55" stroke-opacity=".35" stroke-width="1"/>
+    <circle r="47" fill="#ff9a3d"/><circle r="40" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="3 4"/>
+    <text y="-15" text-anchor="middle" font-family="Fredoka,Trebuchet MS,sans-serif" font-weight="700" font-size="12" letter-spacing="1.5" fill="#1d1d55">NIVEAU</text>
+    <text y="27" text-anchor="middle" font-family="Fredoka,Trebuchet MS,sans-serif" font-weight="700" font-size="46" fill="#1d1d55">${n}</text></g>`).join('')}
+  <text x="300" y="146" text-anchor="middle" font-family="Fredoka,Trebuchet MS,sans-serif" font-weight="700" font-size="44" fill="#ff9a3d" textLength="318" lengthAdjust="spacingAndGlyphs">Shuttle-diploma</text>
   <text x="300" y="172" text-anchor="middle" font-family="Fredoka,Trebuchet MS,sans-serif" font-weight="600" font-size="16" fill="#dbe2ff">spelregels van badminton</text>
   <text x="300" y="206" text-anchor="middle" font-family="Verdana,sans-serif" font-size="14" fill="#dbe2ff">Dit diploma is voor</text>
   <text x="300" y="${236+nfs*.35}" text-anchor="middle" font-family="Fredoka,Trebuchet MS,sans-serif" font-weight="700" font-size="${nfs}" fill="#ffffff">${nm}</text>
   <rect x="${300-(l.name.length*5.6+110)}" y="276" width="${(l.name.length*5.6+110)*2}" height="34" rx="17" fill="#ffffff" fill-opacity=".14"/>
-  <text x="300" y="298" text-anchor="middle" font-family="Fredoka,Trebuchet MS,sans-serif" font-weight="600" font-size="16" fill="#ffffff">niveau ${n} · ${esc(l.name)} · foutloos gehaald</text>
+  <text x="300" y="298" text-anchor="middle" font-family="Fredoka,Trebuchet MS,sans-serif" font-weight="600" font-size="16" fill="#ffffff"><tspan font-weight="700" fill="#ff9a3d">Niveau ${n}</tspan> · ${esc(l.name)} · foutloos gehaald</text>
   <g transform="translate(276 318) scale(1.2)">${I.medal.replace(/<\/?svg[^>]*>/g,'')}</g>
   <text x="56" y="378" font-family="Verdana,sans-serif" font-size="13" fill="#dbe2ff">${ds}</text>
   <text x="544" y="378" text-anchor="end" font-family="Verdana,sans-serif" font-size="13" fill="#dbe2ff">trainer: ..................</text>

@@ -10,6 +10,7 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
+| 1.031 | 2 dec 2026 | ✓ |  | Diploma: twee oranje rozetten met het niveaunummer, 'Niveau N' in het oranje; forehand/backhand Engels uitgesproken |
 | 1.030 | 2 dec 2026 | ✓ |  | Voorleessnelheid: de standaard (werkelijk 1,15×) heet op de schuif 1,0× (schuif 0,6–1,25×) |
 | 1.029 | 2 dec 2026 | ✓ |  | Rondleiding loopt vanzelf door (na de stem, of na leestijd zonder stem); aan het eind kiezen: *Nog een keer* of *Aan de slag!* |
 | 1.028 | 2 dec 2026 | ✓ |  | Standaard voorleessnelheid 1,15× in de hele app; de schuif toont de echte snelheid (0,7–1,45×) |
