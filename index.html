@@ -1315,7 +1315,7 @@ const ic=(n,w)=>I[n].replace('<svg',`<svg width="${w||22}" height="${w||22}"`);
 /* =========================================================
    OPSLAG (per apparaat, per speler)
    ========================================================= */
-const APP_VERSION='1.025';
+const APP_VERSION='1.026';
 const IS_TEST=/-test(\/|$)/i.test(location.pathname)||/^test[.-]/i.test(location.hostname);
 const KEY=IS_TEST?'shuttleschool-test-v1':'shuttleschool-v1';
 if(IS_TEST){document.documentElement.classList.add('envtest');try{document.title='TEST · '+document.title;}catch(e){}}
@@ -1503,7 +1503,9 @@ function playClips(items,btn,force){
   const done=()=>{clear(); if(btn) btn.classList.remove('on');};
   const next=()=>{ if(id!==playId) return; clear(); if(i>=items.length){done();return;}
     const it=items[i], url=urls[i]; i++; if(it.el) it.el.classList.add('reading');
-    if(url){ player.src=url; player.playbackRate=S.rate||1; try{player.preservesPitch=true;player.webkitPreservesPitch=true;player.mozPreservesPitch=true;}catch(e){}
+    if(url){ const rt=S.rate||1; /* Safari zet de snelheid bij elk nieuw fragment terug naar 1: daarom ook de standaardsnelheid zetten en bij het starten nog eens */
+      player.defaultPlaybackRate=rt; player.src=url; player.playbackRate=rt; try{player.preservesPitch=true;player.webkitPreservesPitch=true;player.mozPreservesPitch=true;}catch(e){}
+      player.onloadedmetadata=player.onplaying=()=>{ if(player.playbackRate!==rt) player.playbackRate=rt; };
       player.onended=()=>{ if(id===playId) next(); }; player.onerror=()=>{ if(id===playId) next(); };
       const pr=player.play(); if(pr&&pr.catch) pr.catch(()=>{ if(id===playId) done(); }); }
     else if(synth){ const v=pickVoice(); const u=new SpeechSynthesisUtterance(spoken(it.t)); u.lang=v?v.lang:'nl-NL'; if(v) u.voice=v; u.rate=S.rate; u.pitch=1;
