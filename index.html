@@ -1162,6 +1162,8 @@ body.onsplash .tbar{display:none}
 
 /* goed antwoord: de Verder-knop loopt vol en gaat dan vanzelf */
 #nx.autogo{position:relative;overflow:hidden}#nx.autogo::after{content:'';position:absolute;left:0;bottom:0;height:4px;width:100%;background:rgba(255,255,255,.85);transform-origin:left;animation:agfill var(--ag,1300ms) linear forwards}@keyframes agfill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+.sitprev{display:block;font-size:.7em;font-weight:600;opacity:.78;line-height:1.3;margin-bottom:2px}
 </style>
 
 <header class="bar"><div class="bar-in">
@@ -1313,7 +1315,7 @@ const ic=(n,w)=>I[n].replace('<svg',`<svg width="${w||22}" height="${w||22}"`);
 /* =========================================================
    OPSLAG (per apparaat, per speler)
    ========================================================= */
-const APP_VERSION='1.023';
+const APP_VERSION='1.024';
 const IS_TEST=/-test(\/|$)/i.test(location.pathname)||/^test[.-]/i.test(location.hostname);
 const KEY=IS_TEST?'shuttleschool-test-v1':'shuttleschool-v1';
 if(IS_TEST){document.documentElement.classList.add('envtest');try{document.title='TEST · '+document.title;}catch(e){}}
@@ -3704,13 +3706,13 @@ async function lijnRound(){
   kids.push(hitter,{id:'R',x:recvSpot.x,y:recvSpot.y,col:c.p.y<0?ORANJE:BLAUW,label:c.p.y<0?'Oranje':'Blauw'});
   placeKids(kids);
   const phaseTxt=c.phase==='service'?`Service van ${hitter.label}`:'Rally';
-  ask(`<strong>${phaseTxt}</strong> · ${mode}spel. Kijk goed waar de shuttle landt…`,{topic:'lijnen',sit:`${phaseTxt} · ${mode}spel`});
+  ask(`Kijk goed waar de shuttle landt…`,{topic:'lijnen',sit:`${phaseTxt} · ${mode}spel`,autoSay:`${phaseTxt} · ${mode}spel. Kijk goed waar de shuttle landt…`});
   $('ctl').innerHTML='';
   await tw(sleep(500));
   const ang=Math.atan2(c.p.y-c.from.y,c.p.x-c.from.x)*180/Math.PI-90;
   await tw(fly(c.from,c.p,c.phase==='service'?.6:.9,900));
   restAt(c.p,ang); showLoupe(c.p);
-  const v=await timedChoose(`<strong>${phaseTxt}</strong> · ${mode}spel. Is de shuttle in of uit?`,[{v:'in',label:'In'},{v:'uit',label:'Uit'}],
+  const v=await timedChoose(`Is de shuttle in of uit?`,[{v:'in',label:'In'},{v:'uit',label:'Uit'}],
     {topic:'lijnen',sit:`${phaseTxt} · ${mode}spel`,cols:'two',autoSay:'Is de shuttle in of uit?',
      hint:c.phase==='service'?(mode==='enkel'?'Service bij enkelspel: lang en smal. Voorbij de korte serveerlijn, binnen de binnenste zijlijn, tot de buitenste achterlijn.':'Service bij dubbelspel: kort en breed. Voorbij de korte serveerlijn, tot de binnenste achterlijn, tot de buitenste zijlijn.')
        :(mode==='enkel'?'Rally bij enkelspel: binnenste zijlijnen, buitenste achterlijn.':'Rally bij dubbelspel: de hele baan telt.')+' Op de lijn is in.'});
@@ -3858,7 +3860,8 @@ async function sceneQuestion(c,opts,topic,sitTxt,hint){
   $('ctl').innerHTML=''; $('qrow').hidden=true;
   ask(`${c.txt} <em>Kijk goed…</em>`,{topic,sit:sitTxt}); $('ctl').innerHTML='';
   await playScene(c.k,c.o);
-  const v=await timedChoose(`${c.txt} ${c.q}`,opts,{topic,sit:sitTxt,cols:'three',readOpts:true,hint,autoSay:c.q});
+  /* de situatie stond er al: nu klein erboven, de vraag groot */
+  const v=await timedChoose(`<span class="sitprev">${c.txt}</span>${c.q}`,opts,{topic,sit:sitTxt,cols:'three',readOpts:true,hint,autoSay:c.q});
   reveal();
   return v;
 }

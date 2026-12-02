@@ -10,6 +10,7 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
+| 1.024 | 2 dec 2026 | ✓ |  | Trainingen: na de animatie staat de situatie klein boven de vraag in plaats van nog eens groot; lijnrechter: 'Rally · dubbelspel' alleen in het label |
 | 1.023 | 2 dec 2026 | ✓ |  | Trainingen: na de animatie leest Maarten alleen nog de vraag, niet opnieuw de hele situatie (luidspreker leest wel alles) |
 | 1.022 | 2 dec 2026 | ✓ |  | Maarten weer op zijn gewone snelheid (1,0); de snelheid blijft zelf in te stellen (0,7–1,4) |
 | 1.021 | 2 dec 2026 | ✓ |  | Vlotter: goed antwoord = kort compliment en vanzelf door (uitleg via *Waarom?*), fout = alleen de foute vragen overdoen, Maarten 15% sneller, tik op een animatie om hem over te slaan |
