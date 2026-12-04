@@ -10,6 +10,7 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
+| 1.034 | 4 dec 2026 | ✓ |  | Animaties met Pixar-principes: ogen volgen de shuttle en knipperen, diepere aanloop en uitrekken in de sprong, doorzwaai die doorveert, veeg achter een snelle slag, mond open bij een harde slag, schaduw van de shuttle, schok bij een smash, shuttle stuitert na de landing |
 | 1.033 | 2 dec 2026 | ✓ | ✓ | Diploma: handtekening niet meer in de app; lege vakken voor speler en trainer om na het printen te ondertekenen |
 | 1.032 | 2 dec 2026 | ✓ | ✓ | Diploma: eigen handtekening zetten (vinger of muis), vakken voor datum, handtekening speler en trainer; bewaren in printkwaliteit (3600 × 2520, A4 liggend 300 dpi) met de echte lettertypes |
 | 1.031 | 2 dec 2026 | ✓ | ✓ | Diploma: twee oranje rozetten met het niveaunummer, 'Niveau N' in het oranje; forehand/backhand Engels uitgesproken |

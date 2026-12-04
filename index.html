@@ -1316,7 +1316,7 @@ const ic=(n,w)=>I[n].replace('<svg',`<svg width="${w||22}" height="${w||22}"`);
 /* =========================================================
    OPSLAG (per apparaat, per speler)
    ========================================================= */
-const APP_VERSION='1.033';
+const APP_VERSION='1.034';
 const IS_TEST=/-test(\/|$)/i.test(location.pathname)||/^test[.-]/i.test(location.hostname);
 const KEY=IS_TEST?'shuttleschool-test-v1':'shuttleschool-v1';
 if(IS_TEST){document.documentElement.classList.add('envtest');try{document.title='TEST · '+document.title;}catch(e){}}
@@ -1712,7 +1712,7 @@ function prPlayer(id,x,d,c,st){
  <circle cx="2" cy="52" r="11.5" fill="${c.sk}"/>
  ${prHairTop(c)}
  <circle cx="-2.5" cy="53" r="2.2" fill="${c.sk2}"/>
- <circle cx="8" cy="51" r="1.5" fill="${PR_N}"/>${c.glasses?'<rect x="5" y="48.2" width="7" height="5.2" rx="1.3" fill="rgba(255,255,255,.25)" stroke="#111" stroke-width="1.3"/><path d="M5 49.6 L-1.5 48.6" stroke="#111" stroke-width="1.1"/>':''}${c.lady?`<path d="M7.2 49.3 l1.6 -2 M8.8 49.6 l2 -1.5 M9.8 50.4 l2 -.8" stroke="${PR_N}" stroke-width=".8" stroke-linecap="round"/><path d="M6.5 57.3 q2.5 1.8 5 -.3" fill="none" stroke="#e0218a" stroke-width="1.8" stroke-linecap="round"/>`:`<path d="M6.5 57.5 q2.5 1.5 5 -.5" fill="none" stroke="${PR_N}" stroke-width="1.2" stroke-linecap="round"/>`}
+ <ellipse cx="4" cy="46" rx="5" ry="2.6" fill="#fff" opacity=".16"/><circle cx="7.5" cy="56" r="2.1" fill="#ff6f86" opacity=".28"/><g class="eye"><ellipse class="ew" cx="8.2" cy="51" rx="2.5" ry="2.9" fill="#fff"/><circle class="pup" cx="8.6" cy="51.2" r="1.55" fill="${PR_N}"/></g>${c.glasses?'<rect x="5" y="48.2" width="7" height="5.2" rx="1.3" fill="rgba(255,255,255,.25)" stroke="#111" stroke-width="1.3"/><path d="M5 49.6 L-1.5 48.6" stroke="#111" stroke-width="1.1"/>':''}${c.lady?`<path d="M7.2 49.3 l1.6 -2 M8.8 49.6 l2 -1.5 M9.8 50.4 l2 -.8" stroke="${PR_N}" stroke-width=".8" stroke-linecap="round"/><path d="M6.5 57.3 q2.5 1.8 5 -.3" fill="none" stroke="#e0218a" stroke-width="1.8" stroke-linecap="round"/>`:`<path class="mth" d="M6.5 57.5 q2.5 1.5 5 -.5" fill="none" stroke="${PR_N}" stroke-width="1.2" stroke-linecap="round"/>`}<ellipse class="mo" cx="9" cy="57.6" rx="1.6" ry="1.9" fill="#5a1f2a" opacity="0"/>
  <path d="M6 46.8 l4 -.8" stroke="${c.hair}" stroke-width="1.4" stroke-linecap="round"/>
  ${c.bird?prBird(1):''}
  <g class="slotF">${behind?'':arm}</g>
@@ -1757,7 +1757,7 @@ const PR_ST={
 /* voetenwerk per slag: naar voren/achteren (dx), door de knieën (cr), uitvalspas (lu), sprong */
 const PR_MV={serve:{dx:0,cr:1,lu:0},svhigh:{dx:0,cr:0,lu:0},tap:{dx:2,cr:3,lu:3},lob:{dx:9,cr:7,lu:11},net:{dx:12,cr:9,lu:16},drive:{dx:3,cr:4,lu:5},clear:{dx:-8,cr:1,lu:-5},drop:{dx:-8,cr:1,lu:-5},smash:{dx:-5,cr:2,lu:-2,jump:13}};
 const PR_NEUTRAL=[70,45],PR_FREE0=165,PR_SLEEP=[172,178],PR_B0={dx:0,dy:0,cr:0,lu:0};
-const PR_EASE={io:x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2,in:x=>x*x*x,out:x=>1-Math.pow(1-x,2),lin:x=>x};
+const PR_EASE={io:x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2,in:x=>x*x*x,out:x=>1-Math.pow(1-x,2),lin:x=>x,ob:x=>{const c=1.4;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);}};
 function prBlade(p,A,B){B=B||PR_B0;const sc=p.sc||1,lx=6+PR_UA*Math.sin(A[0]*prRad)+PR_FA*Math.sin(A[1]*prRad), ly=76-PR_UA*Math.cos(A[0]*prRad)-PR_FA*Math.cos(A[1]*prRad);return [p.x+p.d*sc*(lx+B.dx),152+sc*(ly+B.cr+B.dy-152)];}
 const prQ=(q,t)=>[(1-t)*(1-t)*q[0]+2*(1-t)*t*q[2]+t*t*q[4],(1-t)*(1-t)*q[1]+2*(1-t)*t*q[3]+t*t*q[5]];
 function prSolveT(a,b,c,x){let lo=0,hi=1;for(let i=0;i<30;i++){const m=(lo+hi)/2;const v=(1-m)**2*a+2*(1-m)*m*b+m*m*c;if((v<x)===(a<c))lo=m;else hi=m;}return (lo+hi)/2;}
@@ -1805,16 +1805,16 @@ function prPlan(spec){
    opt(T-450,S.ready,S.free);
    push(Math.max(T-200,k[k.length-1][0]+1),S.back,S.free);
    push(T,S.hit,S.free,'in');
-   opt(Math.min(T+240,nT-480),S.fol,(S.free+PR_FREE0)/2,'out');
+   opt(Math.min(T+260,nT-480),S.fol,(S.free+PR_FREE0)/2,'ob');   // doorzwaai, schiet iets door en veert terug
    if(nT-T>1500) opt(T+720,idle,p.free0!=null?p.free0:PR_FREE0);
    /* voetenwerk: zodra de tegenstander slaat, door de knieën en naar de shuttle toe */
    const BL=bk[bk.length-1];
    if(idx>0&&Math.max(opp+80,BL[0]+1)<T-520) bopt(Math.max(opp+80,BL[0]+1),{dx:BL[1],cr:BL[3],lu:BL[4]});
    if(idx>0) bopt(Math.min(opp+300,T-520),{dx:BL[1],cr:4,lu:BL[4]});
    if(M.jump){
-    bopt(T-330,{dx:M.dx,cr:7,lu:M.lu});                     // afzetten
+    bopt(T-360,{dx:M.dx,cr:11,lu:M.lu});                    // afzetten: diep door de knieën (aanloop)
     bpush(T,{dx:M.dx,dy:-M.jump,cr:0,lu:M.lu},'out');      // in de lucht raken
-    bopt(Math.min(T+300,nT-500),{dx:M.dx,dy:0,cr:6,lu:M.lu},'in'); // landen
+    bopt(Math.min(T+300,nT-500),{dx:M.dx,dy:0,cr:9,lu:M.lu},'in'); // landen en inveren
    } else {
     bopt(T-300,{dx:M.dx,cr:M.cr,lu:M.lu});
     bpush(T,{dx:M.dx,cr:M.cr,lu:M.lu});
@@ -1871,7 +1871,10 @@ function prShuttle(pl,e){
   if(F[0].pre) return {x:F[0].segs[0][0],y:F[0].segs[0][1],a:F[0].preA||0,v:1};
   return {v:0};}
  if(!F.length){ if(pl.spec.holdStatic){const H=prHand(pl,pl.spec.holdStatic,e); return {x:H[0],y:H[1],a:180,v:1};} return {v:0};}
- let last=F[0]; F.forEach(f=>{if(f.t>=last.t) last=f;}); return prFl(last,1e9);
+ let last=F[0]; F.forEach(f=>{if(f.t>=last.t) last=f;}); const r=prFl(last,1e9);
+ const D=last.durs.reduce((a,b)=>a+b,0), el=e-last.t-D;
+ if(last.endAng!=null&&!last.noPuff&&el>=0&&el<300){ const k=el/300; r.y-=Math.sin(k*Math.PI)*6*(1-k*.4); r.a+=Math.sin(k*Math.PI)*12*(last.endAng>0?-1:1); }
+ return r;
 }
 function prFl(f,el){
  let si=0; while(si<f.segs.length-1&&el>f.durs[si]){el-=f.durs[si];si++;}
@@ -1892,7 +1895,7 @@ let prUid=0;
 function prScene(spec,label){
  const pl=prPlan(spec), u='pr'+(++prUid), st=prState(pl,pl.END+900);
  let g=`<svg class="pro" viewBox="0 0 340 190" width="340" height="190" role="img" aria-label="${label||'Twee spelers spelen badminton'}" data-u="${u}"><g clip-path="url(#${u}c)">`+prHall(u);
- g+=`<g class="trail"></g>`;
+ g+=`<g class="cam"><g class="trail"></g><g class="swoosh"></g><ellipse class="shs" cx="0" cy="157" rx="5" ry="1.4" fill="#0b2a1c" opacity="0"/>`;
  (spec.under||[]).forEach(x=>g+=x);
  const order=Object.keys(pl.P).sort((a,b)=>(pl.P[a].z||0)-(pl.P[b].z||0));
  order.forEach(id=>{const p=pl.P[id];g+=prPlayer(id,p.x,p.d,p.look,st.arms[id]);});
@@ -1907,17 +1910,17 @@ function prScene(spec,label){
    g+=`<g class="hitmark" data-at="${Math.max(0,h.t-280)}" style="opacity:0" aria-hidden="true"><circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="14" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="4.6" stroke-dasharray="4.5 3.2"/><circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="14" fill="none" stroke="#e0262b" stroke-width="2.6" stroke-dasharray="4.5 3.2"><animateTransform attributeName="transform" type="rotate" from="0 ${cx.toFixed(1)} ${cy.toFixed(1)}" to="360 ${cx.toFixed(1)} ${cy.toFixed(1)}" dur="6s" repeatCount="indefinite"/></circle>
    <g transform="translate(${cx.toFixed(1)} ${ty.toFixed(1)})"><rect x="-27" y="-9" width="54" height="15" rx="7.5" fill="#e0262b"/><text y="2.6" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="9.5" fill="#fff">deze slag</text></g></g>`; } }
  if(spec.names!==false) g+=`<text x="${spec.nameB||62}" y="182" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="13" fill="#fff">Blauw</text><text x="${spec.nameO||278}" y="182" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="13" fill="#fff">Oranje</text>`;
- g+='</g></svg>';
+ g+='</g></g></svg>';
  PR_PLANS[u]=pl;
  return g;}
 const PR_PLANS={};
 function proAnim(sv,done){
  done=done||function(){};
  const pl=PR_PLANS[sv.dataset.u]; if(!pl){done();return;}
- const $=s=>sv.querySelector(s), sh=$('.psh'), tr=$('.trail'), hf=$('.hitfx'), pf=$('.puff'), ends=sv.querySelectorAll('.endonly'), timed=sv.querySelectorAll('[data-at]');
- const PLs={}; sv.querySelectorAll('.pl').forEach(g=>{const q=c=>g.querySelector(c);PLs[g.dataset.id]={g,R:q('.armR'),F:q('.armF'),B:q('.armB'),lb:q('.lgB'),lf:q('.lgF'),br:q('.brc'),bk:q('.brk'),tats:[...g.querySelectorAll('.tat')],sB:q('.sokB'),sF:q('.sokF'),lB:q('.lsB'),lF:q('.lsF'),pony:q('.pony'),sf2:q('.shF'),up:q('.up'),sd:q('.pls'),sb:q('.slotB'),sf:q('.slotF')};});
+ const $=s=>sv.querySelector(s), sh=$('.psh'), tr=$('.trail'), sw=$('.swoosh'), shs=$('.shs'), cam=$('.cam'), hf=$('.hitfx'), pf=$('.puff'), ends=sv.querySelectorAll('.endonly'), timed=sv.querySelectorAll('[data-at]');
+ const PLs={}; sv.querySelectorAll('.pl').forEach(g=>{const q=c=>g.querySelector(c);PLs[g.dataset.id]={g,R:q('.armR'),F:q('.armF'),B:q('.armB'),lb:q('.lgB'),lf:q('.lgF'),br:q('.brc'),bk:q('.brk'),tats:[...g.querySelectorAll('.tat')],sB:q('.sokB'),sF:q('.sokF'),lB:q('.lsB'),lF:q('.lsF'),pony:q('.pony'),sf2:q('.shF'),up:q('.up'),sd:q('.pls'),sb:q('.slotB'),sf:q('.slotF'),pup:q('.pup'),ew:q('.ew'),mth:q('.mth'),mo:q('.mo')};});
  const END=pl.END, TOTAL=END+900, hist=[];
- const apply=e=>{const st=prState(pl,e);
+ const apply=e=>{const st=prState(pl,e), stp=prState(pl,Math.max(0,e-45)), fin=e>=TOTAL; let swd='';
   for(const id in st.arms){const [a,b,f,B]=st.arms[id], o=PLs[id], p=pl.P[id]; if(!o) continue;
    o.g.setAttribute('transform',`translate(${(p.x+p.d*B.dx).toFixed(1)} ${B.dy.toFixed(1)}) scale(${p.d} 1)`);
    o.sd.setAttribute('transform',`translate(0 ${(-B.dy).toFixed(1)})`); o.sd.setAttribute('rx',(22+B.dy*.6).toFixed(1));
@@ -1926,10 +1929,30 @@ function proAnim(sv,done){
    if(o.tats.length) o.tats.forEach(t=>{const v=L.tt[+t.dataset.i];t.setAttribute('transform',`translate(${v[0].toFixed(1)} ${v[1].toFixed(1)}) rotate(${v[2].toFixed(1)}) scale(1.3)`);});
    if(o.pony){const va=(a-(o.pa0==null?a:o.pa0)), vy=B.dy-(o.py0==null?B.dy:o.py0); o.pa0=a; o.py0=B.dy;
      o.pv=(o.pv||0)*0.86+(-va*0.9+vy*2.2)*0.5-(o.pr||0)*0.12; o.pr=Math.max(-55,Math.min(40,(o.pr||0)+o.pv)); o.pony.setAttribute('transform',`rotate(${o.pr.toFixed(1)} -8 45)`);}
-   if(o.br){o.br.setAttribute('d',L.br);o.bk.setAttribute('cx',L.kx.toFixed(1));o.bk.setAttribute('cy',L.ky.toFixed(1));} o.sf2.setAttribute('transform',L.ft); o.up.setAttribute('transform',`translate(0 ${B.cr.toFixed(1)})`);
+   if(o.br){o.br.setAttribute('d',L.br);o.bk.setAttribute('cx',L.kx.toFixed(1));o.bk.setAttribute('cy',L.ky.toFixed(1));} o.sf2.setAttribute('transform',L.ft);
+   /* squash and stretch: rek uit in de sprong, iets inzakken bij door de knieën gaan */
+   const vy=(B.dy-stp.arms[id][3].dy)/45, ss=fin?1:Math.max(.9,Math.min(1.09,(B.dy<-.5?1+Math.min(.08,Math.abs(vy)*1.6):1)));
+   o.up.setAttribute('transform',`translate(0 ${B.cr.toFixed(1)})`+(ss!==1?` translate(0 112) scale(${(1/Math.sqrt(ss)).toFixed(3)} ${ss.toFixed(3)}) translate(0 -112)`:''));
+   /* ogen volgen de shuttle en knipperen af en toe */
+   if(o.pup){ const sc=p.sc||1, hx=p.x+p.d*sc*(B.dx+8), hy=152+sc*(51+B.cr+B.dy-152), s0=st.sh;
+     let lx=1, ly=0; if(s0.v){ lx=(s0.x-hx)*p.d; ly=s0.y-hy; const n=Math.hypot(lx,ly)||1; lx/=n; ly/=n; }
+     o.pup.setAttribute('cx',(8.4+lx*1.1).toFixed(2)); o.pup.setAttribute('cy',(51.1+ly*1.2).toFixed(2));
+     const bt=(e+(id.charCodeAt(0)*397))%3300, bl=bt<120?Math.sin(bt/120*Math.PI):0; o.ew.parentNode.setAttribute('transform',bl>0&&!fin?`translate(0 51) scale(1 ${(1-bl*.9).toFixed(2)}) translate(0 -51)`:'');
+     /* mond open van inspanning bij een harde slag */
+     const hh=pl.hits.find(h=>h.who===id&&/smash|clear|drive/.test(h.st)&&Math.abs(e-h.t)<160&&!fin);
+     if(o.mth){o.mth.setAttribute('opacity',hh?0:1); o.mo.setAttribute('opacity',hh?1:0);} }
+   /* snelle slag: een veeg achter het racket */
+   if(!fin){ const pa=stp.arms[id], b0=prBlade(p,[pa[0],pa[1]],pa[3]), b1=prBlade(p,[a,b],B), d=Math.hypot(b1[0]-b0[0],b1[1]-b0[1]);
+     if(d>16){ const pm=prState(pl,Math.max(0,e-22)).arms[id], bm=prBlade(p,[pm[0],pm[1]],pm[3]); swd+=`<path d="M${b0[0].toFixed(1)} ${b0[1].toFixed(1)} Q${bm[0].toFixed(1)} ${bm[1].toFixed(1)} ${b1[0].toFixed(1)} ${b1[1].toFixed(1)}" fill="none" stroke="#fff" stroke-width="${Math.min(9,d/5).toFixed(1)}" stroke-linecap="round" opacity="${Math.min(.5,(d-16)/60+.15).toFixed(2)}"/>`; } }
    o.R.setAttribute('transform',`rotate(${a.toFixed(1)} 6 76)`); o.F.setAttribute('transform',`rotate(${(b-a).toFixed(1)} 6 63)`); o.B.setAttribute('transform',`rotate(${f.toFixed(1)} -6 76)`);
    const bh=prBehind(a,b); if(bh&&o.R.parentNode!==o.sb) o.sb.appendChild(o.R); else if(!bh&&o.R.parentNode!==o.sf) o.sf.appendChild(o.R);}
+  sw.innerHTML=swd;
   const s=st.sh; sh.setAttribute('opacity',s.v?1:0);
+  /* schaduw van de shuttle op de vloer: hoe hoger, hoe kleiner en vager */
+  if(s.v&&s.y<150){ const hgt=Math.max(0,152-s.y); shs.setAttribute('cx',s.x.toFixed(1)); shs.setAttribute('rx',Math.max(2,6-hgt/30).toFixed(1)); shs.setAttribute('opacity',Math.max(0,.28-hgt/500).toFixed(2)); } else shs.setAttribute('opacity',0);
+  /* camera: korte schok bij een smash */
+  const sm=pl.hits.find(h=>h.st==='smash'&&e>=h.t&&e<h.t+150);
+  cam.setAttribute('transform',sm&&!fin?`translate(${(Math.sin(e*.9)*2.2*(1-(e-sm.t)/150)).toFixed(2)} ${(Math.cos(e*.7)*1.6*(1-(e-sm.t)/150)).toFixed(2)})`:'');
   if(s.v) sh.setAttribute('transform',`translate(${s.x.toFixed(1)} ${s.y.toFixed(1)}) rotate(${s.a.toFixed(1)}) translate(-16 -22.5)`);
   const flying=pl.flights.some(f=>e>=f.t&&e<f.t+f.durs.reduce((p,c)=>p+c,0));
   if(flying&&s.v){hist.push([s.x,s.y]); if(hist.length>12) hist.shift();} else if(hist.length) hist.shift();
@@ -1941,6 +1964,7 @@ function proAnim(sv,done){
   ends.forEach(m=>m.style.opacity=e>END?Math.min(1,(e-END)/250):0);
   timed.forEach(m=>{const a=+m.dataset.at, z=m.dataset.to?+m.dataset.to:1e9; m.style.opacity=e<a?0:e>z?Math.max(0,1-(e-z)/200):Math.min(1,(e-a)/200);});
  };
+ sv.__apply=apply;
  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){apply(TOTAL);done();return;}
  const t0=performance.now(); sv.dataset.run=t0; sv.__skip=false;
  (function step(now){ if(sv.dataset.run!=String(t0)) return; const e=sv.__skip?TOTAL:Math.max(0,now-t0); apply(Math.min(e,TOTAL)); if(e<TOTAL) requestAnimationFrame(step); else done(); })(t0);
