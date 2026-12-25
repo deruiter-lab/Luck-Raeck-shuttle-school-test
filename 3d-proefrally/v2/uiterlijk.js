@@ -182,13 +182,55 @@ function maakHaar(g, c, R, M) {
 
 /* ---------- handen ---------- */
 function vinger(B, P, r, k, nagel) { const c = new THREE.CatmullRomCurve3(P), n = 12, Q = [], W = [], N = []; for (let i = 0; i <= n; i++) { const u = i / n; Q.push(c.getPoint(u)); W.push(r * (1 - .22 * u) * (u > .9 ? Math.sqrt(Math.max(.02, 1 - ((u - .9) / .1) ** 2)) : 1) * (1 + .06 * g2(u - .45, .08))); N.push(V(.2, .3, 1)); } B.lok(Q, W, W, N, k, nagel, 0, 10); }
+/* De 'vieze sok'-greep als één vloeiend lichaam: botjes met een huid eromheen (afstandsveld), en vingertoppen die plat tegen de rand drukken. Maten in mm, vingers langs +y, handpalm +x, duimkant +z. */
+let knijpGeo = null;
+function knijpVorm() {
+  if (knijpGeo) return knijpGeo; const cx = KNIJP[0];
+  const bot = L => L.slice(1).map((q, i) => [...L[i], ...q]);
+  /* de buiging is verdeeld: pols, handrug schuin omlaag, knokkels, vingers recht omlaag */
+  const [px, py] = POLS, rest = [[[px, py, 0, 21.6], [px - 9, py + 9, 1, 19]], [[px - 5, py + 7, 9, 15], [-3, 48, 21, 11.8]], [[px - 6, py + 6, 3, 15.5], [-7, 50, 6, 12.2]], [[px - 6, py + 6, -5, 15.5], [-5, 47, -9, 11.8]], [[px - 5, py + 6, -11, 14], [0, 41, -23, 10.2]],
+    [[-7, 50, 6, 11.8], [-8, 62, 7, 10.4], [-3, 75, 7.5, 9.6], [9, 82, 7, 9.2], [21, 77, 6.5, 8.6], [29, 65, 6, 8]], [[-5, 47, -9, 11.4], [-5, 60, -8.5, 9.9], [1, 71, -8.5, 9.2], [12, 76, -9, 8.8], [22, 70, -9.5, 8.2], [28, 58, -10, 7.6]], [[0, 41, -23, 9.8], [-7, 55, -31, 8.4], [-11, 71, -37, 7.6], [-10, 85, -41, 6.7]]].flatMap(bot);
+  const wijs = bot([[-3, 48, 21, 11.6], [-6, 60, 22.5, 10.6], [-3, 74, 23, 9.9], [5, 86, 21.8, 9.2], [13, 95, 20.6, 8.6], [19.2, 102, 20, 8]]), duim = bot([[px - 3, py + 12, 16, 14.5], [46, 36, 28, 12], [48.5, 54, 29.5, 11.2], [47, 71, 26.5, 10.7], [42, 87, 23, 10], [35.6, 102, 20, 9.2]]);
+  const kap = (x, y, z, q) => { const dx = q[4] - q[0], dy = q[5] - q[1], dz = q[6] - q[2], px = x - q[0], py = y - q[1], pz = z - q[2], t = clamp((px * dx + py * dy + pz * dz) / (dx * dx + dy * dy + dz * dz), 0, 1); return Math.hypot(px - dx * t, py - dy * t, pz - dz * t) - q[3] - (q[7] - q[3]) * t; };
+  const zmin = (p, q, k) => { const h = Math.max(k - Math.abs(p - q), 0) / k; return Math.min(p, q) - h * h * k * .25; }, zmax = (p, q, k) => -zmin(-p, -q, k);
+  const veld = (x, y, z) => { const k = 11 - 9.6 * smooth((y - 34) / 20); let d = 1e3, w = 1e3, u = 1e3; for (const q of rest) d = zmin(d, kap(x, y, z, q), k); for (const q of wijs) w = zmin(w, kap(x, y, z, q), .5); for (const q of duim) u = zmin(u, kap(x, y, z, q), .5);
+    if (y > 84) { w = zmax(w, x - (cx - .9), 2.5); u = zmax(u, cx + .9 - x, 2.5); } return zmin(zmin(d, w, k), u, 16 - 15.5 * smooth((y - 40) / 25)); };
+  const o = [-31, -30, -56], st = 2.1, n = [48, 73, 53], I = (i, j, l) => i + n[0] * (j + n[1] * l), F = new Float32Array(n[0] * n[1] * n[2]); for (let l = 0; l < n[2]; l++) for (let j = 0; j < n[1]; j++) for (let i = 0; i < n[0]; i++) F[I(i, j, l)] = veld(o[0] + i * st, o[1] + j * st, o[2] + l * st);
+  const P = [], N = [], X = [], id = new Int32Array(F.length).fill(-1);
+  for (let l = 0; l < n[2] - 1; l++) for (let j = 0; j < n[1] - 1; j++) for (let i = 0; i < n[0] - 1; i++) {
+    let sx = 0, sy = 0, sz = 0, m = 0; const h = (a, b, c) => F[I(i + a, j + b, l + c)], rand = (a, b, c, e, f, g) => { const p = h(a, b, c), q = h(e, f, g); if (p < 0 === q < 0) return; const t = p / (p - q); sx += a + (e - a) * t; sy += b + (f - b) * t; sz += c + (g - c) * t; m++; };
+    for (let a = 0; a < 2; a++) for (let b = 0; b < 2; b++) { rand(0, a, b, 1, a, b); rand(a, 0, b, a, 1, b); rand(a, b, 0, a, b, 1); } if (!m) continue;
+    let x = o[0] + (i + sx / m) * st, y = o[1] + (j + sy / m) * st, z = o[2] + (l + sz / m) * st, e = .4, gx, gy, gz, L; for (let r = 0; r < 2; r++) { gx = veld(x + e, y, z) - veld(x - e, y, z); gy = veld(x, y + e, z) - veld(x, y - e, z); gz = veld(x, y, z + e) - veld(x, y, z - e); L = Math.hypot(gx, gy, gz) || 1; const d = veld(x, y, z); x -= gx / L * d; y -= gy / L * d; z -= gz / L * d; }
+    id[I(i, j, l)] = P.length / 3; P.push(x, y, z); N.push(gx / L, gy / L, gz / L); }
+  const vlak = (a, b, c, d, om) => { if (a < 0 || b < 0 || c < 0 || d < 0) return; om ? X.push(a, b, c, a, c, d) : X.push(a, c, b, a, d, c); };
+  for (let l = 1; l < n[2] - 1; l++) for (let j = 1; j < n[1] - 1; j++) for (let i = 1; i < n[0] - 1; i++) { const p = F[I(i, j, l)] < 0;
+    if (p !== F[I(i + 1, j, l)] < 0) vlak(id[I(i, j - 1, l - 1)], id[I(i, j, l - 1)], id[I(i, j, l)], id[I(i, j - 1, l)], p); if (p !== F[I(i, j + 1, l)] < 0) vlak(id[I(i - 1, j, l - 1)], id[I(i - 1, j, l)], id[I(i, j, l)], id[I(i, j, l - 1)], p); if (p !== F[I(i, j, l + 1)] < 0) vlak(id[I(i - 1, j - 1, l)], id[I(i, j - 1, l)], id[I(i, j, l)], id[I(i - 1, j, l)], p); }
+  return knijpGeo = { P, N, X };
+}
+function knijpHand(c, K) {
+  const { P, N, X } = knijpVorm(), m = .001 * K, p = [], q = [...N], k = [], x = [...X], h = rgb(c.skin), t = mengen(h, rgb(c.blush), .42), nk = mengen(mengen(h, rgb(c.blush), .3), [1, 1, 1], .42), [cx, cy, cz] = KNIJP;
+  for (let i = 0; i < P.length; i += 3) { p.push((P[i] - POLS[0]) * m, (P[i + 1] - POLS[1]) * m, P[i + 2] * m); const top = Math.exp(-((P[i] - cx) ** 2 + (P[i + 1] - cy - 5) ** 2 + (P[i + 2] - cz) ** 2) / 380), kn = .45 * Math.exp(-((P[i] + 12) ** 2 + (P[i + 1] - 74) ** 2 + (P[i + 2] - 23) ** 2) / 70), w = Math.min(1, top + kn); k.push(...[0, 1, 2].map(j => h[j] + (t[j] - h[j]) * w)); }
+  /* nagels op duim en wijsvinger */
+  for (const [nx, ny, nz, ax, ay, az, hk] of [[cx - 14.6, cy + 1.5, cz + .6, 2.1, 7, 5.4, -.62], [cx + 16.4, cy, cz + 1, 2.3, 8, 6.2, .3]]) { const b = p.length / 3, U = 14, W = 18; for (let i = 0; i <= U; i++) for (let j = 0; j <= W; j++) { const a = i / U * PI, f = j / W * PI * 2, ex = Math.sin(a) * Math.cos(f), ey = Math.cos(a), ez = Math.sin(a) * Math.sin(f), c0 = Math.cos(hk), s0 = Math.sin(hk), X0 = ex * ax, Y0 = ey * ay, nX = ex / ax, nY = ey / ay, l = Math.hypot(nX, nY, ez / az); p.push((nx - POLS[0] + X0 * c0 - Y0 * s0) * m, (ny - POLS[1] + X0 * s0 + Y0 * c0) * m, (nz + ez * az) * m); q.push((nX * c0 - nY * s0) / l, (nX * s0 + nY * c0) / l, ez / az / l); k.push(...nk); } for (let i = 0; i < U; i++) for (let j = 0; j < W; j++) { const a = b + i * (W + 1) + j, d = a + W + 1; x.push(a, a + 1, d, d, a + 1, d + 1); } }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(q, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(k, 3)); g.setIndex(x); return g;
+}
+export const KNIJP = [27, 96, 20], POLS = [41, 3];                                    // plek (mm) waar duim en wijsvinger elkaar raken
 export function maakHand(c, K, soort) {
+  if (soort === 'knijp') return knijpHand(c, K);
   const B = new Bundel(), h = rgb(c.skin), t = mengen(h, rgb(c.blush), .35), m = .001 * K;
   const palm = (sx, sy, sz, cx, cy, cz) => B.raster(16, 20, (u, v) => { const a = u * PI, b = v * PI * 2, e = .8, s = Math.sin(a), q = x => Math.sign(x) * Math.abs(x) ** e; return [(cx + q(s * Math.cos(b)) * sx) * m, (cy - q(Math.cos(a)) * sy) * m, (cz + q(s * Math.sin(b)) * sz) * m, ...h]; });
   if (soort === 'greep') {                                             // vingers om de steel (steel = y-as)
     palm(15, 41, 30, -22, 0, -4);
     [[-27, 0], [-9, .08], [9, .1], [27, .16]].forEach(([y, d], i) => { const P = [], R = [26, 27, 27, 26][i]; for (let k = 0; k <= 6; k++) { const a = 2.55 - k / 6 * (3.55 - d); P.push(V(Math.cos(a) * R * m, (y + k * 1.2) * m, Math.sin(a) * R * m)); } vinger(B, P, [9.2, 10.3, 10.6, 9.8][i] * m, h, t); });
     vinger(B, [V(-24 * m, 18 * m, -24 * m), V(-8 * m, 33 * m, -29 * m), V(12 * m, 42 * m, -23 * m), V(25 * m, 45 * m, -8 * m)], 11.5 * m, h, t);
+  } else if (soort === 'boks') {                                       // gesloten vuist: knokkels naar +y, vingers opgerold tegen de handpalm (+x), duim erover (+z)
+    palm(25, 35, 34, 10, 19, 0);
+    [[-25, .92], [-8.5, 1], [8.5, 1.02], [25, .96]].forEach(([z, l]) => vinger(B, [V(-4 * m, 36 * m, z * m), V(4 * m, 47 * l * m, z * m), V(24 * m, 49 * l * m, z * m), V(38 * m, 42 * l * m, z * m), V(40 * m, 27 * m, z * m), V(30 * m, 17 * m, z * m), V(18 * m, 18 * m, z * m)], 10.6 * m, h, t));
+    vinger(B, [V(4 * m, 0, 26 * m), V(20 * m, 10 * m, 36 * m), V(38 * m, 22 * m, 35 * m), V(50 * m, 30 * m, 20 * m), V(52 * m, 31 * m, 2 * m)], 11 * m, h, t);
+  } else if (soort === 'wijs') {                                       // wijsvinger gestrekt, rest gekromd
+    palm(15, 38, 33, 0, 22, 0); vinger(B, [V(0, 44 * m, -24 * m), V(2 * m, 70 * m, -26 * m), V(3 * m, 94 * m, -27 * m), V(3 * m, 112 * m, -27 * m)], 10.4 * m, h, t);
+    [[-7, 1], [9, .96], [24, .86]].forEach(([z, l]) => vinger(B, [V(0, 44 * m, z * m), V(12 * m, 64 * l * m, z * m), V(32 * m, 60 * l * m, z * m), V(34 * m, 40 * m, z * m), V(20 * m, 30 * m, z * m)], 9.8 * m, h, t));
+    vinger(B, [V(4 * m, 8 * m, -26 * m), V(20 * m, 22 * m, -32 * m), V(35 * m, 36 * m, -18 * m), V(40 * m, 44 * m, -2 * m)], 11 * m, h, t);
   } else {                                                             // ontspannen hand: vingers langs +y, handpalm naar +x
     palm(15, 38, 33, 0, 22, 0);
     [[-24, .86], [-8, 1], [9, .96], [24, .78]].forEach(([z, l]) => vinger(B, [V(0, 44 * m, z * m), V(4 * m, (44 + 22 * l) * m, z * 1.08 * m), V(17 * m, (44 + 38 * l) * m, z * 1.04 * m), V(34 * m, (44 + 43 * l) * m, z * .96 * m)], 9.6 * m, h, t));
@@ -226,25 +268,52 @@ export function maakRacket(c, K, SL, M) {
   return g;
 }
 
-/* ---------- vogeltje (speler Mik): +x = vliegrichting, k = halve lengte ---------- */
-export function maakVogel(k) {
-  const g = new THREE.Group(), blauw = stof({ color: '#5cc0ff', roughness: .8 }, .35), donker = stof({ color: '#2b8fe0', roughness: .8, side: THREE.DoubleSide }, .3), buik = stof({ color: '#eaf6ff', roughness: .85 }, .3), snavel = stof({ color: '#f5a623', roughness: .5 }, .15), zwart = stof({ color: '#1d1d55', roughness: .2 }, .1), b = (m, p, s, o = g) => mesh(o, bol, m, p.map(v => v * k), s.map(v => v * k));
-  b(blauw, [0, 0, 0], [.95, .68, .64]); b(buik, [.12, -.16, 0], [.76, .56, .56]); b(blauw, [.78, .5, 0], [.54, .52, .52]);
-  for (const s of [-1, 1]) { b(zwart, [1.13, .62, s * .3], [.12, .14, .1]); const h = b(buik, [1.22, .67, s * .33], [.04, .045, .035]); h.castShadow = false; }
-  mesh(g, new THREE.ConeGeometry(.17 * k, .5 * k, 12), snavel, [1.45 * k, .42 * k, 0], null, [0, 0, -PI / 2]);
-  for (const s of [-1, 0, 1]) mesh(g, bol, donker, [-1.12 * k, .14 * k, s * .13 * k], [.5 * k, .07 * k, .16 * k], [0, s * .3, -.22]);
-  const vleugels = [-1, 1].map(s => { const o = new THREE.Group(); o.position.set(-.05 * k, .3 * k, s * .42 * k); g.add(o); b(donker, [-.08, 0, s * .62], [.5, .09, .74], o); b(blauw, [.02, .05, s * .4], [.36, .08, .45], o); return { o, s }; });
-  return { g, vleugels };
+/* ---------- nylon shuttle ----------
+   Maten van een echte (in meters, k vergroot): dop 26 mm, rok 66 mm breed, samen 85 mm lang. Twee uitvoeringen:
+   'dicht' met echte ribben en gaatjes voor dichtbij, 'ver' met een getekende rok die op afstand rustig blijft. */
+export const ROK = { onder: .0135, rand: .0768, r: u => .0126 + .0206 * (.72 * u + .28 * u * u) };
+const RIB = 16;
+function rokDicht(k) {
+  const P = [], N = [], I = [], { onder: y0, rand: y1, r } = ROK, H = y1 - y0, hol = .0011;
+  /* elke 'veer' staat iets bol, met een zacht golvende bovenrand, zoals bij een geperste nylon rok */
+  const punt = (a, u) => { const f = (a / (PI * 2) * RIB) % 1, b = Math.sin(PI * ((f + 1) % 1)), top = Math.max(0, u - .4) / .6, R = r(u) + hol * b * top; return V(Math.cos(a) * R, y0 + H * u + .0017 * (b - .6) * top ** 3, Math.sin(a) * R); };
+  const buis = (pt, n, w, d, dicht) => { const b = P.length / 3, m = 6; for (let i = 0; i <= n; i++) { const u = i / n, q = pt(u), t = pt(Math.min(1, u + .004)).sub(pt(Math.max(0, u - .004))).normalize(), uit = V(q.x, 0, q.z).normalize(); uit.addScaledVector(t, -uit.dot(t)).normalize(); const z = t.clone().cross(uit), ww = typeof w === 'function' ? w(u) : w, dd = typeof d === 'function' ? d(u) : d; for (let j = 0; j <= m; j++) { const a = j / m * PI * 2, c = Math.cos(a), s = Math.sin(a); P.push((q.x + z.x * c * ww + uit.x * s * dd) * k, (q.y + z.y * c * ww + uit.y * s * dd) * k, (q.z + z.z * c * ww + uit.z * s * dd) * k); const nn = z.clone().multiplyScalar(c / ww).addScaledVector(uit, s / dd).normalize(); N.push(nn.x, nn.y, nn.z); } } for (let i = 0; i < n; i++) for (let j = 0; j < m; j++) { const a = b + i * (m + 1) + j, c = a + m + 1; I.push(a, c, a + 1, c, c + 1, a + 1); } };
+  const stap = PI * 2 / RIB;
+  for (let i = 0; i < RIB; i++) {
+    buis(u => punt(i * stap, u), 22, u => .00115 - .0005 * u, u => .00105 - .0004 * u);                                    // stevige rib, van dop tot rand
+    for (const f of [.2, .4, .6, .8]) buis(u => punt((i + f) * stap, .435 + .565 * u), 9, .00034, .00036);                     // fijne draden in het dichte deel
+  }
+  const ring = (u, w, d) => buis(q => punt(q * PI * 2, u), RIB * 7, w, d);
+  for (const u of [.13, .235, .335]) ring(u, .00055, .0005);                                                                  // open deel: alleen dwarsringen
+  ring(.03, .0016, .0011); ring(.43, .0011, .0008);
+  for (let i = 1; i <= 13; i++) ring(.43 + i * .0405, .0004, .00036); ring(1, .00085, .00075);
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(N, 3)); g.setIndex(I); return g;
 }
-
-/* ---------- nylon shuttle ---------- */
+/* Tweede vorm voor de danseres: dezelfde rok, maar om haar taille en ruim over broek en benen (maten in meters bij schaal DANS.g) */
+export const DANS = { g: 5.3, lang: .62, rx: d => .158 + .43 * d - .15 * d * d, rz: d => .187 + .4 * d - .17 * d * d };
+function dansVorm(g, k) {
+  const p = g.attributes.position, q = new Float32Array(p.count * 3); for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i), z = p.getZ(i), u = (y / k - ROK.onder) / (ROK.rand - ROK.onder), c = clamp(u, 0, 1), d = c * DANS.lang, r = ROK.r(c) * k * DANS.g; q[i * 3] = x * (DANS.rx(d) / r - 1); q[i * 3 + 1] = ROK.onder * k + u * DANS.lang / DANS.g - y; q[i * 3 + 2] = z * (DANS.rz(d) / r - 1); }
+  g.morphTargetsRelative = true; g.morphAttributes.position = [new THREE.Float32BufferAttribute(q, 3)]; return g;
+}
+let rokGeo = null;
 export function maakShuttle(k) {
-  const g = new THREE.Group(), pr = []; for (let i = 0; i <= 14; i++) { const u = i / 14; pr.push(new THREE.Vector2((.0125 + .0205 * Math.pow(u, .82)) * k, (.012 + .066 * u) * k)); }
-  const t = kleurTex(canvas(1024, 512, (x, w, h) => { x.clearRect(0, 0, w, h); x.fillStyle = 'rgba(255,255,255,.34)'; x.fillRect(0, 0, w, h); x.fillStyle = '#fff'; const n = 16; for (let i = 0; i < n; i++) { const c = (i + .5) / n * w; x.fillRect(c - 7, 0, 14, h); } for (const [y, d] of [[0, 34], [70, 12], [115, 12], [160, 14], [215, 26], [270, 11], [310, 11], [350, 11], [400, 30], [455, 57]]) x.fillRect(0, y, w, d); x.globalCompositeOperation = 'destination-out'; for (let i = 0; i < n; i++) for (const y of [38, 86, 131, 178]) { x.fillStyle = 'rgba(0,0,0,.75)'; x.beginPath(); x.roundRect(i / n * w - 20, y, 40, 26, 6); x.fill(); } }));
-  const rok = mesh(g, new THREE.LatheGeometry(pr, 40), new THREE.MeshStandardMaterial({ map: t, transparent: true, side: THREE.DoubleSide, roughness: .35, emissive: '#fff', emissiveMap: t, emissiveIntensity: .22 })); rok.renderOrder = 3;
-  const m = (c, r) => new THREE.MeshStandardMaterial({ color: c, roughness: r }), kp = []; for (let i = 0; i <= 12; i++) { const a = i / 12 * PI / 2; kp.push(new THREE.Vector2(Math.sin(a) * .0142 * k, (-Math.cos(a) * .0135 + .002) * k)); } kp.push(new THREE.Vector2(.0142 * k, .009 * k));
-  mesh(g, new THREE.LatheGeometry(kp, 28), m('#fff9ec', .45)); mesh(g, new THREE.CylinderGeometry(.0147 * k, .0147 * k, .006 * k, 28), m('#159a4e', .5), [0, .0095 * k, 0]); mesh(g, new THREE.TorusGeometry(.0329 * k, .0011 * k, 8, 40), m('#ffffff', .4), [0, .078 * k, 0], null, [PI / 2, 0, 0]);
-  return g;
+  const g = new THREE.Group(), pr = []; for (let i = 0; i <= 18; i++) { const u = i / 18; pr.push(new THREE.Vector2(ROK.r(u) * k, (ROK.onder + (ROK.rand - ROK.onder) * u) * k)); }
+  /* ver weg */
+  const t = kleurTex(canvas(1024, 512, (x, w, h) => { x.clearRect(0, 0, w, h); x.fillStyle = 'rgba(255,255,255,.62)'; x.fillRect(0, 0, w, h * .57); x.fillStyle = 'rgba(255,255,255,.16)'; x.fillRect(0, h * .57, w, h * .43); x.fillStyle = '#fff'; for (let i = 0; i < RIB; i++) { const c = (i + .5) / RIB * w; x.beginPath(); x.moveTo(c - 6, 0); x.lineTo(c + 6, 0); x.lineTo(c + 13, h); x.lineTo(c - 13, h); x.fill(); } for (const [u, d] of [[1, 16], [.43, 16], [.335, 9], [.235, 9], [.13, 9], [.03, 22]]) x.fillRect(0, (1 - u) * h - (u < 1 ? d / 2 : 0), w, d); x.globalAlpha = .8; for (let i = 1; i < 13; i += 2) x.fillRect(0, (.57 - i * .0405) * h, w, 5); }));
+  const ver = mesh(g, new THREE.LatheGeometry(pr, 40), new THREE.MeshStandardMaterial({ map: t, transparent: true, side: THREE.DoubleSide, roughness: .35, emissive: '#fff', emissiveMap: t, emissiveIntensity: .2 })); ver.renderOrder = 3;
+  /* dichtbij */
+  const dicht = new THREE.Group(); g.add(dicht); rokGeo = rokGeo || {}; const nylon = new THREE.MeshPhysicalMaterial({ color: '#ffffff', roughness: .34, sheen: .3, sheenColor: '#ffffff', emissive: '#f4f6ff', emissiveIntensity: .13, envMapIntensity: 1.1 });
+  const net = mesh(dicht, rokGeo[k] = rokGeo[k] || dansVorm(rokDicht(k), k), nylon);
+  /* dun, doorschijnend nylon tussen de draden */
+  const film = new THREE.Mesh(dansVorm(new THREE.LatheGeometry(pr.slice(8).map(p => new THREE.Vector2(p.x + .0003 * k, p.y)), 48), k), new THREE.MeshStandardMaterial({ color: '#ffffff', transparent: true, opacity: .2, side: THREE.DoubleSide, depthWrite: false, roughness: .3 })); film.renderOrder = 3; dicht.add(film);
+  /* dop: kurk met wit leer, gewelfd, met een smal groen bandje */
+  const dop = new THREE.Group(); g.add(dop); const kp = [[0, -.0118]]; for (let i = 1; i <= 16; i++) { const a = i / 16 * PI / 2; kp.push([Math.sin(a) ** .92 * .01315, .0012 - Math.cos(a) * .013]); } kp.push([.0132, .0045], [.01315, .0082], [.0130, .0096]);
+  const bobbel = dataTex(canvas(128, 128, x => { x.fillStyle = '#808080'; x.fillRect(0, 0, 128, 128); let z = 11; const r = () => (z = z * 16807 % 2147483647) / 2147483647; for (let i = 0; i < 900; i++) { const c = 105 + r() * 60 | 0; x.fillStyle = `rgba(${c},${c},${c},.6)`; x.beginPath(); x.arc(r() * 128, r() * 128, .8 + r() * 1.6, 0, 7); x.fill(); } })); bobbel.wrapS = bobbel.wrapT = THREE.RepeatWrapping; bobbel.repeat.set(5, 2);
+  mesh(dop, new THREE.LatheGeometry(kp.map(p => new THREE.Vector2(p[0] * k, p[1] * k)), 48), new THREE.MeshPhysicalMaterial({ color: '#f7f1e2', roughness: .52, bumpMap: bobbel, bumpScale: .35, clearcoat: .22, clearcoatRoughness: .45 }));
+  const bp = [[.0129, .0080], [.0137, .0083], [.01385, .0088], [.01385, .0131], [.0137, .0136], [.0127, .0139], [.0108, .0141], [0, .0141]]; mesh(dop, new THREE.LatheGeometry(bp.map(p => new THREE.Vector2(p[0] * k, p[1] * k)), 48), new THREE.MeshPhysicalMaterial({ color: '#0f8f45', roughness: .4, clearcoat: .4, clearcoatRoughness: .3 }));
+  /* groene tailleband, alleen bij de danseres */
+  const bw = new THREE.TorusGeometry(1, .075, 10, 56); bw.rotateX(PI / 2); const band = mesh(g, bw, new THREE.MeshPhysicalMaterial({ color: '#0f8f45', roughness: .4, clearcoat: .4, clearcoatRoughness: .3 }), [0, (ROK.onder + .001) * k, 0], [(DANS.rx(0) + .004) / DANS.g, .32 / DANS.g, (DANS.rz(0) + .004) / DANS.g]); band.visible = false;
+  dicht.visible = false; g.userData = { dans: v => { net.morphTargetInfluences[0] = film.morphTargetInfluences[0] = v; band.visible = v > .85; }, lod: b => { ver.visible = !b; dicht.visible = b; }, dop }; return g;
 }
 
 /* ---------- stoftexturen ---------- */
@@ -264,3 +333,14 @@ export function shirtTex(c, logo) {
 }
 export const broekTex = c => kleurTex(canvas(512, 256, (x, w, h) => { x.fillStyle = c.broek; x.fillRect(0, 0, w, h); for (const cx of [0, 512]) { x.fillStyle = c.shirt; x.fillRect(cx - 34, 0, 68, h); x.fillStyle = '#fff'; x.fillRect(cx - 42, 0, 9, h); x.fillRect(cx + 33, 0, 9, h); } x.fillStyle = 'rgba(255,255,255,.16)'; x.fillRect(0, h - 26, w, 4); x.fillStyle = 'rgba(0,0,0,.25)'; x.fillRect(0, h - 9, w, 9); }));
 export const sokTex = c => kleurTex(canvas(64, 256, (x, w, h) => { x.fillStyle = '#fff'; x.fillRect(0, 0, w, h); x.fillStyle = c.shirt; x.fillRect(0, 34, w, 22); x.fillRect(0, 68, w, 10); }));
+
+/* ---------- vogeltje (speler Mik): +x = vliegrichting, k = halve lengte ---------- */
+export function maakVogel(k) {
+  const g = new THREE.Group(), blauw = stof({ color: '#5cc0ff', roughness: .8 }, .35), donker = stof({ color: '#2b8fe0', roughness: .8, side: THREE.DoubleSide }, .3), buik = stof({ color: '#eaf6ff', roughness: .85 }, .3), snavel = stof({ color: '#f5a623', roughness: .5 }, .15), zwart = stof({ color: '#1d1d55', roughness: .2 }, .1), b = (m, p, s, o = g) => mesh(o, bol, m, p.map(v => v * k), s.map(v => v * k));
+  b(blauw, [0, 0, 0], [.95, .68, .64]); b(buik, [.12, -.16, 0], [.76, .56, .56]); b(blauw, [.78, .5, 0], [.54, .52, .52]);
+  for (const s of [-1, 1]) { b(zwart, [1.13, .62, s * .3], [.12, .14, .1]); const h = b(buik, [1.22, .67, s * .33], [.04, .045, .035]); h.castShadow = false; }
+  mesh(g, new THREE.ConeGeometry(.17 * k, .5 * k, 12), snavel, [1.45 * k, .42 * k, 0], null, [0, 0, -PI / 2]);
+  for (const s of [-1, 0, 1]) mesh(g, bol, donker, [-1.12 * k, .14 * k, s * .13 * k], [.5 * k, .07 * k, .16 * k], [0, s * .3, -.22]);
+  const vleugels = [-1, 1].map(s => { const o = new THREE.Group(); o.position.set(-.05 * k, .3 * k, s * .42 * k); g.add(o); b(donker, [-.08, 0, s * .62], [.5, .09, .74], o); b(blauw, [.02, .05, s * .4], [.36, .08, .45], o); return { o, s }; });
+  return { g, vleugels };
+}

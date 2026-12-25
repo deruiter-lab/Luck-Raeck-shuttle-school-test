@@ -1,13 +1,18 @@
 /* Speler in 3D: lichaam, gewrichten en houding.
    Lokaal assenstelsel van elke speler: +x = kijkrichting, +y = omhoog, +z = rechterkant. */
 import * as THREE from 'three';
-import { V, clamp, smooth, stof, maakHoofd, maakHand, maakSchoen, maakRacket, maakVogel, shirtTex, broekTex, sokTex, weefsel, ribbel, tapeTex, dataTex, mesh, bol, Bundel, rgb } from './uiterlijk.js';
+import { V, clamp, smooth, stof, maakHoofd, maakHand, maakSchoen, maakRacket, maakVogel, shirtTex, broekTex, sokTex, weefsel, ribbel, tapeTex, dataTex, mesh, bol, Bundel, rgb, KNIJP, POLS, ROK } from './uiterlijk.js';
 export { clamp, smooth };
 const PI = Math.PI, rad = PI / 180;
 /* maten in meters (K = schaal van de spelers) */
 export const K = 1.22;
+/* de shuttle hangt met zijn rand tussen duim en wijsvinger; de zware dop trekt hem scheef, a = extra slinger */
+export function hang(J, a = 0, k = 2) {
+  const h = .42 + a, u = J.voor.clone().multiplyScalar(Math.sin(h)).add(V(0, Math.cos(h), 0)), e = J.voor.clone().multiplyScalar(-Math.cos(h)).add(V(0, Math.sin(h), 0));
+  const p = J.tip.clone().addScaledVector(e, -ROK.r(.93) * k).addScaledVector(u, -(ROK.onder + (ROK.rand - ROK.onder) * .93) * k - .02); return { p, dir: u.negate() };
+}
 const THIGH = .34 * K, SHIN = .335 * K, UARM = .225 * K, FARM = .215 * K, ANKLE = .075 * K;
-const HIPY = .71 * K, HIPW = .078 * K, SHW = .142 * K, TORSO = .36 * K, HEADR = .172 * K, RACKET = .49 * K;
+const HIPY = .71 * K, HIPW = .078 * K, SHW = .142 * K, TORSO = .36 * K, HEADR = .172 * K, RACKET = .49 * K, EIND = .034 * K; /* EIND: hand dicht bij het uiteinde van de steel */
 
 /* vloeiende sleutelbeelden zonder doorschieten (monotone kubische interpolatie) */
 export function track(keys) {
@@ -32,7 +37,7 @@ export function track(keys) {
 }
 
 /* twee botten: geeft elleboog/knie en (begrensd) eindpunt */
-function ik(a, target, l1, l2, pole) {
+export function ik(a, target, l1, l2, pole) {
   const d = target.clone().sub(a); let L = d.length(); d.normalize();
   L = clamp(L, Math.abs(l1 - l2) + .02, (l1 + l2) * .995);
   const end = a.clone().addScaledVector(d, L);
@@ -42,7 +47,7 @@ function ik(a, target, l1, l2, pole) {
 }
 
 /* buis met ronde uiteinden die elk beeld opnieuw om het bot wordt gelegd: soepele armen, benen en mouwen */
-class Tube {
+export class Tube {
   constructor(mat, rings, plat = 0, cap = 3, seg = 16) {
     this.plat = plat;
     this.n = rings + cap * 2; this.r = rings; this.cap = cap; this.seg = seg;
@@ -78,7 +83,7 @@ class Tube {
   vouw() { const g = this.g, N = g.attributes.normal, s = this.seg + 1; g.computeVertexNormals(); for (let i = 0; i < this.n; i++) { const a = i * s, b = a + this.seg, x = N.getX(a) + N.getX(b), y = N.getY(a) + N.getY(b), z = N.getZ(a) + N.getZ(b), l = Math.hypot(x, y, z) || 1; N.setXYZ(a, x / l, y / l, z / l); N.setXYZ(b, x / l, y / l, z / l); } }
 }
 /* punten langs bot a-b-c met een ronde bocht bij het gewricht, van deel f0 tot f1 */
-function chain(a, b, c, n, f0 = 0, f1 = 1) {
+export function chain(a, b, c, n, f0 = 0, f1 = 1) {
   const l1 = a.distanceTo(b), l2 = b.distanceTo(c), L = l1 + l2, w = .055 * K, out = [];
   const at = s => s < l1 ? a.clone().lerp(b, s / l1) : b.clone().lerp(c, (s - l1) / l2);
   for (let i = 0; i < n; i++) {
@@ -159,8 +164,7 @@ export function footwork(start, moves) {
 export class Player {
   constructor(scene, c, dir, pose, feet) {
     /* langere spelers: alles wordt in eigen maat berekend en daarna als geheel vergroot */
-    const sc = this.sc = c.schaal || 1, klein = q => Object.assign({}, q, { x: q.x / sc, z: q.z / sc });
-    Object.assign(this, { c, dir, pose, feet, voeten: sc === 1 ? feet : { rootAt: t => feet.rootAt(t).map(v => v / sc), foot: (f, t) => klein(feet.foot(f, t)) } });
+    const sc = this.sc = c.schaal || 1; Object.assign(this, { c, dir, pose, feet });
     const h = o => stof(Object.assign({ color: c.skin, roughness: .52, envMapIntensity: .7 }, o), .3, .13), wv = (rx, ry) => ({ bumpMap: dataTex(weefsel, rx, ry), bumpScale: .55 }), M = this.M = {
       huid: h(), huidKleur: h({ color: '#fff', vertexColors: true }), lid: h({ color: c.lid }), lidOm: h({ side: THREE.DoubleSide }), blos: h({ color: c.blush }), lip: h({ color: c.lip, roughness: .42 }), wimper: stof({ color: c.wimper, roughness: .5 }, 0),
       haar: stof({ color: '#fff', vertexColors: true, roughness: .46, envMapIntensity: .8 }, .22), badstof: stof({ color: '#fff', vertexColors: true, roughness: .95 }, .3), zool: stof({ color: '#fff', vertexColors: true, roughness: .6 }, .1), schoen: stof({ color: '#fff', vertexColors: true, roughness: .42 }, .15), kraag: stof({ color: c.shirt2, roughness: .9 }, .2),
@@ -175,7 +179,7 @@ export class Player {
     this.wrist = T(M.polsband, 4, 2); this.neck = T(M.huid, 5); this.kraag = mesh(G, new THREE.TorusGeometry(.054 * K, .0125 * K, 12, 44), M.boord, null, [.98, 1.08, 1.15]);
     this.seat = mesh(G, bol, M.zit, null, [.1 * K, .105 * K, .128 * K]);
     this.shoe = { R: maakSchoen(c, K, M), L: maakSchoen(c, K, M) }; G.add(this.shoe.R, this.shoe.L);
-    this.hand = { R: new THREE.Group(), L: new THREE.Group() }; for (const s of 'RL') { G.add(this.hand[s]); mesh(this.hand[s], maakHand(c, K, s === 'R' ? 'greep' : 'los'), M.huidKleur); }
+    this.hand = { R: new THREE.Group(), L: new THREE.Group() }; for (const s of 'RL') { G.add(this.hand[s]); const a = mesh(this.hand[s], maakHand(c, K, s === 'R' ? 'greep' : 'los'), M.huidKleur); if (s === 'L') { this.los = a; this.knijp = mesh(this.hand[s], maakHand(c, K, 'knijp'), M.huidKleur); this.knijp.visible = false; this.vuist = mesh(this.hand[s], maakHand(c, K, 'greep'), M.huidKleur); this.vuist.visible = false; this.boks = mesh(this.hand[s], maakHand(c, K, 'boks'), M.huidKleur); this.boks.visible = false; } }
     this.racket = maakRacket(c, K, RACKET, M); G.add(this.racket);
     this.head = maakHoofd(c, HEADR, M); G.add(this.head.g);
     this.head.g.scale.setScalar(c.hoofd || 1);
@@ -186,13 +190,14 @@ export class Player {
   /* alle gewrichten op tijd t, in wereldcoördinaten */
   solve(t) { return this.wereld(this.lokaal(t)); }
   wereld(J) {
-    const s = this.sc; if (s === 1) return J; const v = q => q.clone().multiplyScalar(s), F = {}; for (const f of 'RL') F[f] = Object.assign({}, J.F[f], { x: J.F[f].x * s, y: J.F[f].y * s, z: J.F[f].z * s });
-    return Object.assign({}, J, { F, air: J.air * s, hipC: v(J.hipC), blade: v(J.blade), lhand: v(J.lhand) });
+    const s = this.sc; if (s === 1) return J; const v = q => q.clone().multiplyScalar(s), F = {}; for (const f of 'RL') F[f] = { ...J.F[f], x: J.F[f].x * s, y: J.F[f].y * s, z: J.F[f].z * s };
+    return { ...J, F, air: J.air * s, hipC: v(J.hipC), blade: v(J.blade), lhand: v(J.lhand), tip: v(J.tip) };
   }
+  voet(f, t) { const q = this.feet.foot(f, t); return this.sc === 1 ? q : { ...q, x: q.x / this.sc, z: q.z / this.sc }; }
   /* dezelfde gewrichten in de eigen maat van de speler */
   lokaal(t) {
     const p = this.pose(t), d = this.dir, base = new THREE.Quaternion().setFromAxisAngle(V(0, 1, 0), d > 0 ? 0 : Math.PI), W = (x, y, z) => V(x, y, z).multiplyScalar(K);
-    const [hip, chest, lean, side, cr, air] = p, [rx, rz] = this.voeten.rootAt(t), F = { R: this.voeten.foot('R', t), L: this.voeten.foot('L', t) };
+    const [hip, chest, lean, side, cr, air] = p, [rx, rz] = this.feet.rootAt(t).map(v => v / this.sc), F = { R: this.voet('R', t), L: this.voet('L', t) };
     const gait = (F.L.x - F.R.x) * d, sway = clamp(gait * 9, -10, 10) * Math.max(F.L.sw, F.R.sw);
     const qh = base.clone().multiply(new THREE.Quaternion().setFromEuler(new THREE.Euler(side * rad * .4, hip * rad, -lean * rad * .35, 'YXZ')));
     const qc = base.clone().multiply(new THREE.Quaternion().setFromEuler(new THREE.Euler(side * rad, (chest + sway) * rad, -lean * rad, 'YXZ')));
@@ -213,8 +218,18 @@ export class Player {
     const aR = ik(J.shR, v3(6).multiplyScalar(K).applyQuaternion(qc).add(J.shR), UARM, FARM, v3(18).applyQuaternion(qc));
     const aL = ik(J.shL, v3(15).multiplyScalar(K).applyQuaternion(qc).add(J.shL), UARM, FARM, V(-.3, -.8, -.45).applyQuaternion(qc));
     J.armR = [J.shR, aR.mid, aR.end]; J.armL = [J.shL, aL.mid, aL.end];
-    J.rd = v3(9).normalize().applyQuaternion(qc); J.rn = v3(12).applyQuaternion(qc); J.rn.addScaledVector(J.rd, -J.rn.dot(J.rd)).normalize();
-    J.rack = aR.end.clone().addScaledVector(aR.end.clone().sub(aR.mid).normalize(), .02 * K); J.blade = J.rack.clone().addScaledVector(J.rd, RACKET); J.face = p[21];
+    J.rd = v3(9).normalize().applyQuaternion(qc);
+    /* een hand kan het racket niet terug langs de onderarm laten wijzen: begrens de hoek tussen onderarm en steel zacht op 108 graden */
+    { const f = J.onder = aR.end.clone().sub(aR.mid).normalize(), g = Math.acos(clamp(J.rd.dot(f), -1, 1)), A = 1.48, B = 1.885; J.HOEK = g * 57.3; if (g > A) { const n = A + (B - A) * (1 - Math.exp(-(g - A) / (B - A))), q = J.rd.clone().addScaledVector(f, -J.rd.dot(f)); if (q.length() < .02) q.set(0, 0, 1).applyQuaternion(qc).addScaledVector(f, -f.z); q.normalize(); J.rd.copy(f).multiplyScalar(Math.cos(n)).addScaledVector(q, Math.sin(n)); } } J.rn = v3(12).applyQuaternion(qc); J.rn.addScaledVector(J.rd, -J.rn.dot(J.rd)).normalize();
+    J.rack = aR.end.clone().addScaledVector(aR.end.clone().sub(aR.mid).normalize(), .02 * K); 
+    /* het blad blijft boven de vloer: kantel de steel zo ver omhoog als nodig */
+    { const L = RACKET + EIND, r0 = J.rd.clone(), n0 = J.rn.clone(), h = V(r0.x, 0, r0.z), W = V(); if (h.length() < .05) h.set(0, 0, .05).applyQuaternion(qc).setY(0); h.normalize();
+      const zet = y => { J.rd.copy(h).multiplyScalar(Math.sqrt(1 - y * y)).y = y; J.rn.copy(n0).addScaledVector(J.rd, -n0.dot(J.rd)).normalize(); }, laag = () => { W.copy(J.rd).cross(J.rn); return J.rack.y + L * J.rd.y - Math.hypot(.142 * K * J.rd.y, .115 * K * W.y); };
+      if (laag() < .03) { let a = r0.y, b = .6; for (let i = 0; i < 16; i++) { const m = (a + b) / 2; zet(m); laag() < .03 ? a = m : b = m; } zet(b); } }
+    J.blade = J.rack.clone().addScaledVector(J.rd, RACKET + EIND); J.face = p[21];
+    /* knijpgreep: pols hangt, vingers wijzen omlaag; tip = de plek tussen duim en wijsvinger, voor = kant waar de shuttle hangt */
+    J.voor = V(1, 0, 0).applyQuaternion(qc); J.voor.y = 0; J.voor.normalize(); { const Yh = J.voor.clone().multiplyScalar(-.03).add(V(0, -1, 0)).normalize(), Xh = J.voor.clone().negate(); Xh.addScaledVector(Yh, -Xh.dot(Yh)).normalize(); J.knijpQ = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(Xh, Yh, Xh.clone().cross(Yh))); }
+    J.tip = aL.end.clone().add(V(KNIJP[0] - POLS[0], KNIJP[1] - POLS[1], KNIJP[2]).multiplyScalar(.001 * K).applyQuaternion(J.knijpQ));
     J.lhand = aL.end.clone().addScaledVector(aL.end.clone().sub(aL.mid).normalize(), .055 * K);
     return J;
   }
@@ -226,7 +241,7 @@ export class Player {
     for (const s of 'RL') {
       const a = J['arm' + s], l = J.leg[s];
       const zij = V(0, 0, s === 'R' ? 1 : -1).applyQuaternion(J.qh), bocht = clamp(1 - a[0].distanceTo(a[2]) / (UARM + FARM), 0, 1), knie = clamp(1 - l[0].distanceTo(l[2]) / (THIGH + SHIN), 0, 1);
-      this.arm[s].update(chain(...a, 20), radii([.043, .046, .0415, .036, .0405, .0385, .031, .026], 20));
+      this.arm[s].update(chain(...a, 20), radii(s === 'L' && this.doe && this.doe.knijp && this.doe.knijp(t) ? [.043, .046, .0415, .036, .0395, .0365, .0285, .0215] : [.043, .046, .0415, .036, .0405, .0385, .031, .026], 20));
       this.slv[s].update(chain(...a, 10, 0, .315), radii([.048, .057, .062, .066], 10), null, (v, h) => (v * .0016 + .0018 * bocht) * K * Math.sin(h * 5 + v * 9) * Math.min(1, v * 2));
       this.cuf[s].update(chain(...a, 5, .285, .323), radii([.0655, .069, .0695, .069, .066], 5));
       const kuit = chain(...l, 24, .1), ach = V(-1, 0, 0).applyQuaternion(J.qh); kuit.forEach((q, i) => q.addScaledVector(ach, .013 * K * Math.exp(-((.1 + i / 23 * .9 - .67) ** 2) / .012)));
@@ -234,8 +249,10 @@ export class Player {
       this.shr[s].update(chain(...l, 14, .01, .36), radii([.078, .088, .093, .097], 14), zij, (v, h) => (.0012 + v * .0042 + knie * .004 * (1 - v)) * K * Math.sin(h * 4 + 1 + v * 5));
       this.sock[s].update(kuit.slice(15).length ? chain(...l, 10, .72, 1).map((q, i) => q.addScaledVector(ach, .013 * K * Math.exp(-(((.72 + i / 9 * .28) - .67) ** 2) / .012))) : [], radii([.0555, .054, .046, .0385, .037, .037], 10), zij);
       const sh = this.shoe[s], f = J.F[s]; sh.position.copy(l[2]).add(V(0, -.012 * K, 0)); sh.rotation.set(0, (this.dir > 0 ? 0 : Math.PI) - f.yaw * rad, 0, 'YXZ'); sh.rotateZ(-f.pitch);
-      const h = this.hand[s]; h.position.copy(a[2]); if (s === 'R') { h.position.copy(J.rack); h.quaternion.copy(basis(J.rd, J.rn)); } else h.quaternion.copy(basis(a[2].clone().sub(a[1]), V(1, 0, 0).applyQuaternion(J.qc)));
+      const h = this.hand[s]; h.position.copy(a[2]); if (s === 'R') { h.position.copy(J.rack); /* de hand volgt de onderarm: knokkels in het verlengde van de arm, duimkant naar het blad */
+        const z = J.onder.clone().addScaledVector(J.rd, -J.onder.dot(J.rd)), z0 = J.rn.clone().cross(J.rd); z.addScaledVector(z0, .12 * (z.dot(z0) < 0 ? -1 : 1)).normalize(); h.quaternion.copy(basis(J.rd, J.rd.clone().cross(z))); } else h.quaternion.copy(basis(a[2].clone().sub(a[1]), V(1, 0, 0).applyQuaternion(J.qc)));
     }
+    if (this.knijpt = !!(this.doe && this.doe.knijp && this.doe.knijp(t))) this.hand.L.quaternion.copy(J.knijpQ);
     if (this.brace) {                                                           // kniebrace om de rechterknie
       const l = J.leg.R, ach = V(-1, 0, 0).applyQuaternion(J.qh), P = chain(...l, 14, .385, .61).map((q, i) => q.addScaledVector(ach, .013 * K * Math.exp(-((.385 + i / 13 * .225 - .67) ** 2) / .012)));
       this.brace.update(P, radii([.0625, .061, .0575, .056, .057, .0605, .0625], 14), V(0, 0, 1).applyQuaternion(J.qh));
@@ -243,7 +260,7 @@ export class Player {
       this.knieschijf.position.copy(P[7]).addScaledVector(voor, .0565 * K); this.knieschijf.quaternion.setFromUnitVectors(V(0, 0, 1), voor);
     }
     this.kraag.position.copy(J.top).add(V(.004 * K, -.012 * K, 0).applyQuaternion(J.qc)); this.kraag.quaternion.copy(J.qc).multiply(new THREE.Quaternion().setFromEuler(new THREE.Euler(PI / 2, -.2, 0)));
-    this.racket.position.copy(J.rack); this.racket.quaternion.copy(basis(J.rd, J.rn));
+    this.racket.position.copy(J.rack).addScaledVector(J.rd, this.schuif ? -this.schuif : EIND); this.los.visible = !(this.doe && this.doe.knijp && this.doe.knijp(t)); this.knijp.visible = !this.los.visible; this.vuist.visible = !!(this.doe && this.doe.vuist); if (this.vuist.visible) { this.los.visible = this.knijp.visible = false; this.hand.L.position.copy(J.lhand); this.hand.L.quaternion.copy(basis(V(0, 1, 0), J.voor)); } this.boks.visible = !!(this.doe && this.doe.boks && this.doe.boks(t)); if (this.boks.visible) { /* knokkels in het verlengde van de onderarm, duim boven */ this.los.visible = this.knijp.visible = false; const ar = J.armL[2].clone().sub(J.armL[1]).normalize(); this.hand.L.position.copy(J.armL[2]); this.hand.L.quaternion.copy(basis(ar, ar.clone().cross(V(0, 1, 0)))); } this.racket.quaternion.copy(basis(J.rd, J.rn));
     this.wrist.update(chain(...J.armR, 4, .85, .94), radii([.034, .036, .034], 4));
     /* hoofd kijkt naar de shuttle */
     const H = this.head, hp = J.top.clone().add(V(.012 * K, HEADR * 1.06 * (this.c.hoofd || 1), 0).applyQuaternion(J.qc)), inv = (this.dir > 0 ? 0 : Math.PI), dl = look.clone().sub(hp).applyAxisAngle(V(0, 1, 0), -inv);
@@ -251,13 +268,14 @@ export class Player {
     const k = this.hy == null || dt < 0 ? 1 : 1 - Math.exp(-dt * 14); this.hy = (this.hy || 0) + (yaw - (this.hy || 0)) * k; this.hpi = (this.hpi || 0) + (pit - (this.hpi || 0)) * k;
     H.g.position.copy(hp); H.g.rotation.set(0, inv + this.hy * .8 * rad, 0, 'YXZ'); H.g.rotateZ(this.hpi * .75 * rad);
     this.neck.update([...[-.05, -.02, .01, .035, .06].map(y => J.top.clone().add(V(.004 * K, y * K, 0).applyQuaternion(J.qc)))], radii([.052, .046, .043], 5));
-    const bl = ((t * 1000 + (this.dir > 0 ? 0 : 1300)) % 3100) / 140, blink = bl < 1 ? 1 - Math.sin(bl * Math.PI) * .92 : 1;
+    const bl = ((t * 1000 + (this.dir > 0 ? 0 : 1300)) % 3100) / 140, blink = this.doe && this.doe.slaap && this.doe.slaap(t) ? .02 : bl < 1 ? 1 - Math.sin(bl * Math.PI) * .92 : 1;
     const f = J.face, open = clamp(f, 0, 1), sip = f < 0 ? clamp(-f, 0, 1) : 0, py = clamp((pit - this.hpi * .75) * .75, -15, 13) * rad, yy = clamp((yaw - this.hy * .8) * .8, -19, 19) * rad;
     H.ogen.forEach(o => { o.kijk.rotation.set(0, yy + o.s * .2, py, 'YXZ'); const wijd = .7 + open * .1 - sip * .2 + py * .35, dicht = -.5; o.lid.rotation.z = dicht + (wijd - dicht) * blink; o.lid.rotation.x = o.s * (-.06 + sip * .22);
       o.br.position.y = HEADR * (open * .05 + (1 - blink) * -.02 - sip * .01); o.br.rotation.x = o.s * (sip * .2 - open * .05); });
     H.zetMond(sip ? -.9 * sip : 1 - open * .35, open < .1 ? 0 : open);
-    if (this.vogel) {                                                           // vogeltje vliegt rondjes om het hoofd
-      const a = t / 2.6 * PI * 2, r = HEADR * 1.5, v = this.vogel; v.g.position.set(hp.x + Math.cos(a) * r, hp.y + HEADR * (1.12 + .07 * Math.sin(a * 3)), hp.z + Math.sin(a) * r); v.g.rotation.set(0, -a - PI / 2, 0, 'YXZ'); v.g.rotateX(.22);
+    if (this.vogel) {                                                           // vogeltje vliegt rondjes om het hoofd, en ruimer als de armen omhoog gaan
+      const a = t / 2.6 * PI * 2, op = smooth((Math.max(J.armR[2].y, J.armL[2].y) - hp.y) / (HEADR * 1.4)), r = HEADR * (1.5 + op * 1.1), v = this.vogel;
+      v.g.position.set(hp.x + Math.cos(a) * r, hp.y + HEADR * (1.12 + op * .3 + .07 * Math.sin(a * 3)), hp.z + Math.sin(a) * r); v.g.rotation.set(0, -a - PI / 2, 0, 'YXZ'); v.g.rotateX(.22);
       v.vleugels.forEach(w => { w.o.rotation.x = -w.s * (.25 + .75 * Math.sin(t * 28)); });
     }
     if (this.tail) {                                                            // staart zwiept na
