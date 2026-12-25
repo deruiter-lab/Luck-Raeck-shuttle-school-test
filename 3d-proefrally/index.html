@@ -8,9 +8,6 @@
 <link rel="icon" href="../icon-192.png">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@700;800&display=swap" rel="stylesheet">
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js"}}</script>
-<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js">
-<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.core.js">
 <style>
 :root{color-scheme:light;--blauw:#2536c4;--diep:#16207f;--oranje:#f58220;--ink:#17194d;--zacht:#eef2ff;--kop:"Lilita One",Nunito,sans-serif}
 *{box-sizing:border-box;min-width:0}
@@ -27,12 +24,16 @@ button:focus-visible,input:focus-visible{outline:4px solid #ffd34d;outline-offse
 #punt.aan{transform:none}
 #hoog{position:absolute;right:12px;top:calc(12px + env(safe-area-inset-top));min-height:46px;padding:0 16px;border-radius:15px;background:#fff}
 #hoog[aria-pressed=true]{background:var(--ink);color:#fff}
-#laden{position:absolute;inset:auto 0 45%;margin:0;text-align:center;font:400 24px/1.2 var(--kop);padding:0 20px}
+#laden{position:absolute;inset:0 0 26px;margin:0;display:grid;gap:10px;align-content:center;justify-items:center;text-align:center;font:400 24px/1.2 var(--kop);padding:70px 20px 0}
+#laden b{font-weight:400}#laden small{font:700 14px/1.4 Nunito,system-ui,sans-serif;max-width:34em;overflow-wrap:anywhere}#laden button{min-height:48px;padding:0 20px;border-radius:16px;background:var(--oranje);font-size:19px}
 #paneel{position:relative;background:#fff;border-radius:26px 26px 0 0;margin-top:-26px;padding:16px 18px calc(14px + env(safe-area-inset-bottom))}
 #paneel>div{max-width:760px;margin:auto;display:grid;gap:10px}
 h1{font:400 28px/1.05 var(--kop);margin:0;color:var(--blauw)}
 #uitleg{margin:3px 0 0;min-height:1.4em}
-#tijd{width:100%;height:28px;margin:0;accent-color:var(--oranje)}
+#tijd{-webkit-appearance:none;appearance:none;width:100%;height:32px;margin:0;background:linear-gradient(#c3ccf2,#c3ccf2) center/100% 8px no-repeat;border-radius:8px}
+#tijd::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:var(--oranje);border:3px solid #fff;box-shadow:0 1px 5px #17194d80}
+#tijd::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:var(--oranje);border:3px solid #fff;box-shadow:0 1px 5px #17194d80}
+button:disabled,#tijd:disabled{opacity:.45}
 .rij{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .rij button{min-height:54px;border-radius:18px;background:var(--zacht);color:var(--blauw)}
 .rij #speel{background:var(--oranje);color:#1d1036;font:400 21px/1 var(--kop)}
@@ -45,8 +46,15 @@ h1{font:400 28px/1.05 var(--kop);margin:0;color:var(--blauw)}
 <input id="tijd" type="range" min="0" max="1000" value="0" aria-label="Tijd in de rally" disabled>
 <div class="rij"><button id="speel" disabled>Pauze</button><button id="traag" aria-pressed="false" disabled>Slow motion</button></div></div></section>
 </main>
-<script>addEventListener('error',()=>{const m=document.getElementById('laden');if(m)m.textContent='Het 3D-beeld kon hier niet laden. Controleer je internet en open de pagina opnieuw.'},true);addEventListener('unhandledrejection',()=>{const m=document.getElementById('laden');if(m)m.textContent='Het 3D-beeld kon hier niet laden. Open de pagina opnieuw.'})</script>
-<script type="module" src="v2/scene.js"></script>
+<script>
+/* laden met een zichtbare melding: bij een fout of vastloper staat op het scherm bij welke stap het misging */
+(()=>{let stap='bestanden',klaar=false;const t0=Date.now(),laden=document.getElementById('laden');
+const meld=(kop,uitleg)=>{if(klaar)return;laden.innerHTML='<b></b><small></small><button type="button">Probeer opnieuw</button>';laden.children[0].textContent=kop;laden.children[1].textContent='Stap: '+stap+' ('+Math.round((Date.now()-t0)/1000)+' s). '+(uitleg||'');laden.children[2].onclick=()=>location.reload()};
+const fout=e=>meld('Het 3D-beeld kon niet laden',String(e&&(e.message||e)||'onbekende fout').slice(0,160)+(e&&e.stack?' · '+String(e.stack).split('\n').slice(0,2).join(' ').replace(/https?:\/\/[^ ]*\//g,'').slice(0,120):''));
+addEventListener('error',e=>{if(e.message)fout(e.error||e.message)});addEventListener('unhandledrejection',e=>fout(e.reason));
+setTimeout(()=>meld('Het laden duurt langer dan normaal','Wacht nog even of probeer het opnieuw.'),20000);
+const s=document.createElement('script');s.src='v3/rally.js';s.onload=()=>window.startRally?startRally(s=>{stap=s;if(!s)klaar=true}).catch(fout):fout('Het programma startte niet');s.onerror=()=>fout('Een bestand (v3/rally.js) kwam niet binnen. Controleer je internet.');document.body.append(s)})();
+</script>
 <script>
 /* Op een toestel met de test-app bewaart diens service worker elke geopende pagina als offline startpagina.
    Zet daar na het laden de echte startpagina van de app weer terug. */
