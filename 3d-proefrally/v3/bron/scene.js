@@ -3,10 +3,18 @@ import { maakPodium } from './podium.js';
 import { maakRally, HIT, LAND, DUUR } from './rally.js';
 import { V } from './uiterlijk.js';
 const $ = i => document.getElementById(i), beeld = $('podium'), rustig = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-await Promise.race([document.fonts.load('40px "Lilita One"'), new Promise(r => setTimeout(r, 1500))]).catch(() => { });
-const logo = await new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = new URL('logo.png', import.meta.url).href; });
-const pod = await maakPodium(beeld, logo), r = maakRally(pod.spelers);
+const wacht = ms => new Promise(r => setTimeout(r, ms));
+/* start alles; stap(tekst) meldt waar we zijn, zodat een fout of vastloper te herleiden is. Niets hier wacht onbegrensd. */
+window.startRally = async function (stap) {
+stap('letters'); await Promise.race([document.fonts.load('40px "Lilita One"'), wacht(1500)]).catch(() => { });
+stap('logo'); const logo = await Promise.race([new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = 'v3/logo.png'; }), wacht(4000).then(() => null)]);
+/* een telefoon kan het 3D-beeld tijdens het opbouwen loslaten: dan nog een keer proberen */
+let pod; for (let n = 1; !pod; n++) {
+  stap('zaal en spelers' + (n > 1 ? `, poging ${n}` : '')); await wacht(30);
+  try { pod = await maakPodium(beeld, logo); if (pod.R.getContext().isContextLost()) throw new Error('3D-beeld losgelaten'); }
+  catch (e) { pod = null; beeld.querySelectorAll('canvas').forEach(c => c.remove()); if (n > 2) throw e; await wacht(700); }
+}
+stap('rally'); await wacht(20); const r = maakRally(pod.spelers);
 const scene = {
   poseB: r.poseB, voetB: r.voetB, poseO: r.poseO, voetO: r.voetO, pos: r.pos, shuttle: r.shuttle, smash: HIT.smash,
   raak: Object.entries(r.raak).map(([s, p]) => ({ t: HIT[s], p })), land: { t: LAND, p: V(.72, 0, .24) },
@@ -56,6 +64,7 @@ function lus(nu) {
   if (!loopt) { meet = []; over = 20; if (mt) toon(-1); return; }
   t += Math.min(e, .05) * (traag ? .25 : 1); if (t >= DUUR) t -= DUUR; toon(mt ? -1 : Math.min(e, .05) * (traag ? .25 : 1)); past(e);
 }
-pod.maat(); pod.kies(scene, t); await pod.warm(); toon(-1); knop(); $('laden').remove(); for (const b of document.querySelectorAll('button,input')) b.disabled = false;
+stap('eerste beeld'); await wacht(20); pod.maat(); pod.kies(scene, t); rest(); knop(); stap(''); $('laden').remove(); for (const b of document.querySelectorAll('button,input')) b.disabled = false;
 window.SCENE = { pod, scene, zet(x) { loopt = false; knop(); t = x; toon(-1); }, get staat() { return { t, loopt, trap }; } };
 requestAnimationFrame(lus);
+};
