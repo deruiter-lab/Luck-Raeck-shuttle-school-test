@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8">
+<title>Shuttle-school in 3D: proefrally</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Een badmintonrally met 3D-spelers, naast de huidige animatie van de Shuttle-school.">
+<meta property="og:title" content="Shuttle-school in 3D: proefrally">
+<meta property="og:description" content="Een badmintonrally met 3D-spelers, naast de huidige animatie van de Shuttle-school.">
+<link rel="icon" href="../icon-192.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--blauw:#2130b8;--diep:#141c78;--oranje:#f07f1a;--ink:#17194d}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--blauw);color:#fff;font:700 16px/1.4 Nunito,system-ui,sans-serif;overflow:hidden}
+main{height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;max-width:1100px;margin:auto}
+button{font:inherit;color:inherit;border:0;cursor:pointer;min-height:44px;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:3px solid #ffd34d;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head><body><main>
+<style>
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px}
+h1{font:400 25px/1.05 "Lilita One",Nunito,sans-serif;margin:0}
+.keus{display:flex;background:var(--diep);border-radius:14px;padding:4px;flex:none}
+.keus button{background:none;border-radius:10px;padding:0 15px;min-height:40px}
+.keus button[aria-pressed=true]{background:#fff;color:var(--ink)}
+</style>
+<header><h1>Proefrally</h1><div class="keus" role="group" aria-label="Welke animatie"><button id="k-nieuw" aria-pressed="true">Nieuw 3D</button><button id="k-nu" aria-pressed="false">Huidige</button></div></header>
+<style>
+#beeld{position:relative;overflow:hidden;background:#cfdcf5;touch-action:pan-y}
+#beeld canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#oud{position:absolute;inset:0;display:grid;place-items:center;background:#e4ecfa;padding:0}
+#oud svg{width:100%;height:auto;max-height:100%}
+#beeld::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 62%,rgba(10,14,60,.28))}
+#oud[hidden]{display:none}
+#slag{position:absolute;left:14px;top:12px;margin:0;color:var(--ink);pointer-events:none;transition:opacity .2s;text-shadow:0 0 12px #fff,0 0 4px #fff}
+#slag,#meld{z-index:1}
+#slag b{display:block;font:400 34px/1 "Lilita One",Nunito,sans-serif}
+#slag span{font-size:16px}
+#meld{position:absolute;inset:auto 16px 16px;margin:0;color:var(--ink);background:#fff;border-radius:12px;padding:10px 14px}
+#meld:empty{display:none}
+#start{position:absolute;inset:0;z-index:2;width:100%;height:100%;background:rgba(20,28,120,.18);display:grid;place-items:center;font:400 24px/1 "Lilita One",Nunito,sans-serif}
+#start span{background:var(--oranje);color:#1b1035;border-radius:18px;padding:18px 28px;box-shadow:0 6px 0 #b85a08}
+#start[hidden]{display:none}
+</style>
+<div id="beeld"><div id="oud" hidden></div><p id="slag"><b></b><span></span></p><button id="start" hidden><span>Start de rally</span></button><p id="meld">3D-beeld laden…</p></div>
+<style>
+footer{padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:grid;gap:10px}
+.rij{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.af{display:grid;grid-template-columns:104px minmax(0,1fr) 116px;gap:10px;align-items:center}
+.rij button,.af button{background:var(--diep);border-radius:12px;padding:0 6px}
+.rij button[aria-pressed=true],.af button[aria-pressed=true]{background:#fff;color:var(--ink)}
+.af #speel{background:var(--oranje);color:#1b1035}
+#tijd{width:100%;accent-color:var(--oranje);height:28px;margin:0}
+footer p{margin:0;font-size:14px;color:#d5dbff}
+</style>
+<footer>
+<div class="af"><button id="speel">Pauze</button><input id="tijd" type="range" min="0" max="1000" value="0" aria-label="Tijd in de rally"><button id="traag" aria-pressed="false">Slow motion</button></div>
+<div class="rij" id="cams" role="group" aria-label="Camera"><button data-c="zij" aria-pressed="true">Van opzij</button><button data-c="mee" aria-pressed="false">Meekijken</button><button data-c="top" aria-pressed="false">Van boven</button></div>
+<p id="fps">Veeg over het beeld om de camera te draaien.</p>
+</footer></main>
+<script>var S={current:"Mik"} /* de huidige animatie tekent Blauw dan als Mik */</script>
+<script src="oude-animatie.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js"}}</script>
+<script type="module" src="scene.js"></script>
+<script>addEventListener('error',e=>{const m=document.getElementById('meld');if(m&&m.textContent.startsWith('3D'))m.textContent='Het 3D-beeld kon hier niet laden. Controleer je internet en open de pagina opnieuw.'},true)</script>
+<script>
+/* Op een toestel met de test-app bewaart diens service worker elke geopende pagina als offline startpagina.
+   Zet daar na het laden de echte startpagina van de app weer terug. */
+if('caches' in window&&navigator.serviceWorker?.controller)addEventListener('load',()=>setTimeout(async()=>{try{
+  const app=new URL('../index.html',location.href).href,vers=app+'?vers='+Date.now();
+  const res=await fetch(vers,{cache:'no-store'});if(!res.ok)return;
+  for(const naam of await caches.keys()){if(!naam.startsWith('shuttle-test-'))continue;
+    const c=await caches.open(naam);if(await c.match(app))await c.put(app,res.clone());await c.delete(vers)}
+}catch(e){}},1500));
+</script>
+</body></html>
