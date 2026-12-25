@@ -1,18 +1,18 @@
 /* De rally: wie doet wat op welk moment, en waar vliegt de shuttle. Tijden in seconden, afstanden in meters. */
 import * as THREE from 'three';
-import { Player, footwork, poseTrack, READY, smooth, clamp } from './speler.js';
+import { Player, hang, footwork, poseTrack, READY, smooth, clamp } from './speler.js';
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
 export const DUUR = 10.4;
 export const HIT = { serve: 1.1, clear: 2.85, smash: 4.6, blok: 5.05, netdrop: 6.2 }, LAND = 7.0;
 
 /* voetenstand: [voor/achter, opzij, uitdraai] */
-const S = {
+export const S = {
   klaar: { R: [.06, .19, 14], L: [-.04, -.19, -14] }, serve: { R: [-.17, .1, 40], L: [.17, -.06, 0] },
   zij: { R: [-.27, .12, 70], L: [.2, -.04, 15] }, schaar: { R: [.2, .12, 5], L: [-.2, -.08, -20] },
   uitval: { R: [.5, .06, 0], L: [-.42, -.1, -45] }, blok: { R: [.2, .32, 25], L: [-.08, -.2, -10] }, rust: { R: [0, .11, 10], L: [0, -.11, -10] }
 };
 /* slagen, tijd ten opzichte van het raakmoment */
-const boven = (T, o = {}) => [
+export const boven = (T, o = {}) => [
   [T - .62, { hip: -58, chest: -72, lean: 0, side: 6, cr: .1, rh: [-.02, .02, .2], rd: [.1, 1, -.1], lh: [.16, .3, -.08], el: [-.6, -.3, .6] }],
   [T - .3, { hip: -56, chest: -76, lean: -12, side: 10, cr: o.jump ? .16 : .09, rh: [-.08, .14, .17], rd: [-.25, .95, -.2], lh: [.14, .36, -.06], el: [-.75, .1, .6] }],
   [T - .15, { hip: -34, chest: -52, lean: -14, side: 12, cr: .02, air: o.jump ? .24 : .05, rh: [-.05, .2, .1], rd: [-.72, -.65, .1], lh: [.24, .16, -.1], el: [-.2, .8, .6], face: .3 }],
@@ -22,14 +22,24 @@ const boven = (T, o = {}) => [
   [T + .24, { hip: 22, chest: 40, lean: o.jump ? 32 : 20, side: 2, cr: .13, air: 0, rh: [.24, -.22, -.24], rd: [.15, -.85, -.5], lh: [-.1, -.2, -.18], el: [.2, -.3, .9], face: .3 }],
   [T + .5, { hip: 6, chest: 8, lean: 16, cr: .1, rh: [.26, -.2, -.08], rd: [.7, .1, -.55] }],
   [T + .75, { cr: .06 }]];
-const klaar = { hip: -8 }, split = t => [[t - .12, { cr: .06 }], [t + .02, { cr: .03, air: .045 }], [t + .14, { cr: .14 }]];
-const blij = t => [0, 1, 2].flatMap(i => [[t + i * .42, { hip: 0, chest: 0, lean: 6, cr: .12, rh: [.14, .1, .14], rd: [.1, 1, .15], lh: [.18, .06, -.12], face: .8 }], [t + i * .42 + .2, { hip: 0, chest: 0, lean: -7, cr: 0, air: .15, rh: [.04, .4, .1], rd: [-.05, 1, .15], lh: [.05, .4, -.1], face: 1 }]]);
-const startB = { hip: -30, chest: -36, lean: 4, side: 0, cr: .04, rh: [-.12, -.26, .16], rd: [-.45, .55, .5], lh: [.34, -.07, .06], el: [-.7, -.2, .6] };
+export const klaar = { hip: -8 }, split = t => [[t - .12, { cr: .06 }], [t + .02, { cr: .03, air: .045 }], [t + .14, { cr: .14 }]];
+export const blij = t => [0, 1, 2].flatMap(i => [[t + i * .42, { hip: 0, chest: 0, lean: 6, cr: .12, rh: [.14, .1, .14], rd: [.1, 1, .15], lh: [.18, .06, -.12], face: .8 }], [t + i * .42 + .2, { hip: 0, chest: 0, lean: -7, cr: 0, air: .15, rh: [.04, .4, .1], rd: [-.05, 1, .15], lh: [.05, .4, -.1], face: 1 }]]);
+export const startB = { hip: -30, chest: -36, lean: 4, side: 0, cr: .04, rh: [-.01, -.21, .25], rd: [-.32, .82, .46], lh: [.34, -.07, .06], el: [-.5, -.7, .05] };
 
-export function maakRally(scene, kleuren) {
+/* onderhandse service op tijdstip T, met de shuttle in de andere hand */
+export const opslag = T => [[T - .5, startB],
+  [T - .24, { hip: -34, chest: -44, lean: 4, cr: .07, rh: [-.17, -.23, .26], rd: [-.6, -.08, .8], lh: [.34, -.08, .06], el: [-.3, -.85, 0] }],
+  [T - .165, { hip: -26, chest: -33, lean: 5, cr: .07, rh: [-.1, -.35, .22], rd: [-.55, -.52, .62], lh: [.32, -.03, .03], el: [-.5, -.45, .3] }],
+  [T - .08, { hip: -14, chest: -18, lean: 6, cr: .06, rh: [.06, -.33, .12], rd: [-.45, -.85, .2], lh: [.3, .03, -.02], el: [-.6, -.2, .6] }],
+  [T, { hip: -2, chest: -4, lean: 6, cr: .04, rh: [.27, -.3, .04], rd: [.55, -.83, 0], lh: [.2, .1, -.1], el: [-.5, -.4, .7], face: .3 }],
+  [T + .13, { hip: 10, chest: 16, lean: 0, cr: .02, rh: [.33, .12, -.1], rd: [.62, .77, -.1], lh: [.1, .05, -.18], el: [.1, -.6, .8], face: .2 }],
+  [T + .3, { hip: 14, chest: 24, lean: 0, cr: .02, rh: [.17, .27, -.2], rd: [-.3, .85, -.4], lh: [.08, -.05, -.18], el: [.4, -.5, .7] }], [T + .7, klaar]];
+
+export function maakRally(spelers) {
   const H = HIT;
   const poseB = poseTrack([[0, startB], [H.serve - .5, startB],
-    [H.serve - .24, { hip: -34, chest: -44, lean: 4, cr: .07, rh: [-.2, -.27, .18], rd: [-.86, -.3, .3], lh: [.34, -.08, .06], el: [-.7, -.2, .6] }],
+    [H.serve - .24, { hip: -34, chest: -44, lean: 4, cr: .07, rh: [-.17, -.23, .26], rd: [-.6, -.08, .8], lh: [.34, -.08, .06], el: [-.3, -.85, 0] }],
+    [H.serve - .165, { hip: -26, chest: -33, lean: 5, cr: .07, rh: [-.1, -.35, .22], rd: [-.55, -.52, .62], lh: [.32, -.03, .03], el: [-.5, -.45, .3] }],
     [H.serve - .08, { hip: -14, chest: -18, lean: 6, cr: .06, rh: [.06, -.33, .12], rd: [-.45, -.85, .2], lh: [.3, .03, -.02], el: [-.6, -.2, .6] }],
     [H.serve, { hip: -2, chest: -4, lean: 6, cr: .04, rh: [.27, -.3, .04], rd: [.55, -.83, 0], lh: [.2, .1, -.1], el: [-.5, -.4, .7], face: .3 }],
     [H.serve + .13, { hip: 10, chest: 16, lean: 0, cr: .02, rh: [.33, .12, -.1], rd: [.62, .77, -.1], lh: [.1, .05, -.18], el: [.1, -.6, .8], face: .2 }],
@@ -67,7 +77,7 @@ export function maakRally(scene, kleuren) {
     { t0: 6.36, t1: 7.06, x: 1.72, z: 0, n: 3, last: 'R', stance: S.uitval, h: .1 },
     { t0: 7.6, t1: 8.2, x: 2.05, z: 0, n: 2, last: 'L', stance: S.rust },
     { t0: 8.95, t1: 10.1, x: 2.7, z: -.6, n: 4, last: 'R', stance: S.klaar }]);
-  const blauw = new Player(scene, kleuren.blauw, 1, poseB, voetB), oranje = new Player(scene, kleuren.oranje, -1, poseO, voetO);
+  const { blauw, oranje } = spelers; Object.assign(blauw, { pose: poseB, feet: voetB }); Object.assign(oranje, { pose: poseO, feet: voetO });
 
   /* raakpunten volgen uit de houding: het racket raakt de shuttle dus altijd echt */
   const c = { serve: blauw.solve(H.serve).blade, clear: oranje.solve(H.clear).blade, smash: blauw.solve(H.smash).blade, blok: oranje.solve(H.blok).blade, netdrop: blauw.solve(H.netdrop).blade };
@@ -82,13 +92,12 @@ export function maakRally(scene, kleuren) {
   const pos = (f, t) => bez(f.p, 1 - (1 - clamp((t - f.t0) / (f.t1 - f.t0), 0, 1)) ** f.e);
   function shuttle(t) {
     if (t < H.serve) {
-      const h = blauw.solve(t).lhand.add(V(.03, -.02, 0)), k = clamp((t - H.serve + .2) / .2, 0, 1), h0 = blauw.solve(H.serve - .2).lhand.add(V(.03, -.02, 0));
-      const p = k > 0 ? h0.lerp(c.serve, k * k) : h; return { p, dir: V(.1, -1, 0), zicht: t > .02 };
+      const k = clamp((t - H.serve + .2) / .2, 0, 1), h = hang(blauw.solve(Math.min(t, H.serve - .2))); if (k > 0) { h.p.lerp(c.serve, k * k); h.dir.lerp(V(.1, -1, 0), k).normalize(); } return { p: h.p, dir: h.dir, zicht: t > .02 };
     }
     const f = vlucht.find(f => t < f.t1);
     if (f) { const p = pos(f, t), q = pos(f, Math.min(f.t1, t + .012)), o = pos(f, Math.max(f.t0, t - .012)); return { p, dir: q.sub(o).normalize(), zicht: true, f }; }
     const k = clamp((t - LAND) / .5, 0, 1), p = land.clone().add(V(k * .13, Math.abs(Math.sin(k * Math.PI * 2)) * .09 * (1 - k), k * .04)); const a = smooth(k * 1.4);
     return { p, dir: V(a * .97, -1 + a * .82, 0).normalize(), zicht: t < DUUR - .3, ligt: 1 };
   }
-  return { blauw, oranje, shuttle, raak: c, vlucht, pos };
+  return { poseB, voetB, poseO, voetO, shuttle, raak: c, vlucht, pos };
 }
