@@ -1,11 +1,12 @@
 {
- "bree-klem-accenta": 282816,
- "bree-klem-accentb": 287424,
- "bree-klem-accentc": 283968,
- "bree-klem-hoofda": 277920,
- "bree-klem-hoofdb": 284544,
- "bree-klem-hoofdc": 293472,
- "bree-klem-kleina": 292896,
- "bree-klem-kleinb": 302400,
- "bree-klem-kleinc": 271296
+ "bree-score-a1": 27648,
+ "bree-score-a2": 28224,
+ "bree-score-b1": 36576,
+ "bree-score-b2": 40320,
+ "bree-score-c1": 45216,
+ "bree-score-c2": 44640,
+ "bree-score-d1": 79200,
+ "bree-score-d2": 78624,
+ "bree-score-e1": 24768,
+ "bree-score-e2": 26496
 }
