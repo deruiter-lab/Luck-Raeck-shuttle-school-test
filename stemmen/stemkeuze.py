@@ -22,6 +22,8 @@ try:
     stemmen = json.loads(vraag('voices/list'))
 except urllib.error.HTTPError as e:
     print('stemmenlijst: HTTP', e.code, e.read()[:500])
+    if e.code == 401:
+        raise SystemExit('Azure weigert de sleutel.')
     stemmen = []
 velden = ('ShortName', 'Gender', 'Locale', 'VoiceType', 'Status', 'StyleList', 'SecondaryLocaleList', 'VoiceTag')
 bruikbaar = [{k: s[k] for k in velden if k in s} for s in stemmen
