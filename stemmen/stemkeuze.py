@@ -68,7 +68,7 @@ with open(f'{UIT}/verslag.json', 'w', encoding='utf-8') as f:
 uitf = f'{UIT}/uitgeschreven.json'
 tekst = json.load(open(uitf, encoding='utf-8')) if os.path.exists(uitf) else {}
 STT = (f'https://{REG}.stt.speech.microsoft.com/speech/recognition/conversation/'
-       'cognitiveservices/v1?language=nl-NL&format=detailed')
+       'cognitiveservices/v1?language=nl-NL&format=detailed&wordLevelTimestamps=true')
 for f in sorted(os.listdir(UIT)):
     naam = f[:-4]
     if not f.endswith('.mp3') or naam in tekst:
@@ -81,7 +81,8 @@ for f in sorted(os.listdir(UIT)):
     try:
         r = json.load(urllib.request.urlopen(req, timeout=60))
         beste = (r.get('NBest') or [{}])[0]
-        tekst[naam] = {'tekst': beste.get('Lexical', ''), 'zekerheid': beste.get('Confidence')}
+        tekst[naam] = {'tekst': beste.get('Lexical', ''), 'zekerheid': beste.get('Confidence'),
+                       'woorden': [[w['Word'], w['Offset'] / 1e7, w['Duration'] / 1e7] for w in beste.get('Words', [])]}
     except Exception as e:
         print('uitschrijven', naam, e)
     time.sleep(0.5)
