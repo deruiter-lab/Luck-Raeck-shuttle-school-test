@@ -1,0 +1,26 @@
+name: Opnames van Bree (Shuttle-school 2.0)
+on:
+  push:
+    branches: ['claude/project-thread-uwcz23']
+    paths: ['stemmen/bree.json', 'stemmen/bree.py']
+permissions:
+  contents: write
+concurrency: bree
+jobs:
+  opnemen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: ffmpeg en numpy klaarzetten
+        run: |
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -q numpy
+      - name: Inspreken en controleren
+        env:
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+        run: |
+          git config user.name "stemmen-bot"
+          git config user.email "stemmen-bot@users.noreply.github.com"
+          python3 stemmen/bree.py
