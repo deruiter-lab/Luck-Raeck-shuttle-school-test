@@ -1,142 +1,138 @@
 {
  "stemmen": [
   {
-   "id": "colette-vrolijk",
-   "naam": "Colette, vrolijk",
-   "stem": "nl-NL-ColetteNeural",
-   "voor": "<prosody pitch='+8%' rate='+4%'>",
-   "na": "</prosody>",
-   "omschrijving": "iets hoger en vlotter"
-  },
-  {
-   "id": "colette-jong",
-   "naam": "Colette, jong",
-   "stem": "nl-NL-ColetteNeural",
-   "voor": "<prosody pitch='+14%' rate='+8%'>",
-   "na": "</prosody>",
-   "omschrijving": "hoger en vlotter"
-  },
-  {
-   "id": "colette-jonger",
-   "naam": "Colette, jonger",
-   "stem": "nl-NL-ColetteNeural",
-   "voor": "<prosody pitch='+20%' rate='+10%'>",
-   "na": "</prosody>",
-   "omschrijving": "nog hoger en vlotter"
-  },
-  {
-   "id": "colette-levendig",
-   "naam": "Colette, levendig",
-   "stem": "nl-NL-ColetteNeural",
-   "voor": "<prosody pitch='+16%' rate='+10%' range='+30%'>",
-   "na": "</prosody>",
-   "omschrijving": "hoger, met meer melodie"
-  },
-  {
-   "id": "fenna-vrolijk",
-   "naam": "Fenna, vrolijk",
-   "stem": "nl-NL-FennaNeural",
-   "voor": "<prosody pitch='+8%' rate='+4%'>",
-   "na": "</prosody>",
-   "omschrijving": "iets hoger en vlotter"
-  },
-  {
-   "id": "fleur",
-   "naam": "Fleur",
-   "stem": "nl-NL-Fleur:MAI-Voice-2",
-   "voor": "",
-   "na": "",
-   "omschrijving": "nieuwe Nederlandse stem"
-  },
-  {
-   "id": "harper",
-   "naam": "Harper",
-   "stem": "nl-NL-Harper:MAI-Voice-2.1",
-   "voor": "",
-   "na": "",
-   "omschrijving": "nieuwe Nederlandse stem"
-  },
-  {
-   "id": "fenna-hd",
-   "naam": "Fenna HD",
-   "stem": "nl-NL-Fenna:DragonLatestNeural",
-   "voor": "",
-   "na": "",
-   "omschrijving": "nieuwe versie van Fenna"
-  },
-  {
    "id": "bree",
    "naam": "Bree",
    "stem": "en-US-Bree:DragonHDLatestNeural",
    "voor": "<lang xml:lang='nl-NL'>",
-   "na": "</lang>",
-   "omschrijving": "meertalige stem, let op een accent"
-  },
-  {
-   "id": "emma",
-   "naam": "Emma",
-   "stem": "en-US-Emma:DragonHDLatestNeural",
-   "voor": "<lang xml:lang='nl-NL'>",
-   "na": "</lang>",
-   "omschrijving": "meertalige stem, let op een accent"
-  },
-  {
-   "id": "jelly",
-   "naam": "Jelly",
-   "stem": "en-US-Jelly:DragonHDOmniLatestNeural",
-   "voor": "<mstts:express-as style='excited'><lang xml:lang='nl-NL'>",
-   "na": "</lang></mstts:express-as>",
-   "omschrijving": "meertalige stem, let op een accent"
-  },
-  {
-   "id": "shimmer",
-   "naam": "Shimmer",
-   "stem": "en-US-ShimmerTurboMultilingualNeural",
-   "voor": "<lang xml:lang='nl-NL'>",
-   "na": "</lang>",
-   "omschrijving": "meertalige stem, let op een accent"
+   "na": "</lang>"
   }
  ],
  "zinnen": [
   {
-   "id": "welkom",
-   "tekst": "Hoi! Ik ben Lucy. Welkom bij niveau 1! Hier leer je de basis van badminton.",
-   "ssml": "Hoi! Ik ben Lucy. Welkom bij niveau één! Hier leer je de basis van badminton."
+   "id": "teaser1a",
+   "tekst": "Hoi! Ik ben Lucy! Nog heel even geduld, want hier gaat binnenkort de Shuttle-school van Luck Raeck open. Samen ontdekken we alles over badminton: van je eerste service tot een keiharde smash! Je speelt spannende wedstrijden, verdient shuttles en haalt je eigen diploma. Durf jij het straks op te nemen tegen Noor, Mo en Lisa? Pak je racket er maar vast bij. Tot snel!",
+   "ssml": "Hoi! Ik ben Lucy! Nog heel even geduld, want hier gaat binnenkort de Shuttle-school van Luk Raak open. Samen ontdekken we alles over bedminton: van je eerste service tot een keiharde smash! Je speelt spannende wedstrijden, verdient shuttles en haalt je eigen diploma. Durf jij het straks op te nemen tegen Noor, Moo en Lisa? Pak je racket er maar vast bij. Tot snel!"
   },
   {
-   "id": "stand",
-   "tekst": "Het staat 29 – 28. Wie 29 heeft, wint de rally. Wat nu?",
-   "ssml": "Het staat negenentwintig, achtentwintig. Wie negenentwintig heeft, wint de rally. Wat nu?"
+   "id": "teaser1b",
+   "tekst": "Hoi! Ik ben Lucy! Nog heel even geduld, want hier gaat binnenkort de Shuttle-school van Luck Raeck open. Samen ontdekken we alles over badminton: van je eerste service tot een keiharde smash! Je speelt spannende wedstrijden, verdient shuttles en haalt je eigen diploma. Durf jij het straks op te nemen tegen Noor, Mo en Lisa? Pak je racket er maar vast bij. Tot snel!",
+   "ssml": "Hoi! Ik ben Lucy! Nog heel even geduld, want hier gaat binnenkort de Shuttle-school van Luk Raak open. Samen ontdekken we alles over bedminton: van je eerste service tot een keiharde smash! Je speelt spannende wedstrijden, verdient shuttles en haalt je eigen diploma. Durf jij het straks op te nemen tegen Noor, Moo en Lisa? Pak je racket er maar vast bij. Tot snel!"
   },
   {
-   "id": "set",
-   "tekst": "Set gewonnen met 30 – 28!",
-   "ssml": "Set gewonnen met dertig, achtentwintig!"
+   "id": "teaser1c",
+   "tekst": "Hoi! Ik ben Lucy! Nog heel even geduld, want hier gaat binnenkort de Shuttle-school van Luck Raeck open. Samen ontdekken we alles over badminton: van je eerste service tot een keiharde smash! Je speelt spannende wedstrijden, verdient shuttles en haalt je eigen diploma. Durf jij het straks op te nemen tegen Noor, Mo en Lisa? Pak je racket er maar vast bij. Tot snel!",
+   "ssml": "Hoi! Ik ben Lucy! Nog heel even geduld, want hier gaat binnenkort de Shuttle-school van Luk Raak open. Samen ontdekken we alles over bedminton: van je eerste service tot een keiharde smash! Je speelt spannende wedstrijden, verdient shuttles en haalt je eigen diploma. Durf jij het straks op te nemen tegen Noor, Moo en Lisa? Pak je racket er maar vast bij. Tot snel!"
   },
   {
-   "id": "mo",
-   "tekst": "Dubbel. De service gaat naar Mo, maar zijn partner Lisa slaat hem terug. Wat beslis jij: fout, let of geen fout?",
-   "ssml": "Dubbel. De service gaat naar Moo, maar zijn partner Lisa slaat hem terug. Wat beslis jij: fout, let of geen fout?"
+   "id": "teaser2a",
+   "tekst": "Psst! Hoor je dat? Daar vliegt een shuttle over het net! Ik ben Lucy, en ik verklap je alvast een geheimpje. Binnenkort opent de Shuttle-school van Luck Raeck. Vijf niveaus vol badminton, spannende wedstrijden, en voor wie het aandurft: een echt diploma! Meer zeg ik nog niet. Tot gauw op de baan!",
+   "ssml": "Psst! Hoor je dat? Daar vliegt een shuttle over het net! Ik ben Lucy, en ik verklap je alvast een geheimpje. Binnenkort opent de Shuttle-school van Luk Raak. Vijf niveaus vol bedminton, spannende wedstrijden, en voor wie het aandurft: een echt diploma! Meer zeg ik nog niet. Tot gauw op de baan!"
   },
   {
-   "id": "maat",
-   "tekst": "Blauw serveert en raakt de shuttle boven de 1,15 meter.",
-   "ssml": "Blauw serveert en raakt de shuttle boven de één meter vijftien."
+   "id": "teaser2b",
+   "tekst": "Psst! Hoor je dat? Daar vliegt een shuttle over het net! Ik ben Lucy, en ik verklap je alvast een geheimpje. Binnenkort opent de Shuttle-school van Luck Raeck. Vijf niveaus vol badminton, spannende wedstrijden, en voor wie het aandurft: een echt diploma! Meer zeg ik nog niet. Tot gauw op de baan!",
+   "ssml": "Psst! Hoor je dat? Daar vliegt een shuttle over het net! Ik ben Lucy, en ik verklap je alvast een geheimpje. Binnenkort opent de Shuttle-school van Luk Raak. Vijf niveaus vol bedminton, spannende wedstrijden, en voor wie het aandurft: een echt diploma! Meer zeg ik nog niet. Tot gauw op de baan!"
   },
   {
-   "id": "slagen",
-   "tekst": "Welke slag is dit: lob, drive of smash?",
-   "ssml": "Welke slag is dit: lob, drive of smash?"
+   "id": "bad-a",
+   "tekst": "Hier leer je de basis van badminton.",
+   "ssml": "Hier leer je de basis van badminton."
   },
   {
-   "id": "kort",
+   "id": "bad-e",
+   "tekst": "Hier leer je de basis van badminton.",
+   "ssml": "Hier leer je de basis van bedminton."
+  },
+  {
+   "id": "bad-e2",
+   "tekst": "Badminton is leuk!",
+   "ssml": "Bedminton is leuk!"
+  },
+  {
+   "id": "ll",
+   "tekst": "Welkom bij de Shuttle-school van Luck Raeck!",
+   "ssml": "Welkom bij de Shuttle-school van Luk Raak!"
+  },
+  {
+   "id": "ll2",
+   "tekst": "Welkom bij de Shuttle-school van Luck Raeck!",
+   "ssml": "Welkom bij de shuttleschool van Luk Raak!"
+  },
+  {
+   "id": "w-lob",
    "tekst": "Lob?",
    "ssml": "Lob?"
   },
   {
-   "id": "juichen",
-   "tekst": "Goed zo! Je hebt alle vragen goed!",
-   "ssml": "Goed zo! Je hebt alle vragen goed!"
+   "id": "w-drop",
+   "tekst": "Drop?",
+   "ssml": "Drop?"
+  },
+  {
+   "id": "w-clear",
+   "tekst": "Clear?",
+   "ssml": "Clear?"
+  },
+  {
+   "id": "w-drive",
+   "tekst": "Drive?",
+   "ssml": "Drive?"
+  },
+  {
+   "id": "w-smash",
+   "tekst": "Smash?",
+   "ssml": "Smash?"
+  },
+  {
+   "id": "w-let",
+   "tekst": "Let?",
+   "ssml": "Let?"
+  },
+  {
+   "id": "w-fout",
+   "tekst": "Fout?",
+   "ssml": "Fout?"
+  },
+  {
+   "id": "w-in",
+   "tekst": "In?",
+   "ssml": "In?"
+  },
+  {
+   "id": "w-uit",
+   "tekst": "Uit?",
+   "ssml": "Uit?"
+  },
+  {
+   "id": "w-netdrop",
+   "tekst": "Netdrop?",
+   "ssml": "Netdrop?"
+  },
+  {
+   "id": "w-lob2",
+   "tekst": "Lob?",
+   "ssml": "Een lob?"
+  },
+  {
+   "id": "w-lob3",
+   "tekst": "Lob?",
+   "ssml": "Lop?"
+  },
+  {
+   "id": "w-lob4",
+   "tekst": "Lob?",
+   "ssml": "Lobb?"
+  },
+  {
+   "id": "w-mo",
+   "tekst": "Mo wint de set met 21 – 18.",
+   "ssml": "Mo wint de set met eenentwintig, achttien."
+  },
+  {
+   "id": "w-stand",
+   "tekst": "3 – 2?",
+   "ssml": "Drie, twee?"
   }
  ]
 }
