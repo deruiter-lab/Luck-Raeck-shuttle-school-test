@@ -2,17 +2,109 @@
  "stemmen": [
   {
    "id": "fenna",
-   "stem": "nl-NL-FennaNeural"
+   "naam": "Fenna",
+   "stem": "nl-NL-FennaNeural",
+   "voor": "",
+   "na": "",
+   "omschrijving": "gewone instelling"
   },
   {
-   "id": "maarten",
-   "stem": "nl-NL-MaartenNeural"
+   "id": "fenna-vrolijk",
+   "naam": "Fenna, vrolijk",
+   "stem": "nl-NL-FennaNeural",
+   "voor": "<prosody pitch='+8%' rate='+4%'>",
+   "na": "</prosody>",
+   "omschrijving": "iets hoger en vlotter"
+  },
+  {
+   "id": "colette",
+   "naam": "Colette",
+   "stem": "nl-NL-ColetteNeural",
+   "voor": "",
+   "na": "",
+   "omschrijving": "gewone instelling"
+  },
+  {
+   "id": "colette-vrolijk",
+   "naam": "Colette, vrolijk",
+   "stem": "nl-NL-ColetteNeural",
+   "voor": "<prosody pitch='+8%' rate='+4%'>",
+   "na": "</prosody>",
+   "omschrijving": "iets hoger en vlotter"
+  },
+  {
+   "id": "ava",
+   "naam": "Ava",
+   "stem": "en-US-AvaMultilingualNeural",
+   "voor": "<lang xml:lang='nl-NL'>",
+   "na": "</lang>",
+   "omschrijving": "meertalige stem, let op een accent"
+  },
+  {
+   "id": "emma",
+   "naam": "Emma",
+   "stem": "en-US-EmmaMultilingualNeural",
+   "voor": "<lang xml:lang='nl-NL'>",
+   "na": "</lang>",
+   "omschrijving": "meertalige stem, let op een accent"
+  },
+  {
+   "id": "seraphina",
+   "naam": "Seraphina",
+   "stem": "de-DE-SeraphinaMultilingualNeural",
+   "voor": "<lang xml:lang='nl-NL'>",
+   "na": "</lang>",
+   "omschrijving": "meertalige stem, let op een accent"
+  },
+  {
+   "id": "vivienne",
+   "naam": "Vivienne",
+   "stem": "fr-FR-VivienneMultilingualNeural",
+   "voor": "<lang xml:lang='nl-NL'>",
+   "na": "</lang>",
+   "omschrijving": "meertalige stem, let op een accent"
   }
  ],
  "zinnen": [
   {
-   "id": "test",
-   "ssml": "Hoi! Ik ben Lucky."
+   "id": "welkom",
+   "tekst": "Hoi! Ik ben Lucky. Welkom bij niveau 1! Hier leer je de basis van badminton.",
+   "ssml": "Hoi! Ik ben Lucky. Welkom bij niveau één! Hier leer je de basis van badminton."
+  },
+  {
+   "id": "stand",
+   "tekst": "Het staat 29 – 28. Wie 29 heeft, wint de rally. Wat nu?",
+   "ssml": "Het staat negenentwintig, achtentwintig. Wie negenentwintig heeft, wint de rally. Wat nu?"
+  },
+  {
+   "id": "set",
+   "tekst": "Set gewonnen met 30 – 28!",
+   "ssml": "Set gewonnen met dertig, achtentwintig!"
+  },
+  {
+   "id": "mo",
+   "tekst": "Dubbel. De service gaat naar Mo, maar zijn partner Lisa slaat hem terug. Wat beslis jij: fout, let of geen fout?",
+   "ssml": "Dubbel. De service gaat naar Moo, maar zijn partner Lisa slaat hem terug. Wat beslis jij: fout, let of geen fout?"
+  },
+  {
+   "id": "maat",
+   "tekst": "Blauw serveert en raakt de shuttle boven de 1,15 meter.",
+   "ssml": "Blauw serveert en raakt de shuttle boven de één meter vijftien."
+  },
+  {
+   "id": "slagen",
+   "tekst": "Welke slag is dit: lob, drive of smash?",
+   "ssml": "Welke slag is dit: lob, drive of smash?"
+  },
+  {
+   "id": "kort",
+   "tekst": "Lob?",
+   "ssml": "Lob?"
+  },
+  {
+   "id": "juichen",
+   "tekst": "Goed zo! Je hebt alle vragen goed!",
+   "ssml": "Goed zo! Je hebt alle vragen goed!"
   }
  ]
 }
