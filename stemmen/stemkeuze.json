@@ -10,49 +10,54 @@
  ],
  "zinnen": [
   {
-   "id": "klem-accenta",
-   "tekst": "Hoi! Ik ben Lucy! Wil jij weten hoe badminton echt werkt? Binnenkort opent hier de Shuttle-school van Luck Raeck: een app vol vragen, filmpjes en spelletjes over de regels. Wanneer is de shuttle in, en wanneer is hij uit? Wie mag er serveren? En hoe tel je de punten? Je ontdekt het allemaal, je spaart shuttles, en je haalt je eigen diploma! Zo stap jij straks superslim de baan op. Nog heel even geduld. Tot snel!",
-   "ssml": "Hoi! Ik ben Lucy! Wil jij weten hoe bedminton echt werkt? Binnenkort opent hier de Shuttle-school van Luk Ráák: een app vol vragen, filmpjes en spelletjes over de regels. Wanneer is de shuttle in, en wanneer is hij uit? Wie mag er serveren? En hoe tel je de punten? Je ontdekt het alle maal, je spaart shuttles, en je haalt je eigen diploma! Zo stap jij straks superslim de baan op. Nog heel even geduld. Tot snel!"
+   "id": "score-a1",
+   "tekst": "Jij wint de set met 21 – 18.",
+   "ssml": "Jij wint de set met eenentwintig achttien."
   },
   {
-   "id": "klem-accentb",
-   "tekst": "Hoi! Ik ben Lucy! Wil jij weten hoe badminton echt werkt? Binnenkort opent hier de Shuttle-school van Luck Raeck: een app vol vragen, filmpjes en spelletjes over de regels. Wanneer is de shuttle in, en wanneer is hij uit? Wie mag er serveren? En hoe tel je de punten? Je ontdekt het allemaal, je spaart shuttles, en je haalt je eigen diploma! Zo stap jij straks superslim de baan op. Nog heel even geduld. Tot snel!",
-   "ssml": "Hoi! Ik ben Lucy! Wil jij weten hoe bedminton echt werkt? Binnenkort opent hier de Shuttle-school van Luk Ráák: een app vol vragen, filmpjes en spelletjes over de regels. Wanneer is de shuttle in, en wanneer is hij uit? Wie mag er serveren? En hoe tel je de punten? Je ontdekt het alle maal, je spaart shuttles, en je haalt je eigen diploma! Zo stap jij straks superslim de baan op. Nog heel even geduld. Tot snel!"
+   "id": "score-a2",
+   "tekst": "Jij wint de set met 21 – 18.",
+   "ssml": "Jij wint de set met eenentwintig achttien."
   },
   {
-   "id": "klem-accentc",
-   "tekst": "Hoi! Ik ben Lucy! Wil jij weten hoe badminton echt werkt? Binnenkort opent hier de Shuttle-school van Luck Raeck: een app vol vragen, filmpjes en spelletjes over de regels. Wanneer is de shuttle in, en wanneer is hij uit? Wie mag er serveren? En hoe tel je de punten? Je ontdekt het allemaal, je spaart shuttles, en je haalt je eigen diploma! Zo stap jij straks superslim de baan op. Nog heel even geduld. Tot snel!",
-   "ssml": "Hoi! Ik ben Lucy! Wil jij weten hoe bedminton echt werkt? Binnenkort opent hier de Shuttle-school van Luk Ráák: een app vol vragen, filmpjes en spelletjes over de regels. Wanneer is de shuttle in, en wanneer is hij uit? Wie mag er serveren? En hoe tel je de punten? Je ontdekt het alle maal, je spaart shuttles, en je haalt je eigen diploma! Zo stap jij straks superslim de baan op. Nog heel even geduld. Tot snel!"
+   "id": "score-b1",
+   "tekst": "Het staat 22 – 21. Is de set klaar?",
+   "ssml": "Het staat tweeëntwintig eenentwintig. Is de set klaar?"
   },
   {
-   "id": "klem-hoofda",
-   "tekst": "Hoi! Ik ben Lucy! Wil jij weten hoe badminton echt werkt? Binnenkort opent hier de Shuttle-school van Luck Raeck: een app vol vragen, filmpjes en spelletjes over de regels. Wanneer is de shuttle in, en wanneer is hij uit? Wie mag er serveren? En hoe tel je de punten? Je ontdekt het allemaal, je spaart shuttles, en je haalt je eigen diploma! Zo stap jij straks superslim de baan op. Nog heel even geduld. Tot snel!",
-   "ssml": "Hoi! Ik ben Lucy! Wil jij weten hoe bedminton echt werkt? Binnenkort opent hier de Shuttle-school van Luk RAAK: een app vol vragen, filmpjes en spelletjes over de regels. Wanneer is de shuttle in, en wanneer is hij uit? Wie mag er serveren? En hoe tel je de punten? Je ontdekt het alle maal, je spaart shuttles, en je haalt je eigen diploma! Zo stap jij straks superslim de baan op. Nog heel even geduld. Tot snel!"
+   "id": "score-b2",
+   "tekst": "Het staat 22 – 21. Is de set klaar?",
+   "ssml": "Het staat tweeëntwintig eenentwintig. Is de set klaar?"
   },
   {
-   "id": "klem-hoofdb",
-   "tekst": "Hoi! Ik ben Lucy! Wil jij weten hoe badminton echt werkt? Binnenkort opent hier de Shuttle-school van Luck Raeck: een app vol vragen, filmpjes en spelletjes over de regels. Wanneer is de shuttle in, en wanneer is hij uit? Wie mag er serveren? En hoe tel je de punten? Je ontdekt het allemaal, je spaart shuttles, en je haalt je eigen diploma! Zo stap jij straks superslim de baan op. Nog heel even geduld. Tot snel!",
-   "ssml": "Hoi! Ik ben Lucy! Wil jij weten hoe bedminton echt werkt? Binnenkort opent hier de Shuttle-school van Luk RAAK: een app vol vragen, filmpjes en spelletjes over de regels. Wanneer is de shuttle in, en wanneer is hij uit? Wie mag er serveren? En hoe tel je de punten? Je ontdekt het alle maal, je spaart shuttles, en je haalt je eigen diploma! Zo stap jij straks superslim de baan op. Nog heel even geduld. Tot snel!"
+   "id": "score-c1",
+   "tekst": "Het staat 7 – 5. Er is een let. Wat is daarna de stand?",
+   "ssml": "Het staat zeven vijf. Er is een let. Wat is daarna de stand?"
   },
   {
-   "id": "klem-hoofdc",
-   "tekst": "Hoi! Ik ben Lucy! Wil jij weten hoe badminton echt werkt? Binnenkort opent hier de Shuttle-school van Luck Raeck: een app vol vragen, filmpjes en spelletjes over de regels. Wanneer is de shuttle in, en wanneer is hij uit? Wie mag er serveren? En hoe tel je de punten? Je ontdekt het allemaal, je spaart shuttles, en je haalt je eigen diploma! Zo stap jij straks superslim de baan op. Nog heel even geduld. Tot snel!",
-   "ssml": "Hoi! Ik ben Lucy! Wil jij weten hoe bedminton echt werkt? Binnenkort opent hier de Shuttle-school van Luk RAAK: een app vol vragen, filmpjes en spelletjes over de regels. Wanneer is de shuttle in, en wanneer is hij uit? Wie mag er serveren? En hoe tel je de punten? Je ontdekt het alle maal, je spaart shuttles, en je haalt je eigen diploma! Zo stap jij straks superslim de baan op. Nog heel even geduld. Tot snel!"
+   "id": "score-c2",
+   "tekst": "Het staat 7 – 5. Er is een let. Wat is daarna de stand?",
+   "ssml": "Het staat zeven vijf. Er is een let. Wat is daarna de stand?"
   },
   {
-   "id": "klem-kleina",
-   "tekst": "Hoi! Ik ben Lucy! Wil jij weten hoe badminton echt werkt? Binnenkort opent hier de Shuttle-school van Luck Raeck: een app vol vragen, filmpjes en spelletjes over de regels. Wanneer is de shuttle in, en wanneer is hij uit? Wie mag er serveren? En hoe tel je de punten? Je ontdekt het allemaal, je spaart shuttles, en je haalt je eigen diploma! Zo stap jij straks superslim de baan op. Nog heel even geduld. Tot snel!",
-   "ssml": "Hoi! Ik ben Lucy! Wil jij weten hoe bedminton echt werkt? Binnenkort opent hier de Shuttle-school van luk ráák: een app vol vragen, filmpjes en spelletjes over de regels. Wanneer is de shuttle in, en wanneer is hij uit? Wie mag er serveren? En hoe tel je de punten? Je ontdekt het alle maal, je spaart shuttles, en je haalt je eigen diploma! Zo stap jij straks superslim de baan op. Nog heel even geduld. Tot snel!"
+   "id": "score-d1",
+   "tekst": "De uitslag is 21 – 18, 19 – 21, 21 – 15 voor Tim. Wie heeft de partij gewonnen?",
+   "ssml": "De uitslag is eenentwintig achttien, negentien eenentwintig, eenentwintig vijftien voor Tim. Wie heeft de partij gewonnen?"
   },
   {
-   "id": "klem-kleinb",
-   "tekst": "Hoi! Ik ben Lucy! Wil jij weten hoe badminton echt werkt? Binnenkort opent hier de Shuttle-school van Luck Raeck: een app vol vragen, filmpjes en spelletjes over de regels. Wanneer is de shuttle in, en wanneer is hij uit? Wie mag er serveren? En hoe tel je de punten? Je ontdekt het allemaal, je spaart shuttles, en je haalt je eigen diploma! Zo stap jij straks superslim de baan op. Nog heel even geduld. Tot snel!",
-   "ssml": "Hoi! Ik ben Lucy! Wil jij weten hoe bedminton echt werkt? Binnenkort opent hier de Shuttle-school van luk ráák: een app vol vragen, filmpjes en spelletjes over de regels. Wanneer is de shuttle in, en wanneer is hij uit? Wie mag er serveren? En hoe tel je de punten? Je ontdekt het alle maal, je spaart shuttles, en je haalt je eigen diploma! Zo stap jij straks superslim de baan op. Nog heel even geduld. Tot snel!"
+   "id": "score-d2",
+   "tekst": "De uitslag is 21 – 18, 19 – 21, 21 – 15 voor Tim. Wie heeft de partij gewonnen?",
+   "ssml": "De uitslag is eenentwintig achttien, negentien eenentwintig, eenentwintig vijftien voor Tim. Wie heeft de partij gewonnen?"
   },
   {
-   "id": "klem-kleinc",
-   "tekst": "Hoi! Ik ben Lucy! Wil jij weten hoe badminton echt werkt? Binnenkort opent hier de Shuttle-school van Luck Raeck: een app vol vragen, filmpjes en spelletjes over de regels. Wanneer is de shuttle in, en wanneer is hij uit? Wie mag er serveren? En hoe tel je de punten? Je ontdekt het allemaal, je spaart shuttles, en je haalt je eigen diploma! Zo stap jij straks superslim de baan op. Nog heel even geduld. Tot snel!",
-   "ssml": "Hoi! Ik ben Lucy! Wil jij weten hoe bedminton echt werkt? Binnenkort opent hier de Shuttle-school van luk ráák: een app vol vragen, filmpjes en spelletjes over de regels. Wanneer is de shuttle in, en wanneer is hij uit? Wie mag er serveren? En hoe tel je de punten? Je ontdekt het alle maal, je spaart shuttles, en je haalt je eigen diploma! Zo stap jij straks superslim de baan op. Nog heel even geduld. Tot snel!"
+   "id": "score-e1",
+   "tekst": "Staat het 20 – 20? Dan speel je door.",
+   "ssml": "Staat het twintig twintig? Dan speel je door."
+  },
+  {
+   "id": "score-e2",
+   "tekst": "Staat het 20 – 20? Dan speel je door.",
+   "ssml": "Staat het twintig twintig? Dan speel je door."
   }
  ]
 }
