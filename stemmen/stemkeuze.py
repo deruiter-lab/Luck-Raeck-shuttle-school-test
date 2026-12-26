@@ -18,7 +18,11 @@ def vraag(pad, ssml=None):
     return urllib.request.urlopen(req, timeout=90).read()
 
 
-stemmen = json.loads(vraag('voices/list'))
+try:
+    stemmen = json.loads(vraag('voices/list'))
+except urllib.error.HTTPError as e:
+    print('stemmenlijst: HTTP', e.code, e.read()[:500])
+    stemmen = []
 velden = ('ShortName', 'Gender', 'Locale', 'VoiceType', 'Status', 'StyleList', 'SecondaryLocaleList', 'VoiceTag')
 bruikbaar = [{k: s[k] for k in velden if k in s} for s in stemmen
              if s['Gender'] == 'Female' and (s['Locale'].startswith('nl-') or 'nl-NL' in s.get('SecondaryLocaleList', []))]
@@ -47,6 +51,7 @@ for stem in P['stemmen']:
                 break
             except urllib.error.HTTPError as e:
                 verslag[naam] = f'HTTP {e.code} {e.reason}'
+                print(naam, verslag[naam], e.read()[:500])
                 if e.code in (400, 401, 403):
                     break
                 time.sleep(10 * (poging + 1))

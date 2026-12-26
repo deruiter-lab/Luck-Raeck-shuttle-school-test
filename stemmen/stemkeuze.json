@@ -1,1 +1,18 @@
-{"stemmen": [], "zinnen": []}
+{
+ "stemmen": [
+  {
+   "id": "fenna",
+   "stem": "nl-NL-FennaNeural"
+  },
+  {
+   "id": "maarten",
+   "stem": "nl-NL-MaartenNeural"
+  }
+ ],
+ "zinnen": [
+  {
+   "id": "test",
+   "ssml": "Hoi! Ik ben Lucky."
+  }
+ ]
+}
