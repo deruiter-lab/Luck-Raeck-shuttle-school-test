@@ -84,8 +84,8 @@
  "zinnen": [
   {
    "id": "welkom",
-   "tekst": "Hoi! Ik ben Lucky. Welkom bij niveau 1! Hier leer je de basis van badminton.",
-   "ssml": "Hoi! Ik ben Lucky. Welkom bij niveau één! Hier leer je de basis van badminton."
+   "tekst": "Hoi! Ik ben Lucy. Welkom bij niveau 1! Hier leer je de basis van badminton.",
+   "ssml": "Hoi! Ik ben Lucy. Welkom bij niveau één! Hier leer je de basis van badminton."
   },
   {
    "id": "stand",
