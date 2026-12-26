@@ -1,6 +1,6 @@
 """Spreekt de proefzinnen uit stemmen/stemkeuze.json in met elke stem daarin en zet ze in stemkeuze/.
 Bewaart ook de lijst met stemmen die Azure voor Nederlands aanbiedt. Raakt de app niet."""
-import json, os, time, urllib.error, urllib.request
+import json, os, subprocess, time, urllib.error, urllib.request
 
 KEY = os.environ['AZURE_SPEECH_KEY'].strip()
 REG = os.environ['AZURE_SPEECH_REGION'].strip().lower()
@@ -63,3 +63,27 @@ for stem in P['stemmen']:
         time.sleep(3.1)  # gratis tegoed: hoogstens 20 per minuut
 with open(f'{UIT}/verslag.json', 'w', encoding='utf-8') as f:
     json.dump(verslag, f, ensure_ascii=False, indent=1)
+
+# laat Azure elke opname uitschrijven, om te controleren of de tekst goed te verstaan is
+uitf = f'{UIT}/uitgeschreven.json'
+tekst = json.load(open(uitf, encoding='utf-8')) if os.path.exists(uitf) else {}
+STT = (f'https://{REG}.stt.speech.microsoft.com/speech/recognition/conversation/'
+       'cognitiveservices/v1?language=nl-NL&format=detailed')
+for f in sorted(os.listdir(UIT)):
+    naam = f[:-4]
+    if not f.endswith('.mp3') or naam in tekst:
+        continue
+    wav = subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-i', f'{UIT}/{f}', '-ar', '16000', '-ac', '1',
+                          '-f', 'wav', '-'], capture_output=True, check=True).stdout
+    req = urllib.request.Request(STT, data=wav, headers={
+        'Ocp-Apim-Subscription-Key': KEY, 'Accept': 'application/json',
+        'Content-Type': 'audio/wav; codecs=audio/pcm; samplerate=16000'})
+    try:
+        r = json.load(urllib.request.urlopen(req, timeout=60))
+        beste = (r.get('NBest') or [{}])[0]
+        tekst[naam] = {'tekst': beste.get('Lexical', ''), 'zekerheid': beste.get('Confidence')}
+    except Exception as e:
+        print('uitschrijven', naam, e)
+    time.sleep(0.5)
+with open(uitf, 'w', encoding='utf-8') as f:
+    json.dump(tekst, f, ensure_ascii=False, indent=1)

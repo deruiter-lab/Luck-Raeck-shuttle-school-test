@@ -1,12 +1,100 @@
 {
  "stemmen": [
   {
+   "id": "colette-vrolijk",
+   "naam": "Colette, vrolijk",
+   "stem": "nl-NL-ColetteNeural",
+   "voor": "<prosody pitch='+8%' rate='+4%'>",
+   "na": "</prosody>",
+   "omschrijving": "iets hoger en vlotter"
+  },
+  {
    "id": "colette-jong",
    "naam": "Colette, jong",
    "stem": "nl-NL-ColetteNeural",
    "voor": "<prosody pitch='+14%' rate='+8%'>",
    "na": "</prosody>",
    "omschrijving": "hoger en vlotter"
+  },
+  {
+   "id": "colette-jonger",
+   "naam": "Colette, jonger",
+   "stem": "nl-NL-ColetteNeural",
+   "voor": "<prosody pitch='+20%' rate='+10%'>",
+   "na": "</prosody>",
+   "omschrijving": "nog hoger en vlotter"
+  },
+  {
+   "id": "colette-levendig",
+   "naam": "Colette, levendig",
+   "stem": "nl-NL-ColetteNeural",
+   "voor": "<prosody pitch='+16%' rate='+10%' range='+30%'>",
+   "na": "</prosody>",
+   "omschrijving": "hoger, met meer melodie"
+  },
+  {
+   "id": "fenna-vrolijk",
+   "naam": "Fenna, vrolijk",
+   "stem": "nl-NL-FennaNeural",
+   "voor": "<prosody pitch='+8%' rate='+4%'>",
+   "na": "</prosody>",
+   "omschrijving": "iets hoger en vlotter"
+  },
+  {
+   "id": "fleur",
+   "naam": "Fleur",
+   "stem": "nl-NL-Fleur:MAI-Voice-2",
+   "voor": "",
+   "na": "",
+   "omschrijving": "nieuwe Nederlandse stem"
+  },
+  {
+   "id": "harper",
+   "naam": "Harper",
+   "stem": "nl-NL-Harper:MAI-Voice-2.1",
+   "voor": "",
+   "na": "",
+   "omschrijving": "nieuwe Nederlandse stem"
+  },
+  {
+   "id": "fenna-hd",
+   "naam": "Fenna HD",
+   "stem": "nl-NL-Fenna:DragonLatestNeural",
+   "voor": "",
+   "na": "",
+   "omschrijving": "nieuwe versie van Fenna"
+  },
+  {
+   "id": "bree",
+   "naam": "Bree",
+   "stem": "en-US-Bree:DragonHDLatestNeural",
+   "voor": "<lang xml:lang='nl-NL'>",
+   "na": "</lang>",
+   "omschrijving": "meertalige stem, let op een accent"
+  },
+  {
+   "id": "emma",
+   "naam": "Emma",
+   "stem": "en-US-Emma:DragonHDLatestNeural",
+   "voor": "<lang xml:lang='nl-NL'>",
+   "na": "</lang>",
+   "omschrijving": "meertalige stem, let op een accent"
+  },
+  {
+   "id": "jelly",
+   "naam": "Jelly",
+   "stem": "en-US-Jelly:DragonHDOmniLatestNeural",
+   "voor": "<mstts:express-as style='excited'><lang xml:lang='nl-NL'>",
+   "na": "</lang></mstts:express-as>",
+   "omschrijving": "meertalige stem, let op een accent"
+  },
+  {
+   "id": "shimmer",
+   "naam": "Shimmer",
+   "stem": "en-US-ShimmerTurboMultilingualNeural",
+   "voor": "<lang xml:lang='nl-NL'>",
+   "na": "</lang>",
+   "omschrijving": "meertalige stem, let op een accent"
   }
  ],
  "zinnen": [
