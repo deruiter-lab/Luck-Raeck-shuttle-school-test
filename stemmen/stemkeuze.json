@@ -1,84 +1,12 @@
 {
  "stemmen": [
   {
-   "id": "fenna-vrolijk",
-   "naam": "Fenna, vrolijk",
-   "stem": "nl-NL-FennaNeural",
-   "voor": "<prosody pitch='+8%' rate='+4%'>",
-   "na": "</prosody>",
-   "omschrijving": "iets hoger en vlotter"
-  },
-  {
-   "id": "colette",
-   "naam": "Colette",
-   "stem": "nl-NL-ColetteNeural",
-   "voor": "",
-   "na": "",
-   "omschrijving": "gewone instelling"
-  },
-  {
-   "id": "colette-vrolijk",
-   "naam": "Colette, vrolijk",
-   "stem": "nl-NL-ColetteNeural",
-   "voor": "<prosody pitch='+8%' rate='+4%'>",
-   "na": "</prosody>",
-   "omschrijving": "iets hoger en vlotter"
-  },
-  {
    "id": "colette-jong",
    "naam": "Colette, jong",
    "stem": "nl-NL-ColetteNeural",
    "voor": "<prosody pitch='+14%' rate='+8%'>",
    "na": "</prosody>",
    "omschrijving": "hoger en vlotter"
-  },
-  {
-   "id": "colette-jonger",
-   "naam": "Colette, jonger",
-   "stem": "nl-NL-ColetteNeural",
-   "voor": "<prosody pitch='+20%' rate='+10%'>",
-   "na": "</prosody>",
-   "omschrijving": "nog hoger en vlotter"
-  },
-  {
-   "id": "colette-levendig",
-   "naam": "Colette, levendig",
-   "stem": "nl-NL-ColetteNeural",
-   "voor": "<prosody pitch='+16%' rate='+10%' range='+30%'>",
-   "na": "</prosody>",
-   "omschrijving": "hoger, met meer melodie"
-  },
-  {
-   "id": "ava",
-   "naam": "Ava",
-   "stem": "en-US-AvaMultilingualNeural",
-   "voor": "<lang xml:lang='nl-NL'>",
-   "na": "</lang>",
-   "omschrijving": "meertalige stem, let op een accent"
-  },
-  {
-   "id": "emma",
-   "naam": "Emma",
-   "stem": "en-US-EmmaMultilingualNeural",
-   "voor": "<lang xml:lang='nl-NL'>",
-   "na": "</lang>",
-   "omschrijving": "meertalige stem, let op een accent"
-  },
-  {
-   "id": "seraphina",
-   "naam": "Seraphina",
-   "stem": "de-DE-SeraphinaMultilingualNeural",
-   "voor": "<lang xml:lang='nl-NL'>",
-   "na": "</lang>",
-   "omschrijving": "meertalige stem, let op een accent"
-  },
-  {
-   "id": "vivienne",
-   "naam": "Vivienne",
-   "stem": "fr-FR-VivienneMultilingualNeural",
-   "voor": "<lang xml:lang='nl-NL'>",
-   "na": "</lang>",
-   "omschrijving": "meertalige stem, let op een accent"
   }
  ],
  "zinnen": [
