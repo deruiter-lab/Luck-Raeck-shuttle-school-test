@@ -1,0 +1,386 @@
+{
+ "bree-juichen": {
+  "tekst": "goed zo je hebt alle vragen goed",
+  "zekerheid": 0.9166263
+ },
+ "bree-kort": {
+  "tekst": "loop",
+  "zekerheid": 0.33508754
+ },
+ "bree-maat": {
+  "tekst": "blauw serveert en raakte shuttle boven de één meter vijftien",
+  "zekerheid": 0.8602832
+ },
+ "bree-mo": {
+  "tekst": "dubbel de service gaat naar mo maar zijn partner lisa slaat hem terug wat beslis jij fout let of geen fout",
+  "zekerheid": 0.8446797
+ },
+ "bree-set": {
+  "tekst": "set gewonnen met dertig achtentwintig",
+  "zekerheid": 0.8997253
+ },
+ "bree-slagen": {
+  "tekst": "welke slag is dit lob drive of smash",
+  "zekerheid": 0.86188745
+ },
+ "bree-stand": {
+  "tekst": "het staat negenentwintig achtentwintig wie negenentwintig heeft winterrally wat nu",
+  "zekerheid": 0.7541426
+ },
+ "bree-welkom": {
+  "tekst": "hoi ik ben lucy welkom bij niveau één hier leer je de basis van badminton",
+  "zekerheid": 0.92970806
+ },
+ "colette-jong-juichen": {
+  "tekst": "goed zo je hebt alle vragen goed",
+  "zekerheid": 0.84930694
+ },
+ "colette-jong-kort": {
+  "tekst": "loop",
+  "zekerheid": 0.36521262
+ },
+ "colette-jong-maat": {
+  "tekst": "blauw serveert en raakte shuttle boven de één meter vijftien",
+  "zekerheid": 0.82101977
+ },
+ "colette-jong-mo": {
+  "tekst": "dubbel de service gaat naar moe waar zijn partner lisa slaat hem terug wat beslis jij fout let of geen fout",
+  "zekerheid": 0.81298244
+ },
+ "colette-jong-set": {
+  "tekst": "zet gewonnen met dertig achtentwintig",
+  "zekerheid": 0.84463704
+ },
+ "colette-jong-slagen": {
+  "tekst": "welke slag is dit lob drive of smash",
+  "zekerheid": 0.8184874
+ },
+ "colette-jong-stand": {
+  "tekst": "het staat negenentwintig achtentwintig die negenentwintig heeft winter rally wat nu",
+  "zekerheid": 0.8140031
+ },
+ "colette-jong-welkom": {
+  "tekst": "hoi ik ben lucy welkom bij niveau één hier leer je de basis van badminton",
+  "zekerheid": 0.8318692
+ },
+ "colette-jonger-juichen": {
+  "tekst": "goed zo je hebt alle vragen goed",
+  "zekerheid": 0.91400445
+ },
+ "colette-jonger-kort": {
+  "tekst": "job",
+  "zekerheid": 0.1374576
+ },
+ "colette-jonger-maat": {
+  "tekst": "blauw serveert en raakte suttle boven de één meter vijftien",
+  "zekerheid": 0.81424063
+ },
+ "colette-jonger-mo": {
+  "tekst": "dubbel de service gaat naar moe maar zijn partner lisa slaat hem terug wat beslis jij fout let of geen fout",
+  "zekerheid": 0.79871964
+ },
+ "colette-jonger-set": {
+  "tekst": "zit gewonnen met dertig achtentwintig",
+  "zekerheid": 0.67674774
+ },
+ "colette-jonger-slagen": {
+  "tekst": "welke slag is dit lob drive of smash",
+  "zekerheid": 0.79115605
+ },
+ "colette-jonger-stand": {
+  "tekst": "het staat negenentwintig achtentwintig wie negenentwintig heeft winter rally wat nu",
+  "zekerheid": 0.86205864
+ },
+ "colette-jonger-welkom": {
+  "tekst": "hoi ik ben lucy welkom bij niveau één hier leer je de basis van badminton",
+  "zekerheid": 0.87197465
+ },
+ "colette-levendig-juichen": {
+  "tekst": "goed zo je hebt alle vragen goed",
+  "zekerheid": 0.9336513
+ },
+ "colette-levendig-kort": {
+  "tekst": "loop",
+  "zekerheid": 0.38861266
+ },
+ "colette-levendig-maat": {
+  "tekst": "blauw serveert en raakte shuttle boven de één meter vijftien",
+  "zekerheid": 0.8005394
+ },
+ "colette-levendig-mo": {
+  "tekst": "dubbel de service gaat naar moe waar zijn partner lisa slaat hem terug wat beslis jij fout let of geen fout",
+  "zekerheid": 0.8261168
+ },
+ "colette-levendig-set": {
+  "tekst": "zet gewonnen met dertig achtentwintig",
+  "zekerheid": 0.8767229
+ },
+ "colette-levendig-slagen": {
+  "tekst": "welke slag is dit lob drive of smash",
+  "zekerheid": 0.8096453
+ },
+ "colette-levendig-stand": {
+  "tekst": "het staat negenentwintig achtentwintig wie negenentwintig heeft winter rally wat nu",
+  "zekerheid": 0.8935538
+ },
+ "colette-levendig-welkom": {
+  "tekst": "hoi ik ben lucy welkom bij niveau één hier leer je de basis van badminton",
+  "zekerheid": 0.8480671
+ },
+ "colette-vrolijk-juichen": {
+  "tekst": "goed zo je hebt alle vragen goed",
+  "zekerheid": 0.8107964
+ },
+ "colette-vrolijk-kort": {
+  "tekst": "loop",
+  "zekerheid": 0.18795724
+ },
+ "colette-vrolijk-maat": {
+  "tekst": "blauw serveert en raakte shuttle boven de één meter vijftien",
+  "zekerheid": 0.818787
+ },
+ "colette-vrolijk-mo": {
+  "tekst": "dubbel de service gaat naar moe waar zijn partner lisa slaat hem terug wat beslis jij fout let of geen fout",
+  "zekerheid": 0.8665341
+ },
+ "colette-vrolijk-set": {
+  "tekst": "zet gewonnen met dertig achtentwintig",
+  "zekerheid": 0.8726623
+ },
+ "colette-vrolijk-slagen": {
+  "tekst": "welke slag is dit lob drive of smash",
+  "zekerheid": 0.8523916
+ },
+ "colette-vrolijk-stand": {
+  "tekst": "het staat negenentwintig achtentwintig wie negenentwintig heeft winterrelly wat nu",
+  "zekerheid": 0.8624836
+ },
+ "colette-vrolijk-welkom": {
+  "tekst": "hoi ik ben luy welkom bij niveau één hier leer je de basis van badminton",
+  "zekerheid": 0.8448362
+ },
+ "emma-juichen": {
+  "tekst": "goed zo je hebt alle vragen goed",
+  "zekerheid": 0.9380434
+ },
+ "emma-kort": {
+  "tekst": "loop",
+  "zekerheid": 0.86975044
+ },
+ "emma-maat": {
+  "tekst": "blauw serveert en raakte shuttle boven de één meter vijftien",
+  "zekerheid": 0.8318431
+ },
+ "emma-mo": {
+  "tekst": "dubbel de service gaat naar mo maar zijn partner lisa slaat hem terug wat beslis jij fout let of geen fout",
+  "zekerheid": 0.9239428
+ },
+ "emma-set": {
+  "tekst": "set gewonnen met dertig achtentwintig",
+  "zekerheid": 0.87276506
+ },
+ "emma-slagen": {
+  "tekst": "welke slag is dit lob drive of smash",
+  "zekerheid": 0.93396556
+ },
+ "emma-stand": {
+  "tekst": "het staat negenentwintig achtentwintig wie negenentwintig heeft winter rally wat nu",
+  "zekerheid": 0.856507
+ },
+ "emma-welkom": {
+  "tekst": "hoi ik ben lucy welkom bij niveau één hier leer je de basis van badminton",
+  "zekerheid": 0.89733857
+ },
+ "fenna-hd-juichen": {
+  "tekst": "goed zo je hebt alle vragen goed",
+  "zekerheid": 0.9125426
+ },
+ "fenna-hd-kort": {
+  "tekst": "loop",
+  "zekerheid": 0.4083429
+ },
+ "fenna-hd-maat": {
+  "tekst": "blauw serveert en raakt de shuttle boven de één meter vijftien",
+  "zekerheid": 0.89220715
+ },
+ "fenna-hd-mo": {
+  "tekst": "dubbel de service gaat naar moe maar zijn partner lisa slaat hem terug. wat beslis jij fout let of geen fout",
+  "zekerheid": 0.9287504
+ },
+ "fenna-hd-set": {
+  "tekst": "set gewonnen met dertig achtentwintig",
+  "zekerheid": 0.8881104
+ },
+ "fenna-hd-slagen": {
+  "tekst": "welke slag is dit lob drive of smash",
+  "zekerheid": 0.908183
+ },
+ "fenna-hd-stand": {
+  "tekst": "het staat negenentwintig achtentwintig wie negenentwintig heeft wint de rally wat nu",
+  "zekerheid": 0.8936005
+ },
+ "fenna-hd-welkom": {
+  "tekst": "hoi ik ben lucy. welkom bij niveau één. hier leer je de basis van badminton",
+  "zekerheid": 0.9027724
+ },
+ "fenna-vrolijk-juichen": {
+  "tekst": "goed zo je hebt alle vragen goed",
+  "zekerheid": 0.8021586
+ },
+ "fenna-vrolijk-kort": {
+  "tekst": "lop",
+  "zekerheid": 0.14781906
+ },
+ "fenna-vrolijk-maat": {
+  "tekst": "blauw serveert en raakte shuttle boven de één meter vijftien",
+  "zekerheid": 0.78713524
+ },
+ "fenna-vrolijk-mo": {
+  "tekst": "dubbel de service gaat naar moe maar zijn partner lisa slaat hem terug wat beslis jij fout let of geen fout",
+  "zekerheid": 0.9877144
+ },
+ "fenna-vrolijk-set": {
+  "tekst": "zet gewonnen met dertig achtentwintig",
+  "zekerheid": 0.8675009
+ },
+ "fenna-vrolijk-slagen": {
+  "tekst": "welke slag is dit lob drive of smash",
+  "zekerheid": 0.8640545
+ },
+ "fenna-vrolijk-stand": {
+  "tekst": "het staat negenentwintig achtentwintig wie negenentwintig heeft wint de rally wat nu",
+  "zekerheid": 0.8171767
+ },
+ "fenna-vrolijk-welkom": {
+  "tekst": "hoi ik ben lucy welkom bij niveau één hier leer je de basis van badminton",
+  "zekerheid": 0.8309735
+ },
+ "fleur-juichen": {
+  "tekst": "goed zo je hebt alle vragen goed",
+  "zekerheid": 0.8945624
+ },
+ "fleur-kort": {
+  "tekst": "",
+  "zekerheid": 0.0
+ },
+ "fleur-maat": {
+  "tekst": "blauw serveert en raakt de shuttle boven de één meter vijftient",
+  "zekerheid": 0.76014185
+ },
+ "fleur-mo": {
+  "tekst": "dubbel de service gaat naar mo maar zijn partner lisa slaat hem terug wat beslis jij fout let of geen fout",
+  "zekerheid": 0.8939561
+ },
+ "fleur-set": {
+  "tekst": "zet gewonnen met dertig achtentwintig",
+  "zekerheid": 0.7600541
+ },
+ "fleur-slagen": {
+  "tekst": "welke slag is dit lob drive of smash",
+  "zekerheid": 0.8978719
+ },
+ "fleur-stand": {
+  "tekst": "het staat negenentwintig achtentwintig wie negenentwintig heeft wint de rally wat nu",
+  "zekerheid": 0.7837066
+ },
+ "fleur-welkom": {
+  "tekst": "hoi ik ben lucy welkom bij niveau één hier leer je de basis van badminton",
+  "zekerheid": 0.87965345
+ },
+ "harper-juichen": {
+  "tekst": "goed zo je hebt alle vragen goed",
+  "zekerheid": 0.93285596
+ },
+ "harper-kort": {
+  "tekst": "loop",
+  "zekerheid": 0.966815
+ },
+ "harper-maat": {
+  "tekst": "blauw serveert en raakt de shuttle boven de één meter vijftien",
+  "zekerheid": 0.89198077
+ },
+ "harper-mo": {
+  "tekst": "dubbel de service gaat naar mo maar zijn partner lisa slaat hem terug wat beslis jij fout let of geen fout",
+  "zekerheid": 0.8244952
+ },
+ "harper-set": {
+  "tekst": "set gewonnen met dertig achtentwintig",
+  "zekerheid": 0.9163149
+ },
+ "harper-slagen": {
+  "tekst": "welke slag is dit lob drive of smash",
+  "zekerheid": 0.86887395
+ },
+ "harper-stand": {
+  "tekst": "het staat negenentwintig achtentwintig wie negenentwintig heeft winter rally wat nu",
+  "zekerheid": 0.84420633
+ },
+ "harper-welkom": {
+  "tekst": "hoi ik ben lucy welkom bij niveau één hier leer je de basis van badminton",
+  "zekerheid": 0.8957942
+ },
+ "jelly-juichen": {
+  "tekst": "goed zo je hebt alle vragen goed",
+  "zekerheid": 0.8795095
+ },
+ "jelly-kort": {
+  "tekst": "loop",
+  "zekerheid": 0.4540467
+ },
+ "jelly-maat": {
+  "tekst": "blauw serveert en raakte chatel boven de één meter vijftien",
+  "zekerheid": 0.6492074
+ },
+ "jelly-mo": {
+  "tekst": "dubbel de service gaat naar mo maar zijn partner lisa slaat hem terug wat beslis jij fout let of geen fout",
+  "zekerheid": 0.86932254
+ },
+ "jelly-set": {
+  "tekst": "zet gewonnen met dertig acht en twintig",
+  "zekerheid": 0.89415
+ },
+ "jelly-slagen": {
+  "tekst": "welke slag is dit lab drive of smash",
+  "zekerheid": 0.92825276
+ },
+ "jelly-stand": {
+  "tekst": "het staat negen en twintig achtentwintig wie negenentwintig heeft winterrelli wat nu",
+  "zekerheid": 0.668602
+ },
+ "jelly-welkom": {
+  "tekst": "hoi ik ben lucy welkom bij niveau één hier leer je de basis van badminton",
+  "zekerheid": 0.87323356
+ },
+ "shimmer-juichen": {
+  "tekst": "goed zo je hebt alle vragen goed",
+  "zekerheid": 0.8718267
+ },
+ "shimmer-kort": {
+  "tekst": "loop",
+  "zekerheid": 0.72112834
+ },
+ "shimmer-maat": {
+  "tekst": "blauw serveert en raakte sutle boven de één meter vijftien",
+  "zekerheid": 0.8365271
+ },
+ "shimmer-mo": {
+  "tekst": "dubbel de service gaat naar moe maar zijn partner lisa slaat hem terug wat beslis jij fout let of geen fout",
+  "zekerheid": 0.925111
+ },
+ "shimmer-set": {
+  "tekst": "set gewonnen met dertig achtentwintig",
+  "zekerheid": 0.7601632
+ },
+ "shimmer-slagen": {
+  "tekst": "welke slag is dit lop drive of smash",
+  "zekerheid": 0.8095659
+ },
+ "shimmer-stand": {
+  "tekst": "het staat negenentwintig achtentwintig die negenentwintig heeft winter rally wat nu",
+  "zekerheid": 0.82878685
+ },
+ "shimmer-welkom": {
+  "tekst": "hoi ik ben lucy welkom bij niveau één hier leer je de basis van badminton",
+  "zekerheid": 0.8746928
+ }
+}
