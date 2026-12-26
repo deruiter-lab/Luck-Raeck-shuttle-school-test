@@ -382,5 +382,105 @@
  "shimmer-welkom": {
   "tekst": "hoi ik ben lucy welkom bij niveau één hier leer je de basis van badminton",
   "zekerheid": 0.8746928
+ },
+ "bree-bad-a": {
+  "tekst": "hier leer je de basis van badminton",
+  "zekerheid": 0.9700036
+ },
+ "bree-bad-e": {
+  "tekst": "hier leer je de basis van badminton",
+  "zekerheid": 0.8745319
+ },
+ "bree-bad-e2": {
+  "tekst": "adminton is leuk",
+  "zekerheid": 0.7107549
+ },
+ "bree-ll": {
+  "tekst": "welkom bij de shuttle schoon van lukraak",
+  "zekerheid": 0.83518595
+ },
+ "bree-ll2": {
+  "tekst": "welkom bij de shuttleschool van lukraak",
+  "zekerheid": 0.800433
+ },
+ "bree-teaser1a": {
+  "tekst": "hoi ik ben lucy nog heel even geduld want hier gaat binnenkort de shuttle school van lukraak open samen ontdekken we alles over badminton van je eerste service tot een keiharde smash je speelt spannende wedstrijden verdient shattles en haalt je eigen diploma durf jij het straks op te nemen tegen noor mo en lisa pak je racketterm er vast bij tot snel",
+  "zekerheid": 0.90845317
+ },
+ "bree-teaser1b": {
+  "tekst": "hey ik ben lucy nog heel even geduld want hier gaat binnenkort de shadowschool van lukraak open samen ontdekken we alles over badminton van je eerste service tot een keiharde smash je speelt spannende wedstrijden verdient shuttle s en haalt je eigen diploma durf jij het straks op te nemen tegen norm mo en lisa pak je racketter m er vast bij tot snel",
+  "zekerheid": 0.8722722
+ },
+ "bree-teaser1c": {
+  "tekst": "hoi ik ben lucy nog heel even geduld want hier gaat binnenkort de shuttle school van lukraak open samen ontdekken we alles over badminton van je eerste service tot een keiharde smash je speelt spannende wedstrijden verdient shuttles en haalt je eigen diploma durf jij het straks op te nemen tegen noor mo en lisa pak je racketter maar vast bij tot snel",
+  "zekerheid": 0.867474
+ },
+ "bree-teaser2a": {
+  "tekst": "best hoor je dat daar vliegt een shuttle over het net ik ben lucy en ik verklap je alvast een geheimpje binnenkort opent de shuttle school van lukraak vijf niveaus vol badminton spannende wedstrijden en voor wie het aandurft een echt diploma meer zeg ik nog niet tot gauw op de baan",
+  "zekerheid": 0.88114166
+ },
+ "bree-teaser2b": {
+  "tekst": "hoor je dat daar vliegt een shuttle over het net ik ben lucy en ik verklap je alvast een geheimpje binnenkort opent de shuttle school van lukraak vijf niveaus voor badminton spannende wedstrijden en voor wie het aandurft een echt diploma meer zeg ik nog niet tot gauw op de baan",
+  "zekerheid": 0.90281373
+ },
+ "bree-w-clear": {
+  "tekst": "",
+  "zekerheid": 0.0
+ },
+ "bree-w-drive": {
+  "tekst": "dr",
+  "zekerheid": 0.90102327
+ },
+ "bree-w-drop": {
+  "tekst": "drop",
+  "zekerheid": 0.602601
+ },
+ "bree-w-fout": {
+  "tekst": "fout",
+  "zekerheid": 0.8058149
+ },
+ "bree-w-in": {
+  "tekst": "in",
+  "zekerheid": 0.953058
+ },
+ "bree-w-let": {
+  "tekst": "",
+  "zekerheid": 0.0
+ },
+ "bree-w-lob": {
+  "tekst": "",
+  "zekerheid": 0.0
+ },
+ "bree-w-lob2": {
+  "tekst": "een lop",
+  "zekerheid": 0.51027286
+ },
+ "bree-w-lob3": {
+  "tekst": "lop",
+  "zekerheid": 0.52375036
+ },
+ "bree-w-lob4": {
+  "tekst": "",
+  "zekerheid": 0.0
+ },
+ "bree-w-mo": {
+  "tekst": "mo wint de set met eenentwintig achttien",
+  "zekerheid": 0.8409038
+ },
+ "bree-w-netdrop": {
+  "tekst": "",
+  "zekerheid": 0.0
+ },
+ "bree-w-smash": {
+  "tekst": "smash",
+  "zekerheid": 0.8250769
+ },
+ "bree-w-stand": {
+  "tekst": "drie twee",
+  "zekerheid": 0.9849747
+ },
+ "bree-w-uit": {
+  "tekst": "",
+  "zekerheid": 0.0
  }
 }
