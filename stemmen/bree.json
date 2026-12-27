@@ -3,8 +3,26 @@
 "id": "284aa43518",
 "s": "Welkom bij niveau één! Hier leer je de basis van bedminton.",
 "n": [
-1
-]
+1,
+30,
+31,
+32,
+33,
+34,
+35,
+36,
+37
+],
+"v": {
+"30": "Welkom bij niveau één! Hier leer je de basis van bedmintón.",
+"31": "Welkom bij niveau één! Hier leer je de basis van bed-min-ton.",
+"32": "Welkom bij niveau één! Hier leer je de basis van bedmin-tón.",
+"33": "Welkom bij niveau één! Hier leer je de basis van bedminton.",
+"34": "Welkom bij niveau één! Hier leer je de basis van bètminton.",
+"35": "Welkom bij niveau één! Hier leer je de basis van bedmintonn.",
+"36": "Welkom bij niveau één! Hier leer je de basis van bed min ton.",
+"37": "Welkom bij niveau één! Hier leer je de basis van bedmintòn."
+}
 },
 {
 "id": "a7b85058f1",
@@ -48,8 +66,30 @@
 "id": "c7cd543c2f",
 "s": "Bij bedminton sla je de shuttle met je racket over het net naar de ander. De ander slaat hem terug. Zo gaat de shuttle heen en weer. Dat noemen we dan een rally.",
 "n": [
-1
-]
+1,
+30,
+31,
+32,
+33,
+34,
+35,
+36,
+37,
+38,
+39
+],
+"v": {
+"30": "Bij bedmintón sla je de shuttle met je racket over het net naar de ander. De ander slaat hem terug. Zo gaat de shuttle heen en weer. Dát noemen we dan een rally.",
+"31": "Bij bed-min-ton sla je de shuttle met je racket over het net naar de ander. De ander slaat hem terug. Zo gaat de shuttle heen en weer. DAT noemen we dan een rally.",
+"32": "Bij bedmin-tón sla je de shuttle met je racket over het net naar de ander. De ander slaat hem terug. Zo gaat de shuttle heen en weer. Dát noemen we dan een rally!",
+"33": "Bij bedminton sla je de shuttle met je racket over het net naar de ander. De ander slaat hem terug. Zo gaat de shuttle heen en weer. DAT noemen we dan een rally!",
+"34": "Bij bètminton sla je de shuttle met je racket over het net naar de ander. De ander slaat hem terug. Zo gaat de shuttle heen en weer. Dát noemen we dan een rally.",
+"35": "Bij bedmintonn sla je de shuttle met je racket over het net naar de ander. De ander slaat hem terug. Zo gaat de shuttle heen en weer. DAT noemen we dan een rally.",
+"36": "Bij bed min ton sla je de shuttle met je racket over het net naar de ander. De ander slaat hem terug. Zo gaat de shuttle heen en weer. Dát noemen we dan een rally!",
+"37": "Bij bedmintòn sla je de shuttle met je racket over het net naar de ander. De ander slaat hem terug. Zo gaat de shuttle heen en weer. DAT noemen we dan een rally!",
+"38": "Bij bedmintón sla je de shuttle met je racket over het net naar de ander. De ander slaat hem terug. Zo gaat de shuttle heen en weer. DAT noemen we dan een rally!",
+"39": "Bij bed-min-ton sla je de shuttle met je racket over het net naar de ander. De ander slaat hem terug. Zo gaat de shuttle heen en weer. Dát noemen we dan een rally!"
+}
 },
 {
 "id": "f66ceacc26",
@@ -57,15 +97,49 @@
 "n": [
 1,
 2,
-3
-]
+3,
+30,
+31,
+32,
+33,
+34,
+35,
+36
+],
+"v": {
+"30": "Je wilt dat de shuttle bij de ander op de grond komt. Lukt dat? Dan heb je de rally gewonnen en krijg jíj een punt.",
+"31": "Je wilt dat de shuttle bij de ander op de grond komt. Lukt dat? Dan heb je de rally gewonnen en krijg JIJ een punt.",
+"32": "Je wilt dat de shuttle bij de ander op de grond komt. Lukt dat? Dan heb je de rally gewonnen en krijg jíj een punt!",
+"33": "Je wilt dat de shuttle bij de ander op de grond komt. Lukt dat? Dan heb je de rally gewonnen en krijg JIJ een punt!",
+"34": "Je wilt dat de shuttle bij de ander op de grond komt. Lukt dat? Dan heb je de rally gewonnen en krijg jìj een punt!",
+"35": "Je wilt dat de shuttle bij de ander op de grond komt. Lukt dat? Dan heb je de rally gewonnen en krijg jíj een punt!",
+"36": "Je wilt dat de shuttle bij de ander op de grond komt. Lukt dat? Dan heb je de rally gewonnen en krijg JIJ een punt!"
+}
 },
 {
 "id": "a74711bd2a",
 "s": "Je krijgt ook een punt als de ander een fout maakt. Bijvoorbeeld als de ander de shuttle in het net slaat.",
 "n": [
-1
-]
+1,
+30,
+31,
+32,
+33,
+34,
+35,
+36,
+37
+],
+"v": {
+"30": "Je krijgt ook een punt als de ander een fout maakt. Bijvoorbeeld als de ander de shuttle in het nét slaat.",
+"31": "Je krijgt ook een punt als de ander een fout maakt. Bijvoorbeeld als de ander de shuttle in het NET slaat.",
+"32": "Je krijgt ook een punt als de ander een fout maakt. Bijvoorbeeld als de ander de shuttle in het nét slaat!",
+"33": "Je krijgt ook een punt als de ander een fout maakt. Bijvoorbeeld als de ander de shuttle in het NET slaat!",
+"34": "Je krijgt ook een punt als de ander een fout maakt. Bijvoorbeeld als de ander de shuttle in het nèt slaat.",
+"35": "Je krijgt ook een punt als de ander een fout maakt. Bijvoorbeeld als de ander de shuttle in het nét slaat.",
+"36": "Je krijgt ook een punt als de ander een fout maakt. Bijvoorbeeld als de ander de shuttle in het NET slaat.",
+"37": "Je krijgt ook een punt als de ander een fout maakt. Bijvoorbeeld als de ander de shuttle in het nèt slaat!"
+}
 },
 {
 "id": "89a8bdc949",
@@ -85,8 +159,26 @@
 "id": "6b2d6d4d06",
 "s": "Wat is de bedoeling bij bedminton?",
 "n": [
-1
-]
+1,
+30,
+31,
+32,
+33,
+34,
+35,
+36,
+37
+],
+"v": {
+"30": "Wat is de bedoeling bij bedmintón?",
+"31": "Wat is de bedoeling bij bed-min-ton?",
+"32": "Wat is de bedoeling bij bedmin-tón?",
+"33": "Wat is de bedoeling bij bedminton?",
+"34": "Wat is de bedoeling bij bètminton?",
+"35": "Wat is de bedoeling bij bedmintonn?",
+"36": "Wat is de bedoeling bij bed min ton?",
+"37": "Wat is de bedoeling bij bedmintòn?"
+}
 },
 {
 "id": "c55b1808c3",
@@ -233,8 +325,26 @@
 "id": "8d9602e2d1",
 "s": "Een bedmintonbaan heeft lijnen. De shuttle moet binnen de lijnen op de grond komen. Welke lijnen precies meetellen, leer je in niveau twee.",
 "n": [
-1
-]
+1,
+30,
+31,
+32,
+33,
+34,
+35,
+36,
+37
+],
+"v": {
+"30": "Een bedmintónbaan heeft lijnen. De shuttle moet binnen de lijnen op de grond komen. Welke lijnen precies meetellen, leer je in niveau twee.",
+"31": "Een bed-min-tonbaan heeft lijnen. De shuttle moet binnen de lijnen op de grond komen. Welke lijnen precies meetellen, leer je in niveau twee.",
+"32": "Een bedmin-tónbaan heeft lijnen. De shuttle moet binnen de lijnen op de grond komen. Welke lijnen precies meetellen, leer je in niveau twee.",
+"33": "Een bedmintonbaan heeft lijnen. De shuttle moet binnen de lijnen op de grond komen. Welke lijnen precies meetellen, leer je in niveau twee.",
+"34": "Een bètmintonbaan heeft lijnen. De shuttle moet binnen de lijnen op de grond komen. Welke lijnen precies meetellen, leer je in niveau twee.",
+"35": "Een bedmintonnbaan heeft lijnen. De shuttle moet binnen de lijnen op de grond komen. Welke lijnen precies meetellen, leer je in niveau twee.",
+"36": "Een bed min tonbaan heeft lijnen. De shuttle moet binnen de lijnen op de grond komen. Welke lijnen precies meetellen, leer je in niveau twee.",
+"37": "Een bedmintònbaan heeft lijnen. De shuttle moet binnen de lijnen op de grond komen. Welke lijnen precies meetellen, leer je in niveau twee."
+}
 },
 {
 "id": "afff7f3921",
@@ -5496,8 +5606,26 @@
 1,
 2,
 3,
-4
-]
+4,
+30,
+31,
+32,
+33,
+34,
+35,
+36,
+37
+],
+"v": {
+"30": "Welkom bij Luk Rááks Shuttle-school! Met Shuttle-school maak je spelenderwijs en stapje voor stapje kennis met de bedmintónsport. Maak elke toets foutloos, dan gaat de volgende stap open. En met elk goed antwoord spaar je shuttles.",
+"31": "Welkom bij Luk Rááks Shuttle-school! Met Shuttle-school maak je spelenderwijs en stapje voor stapje kennis met de bed-min-tonsport. Maak elke toets foutloos, dan gaat de volgende stap open. En met elk goed antwoord spaar je shuttles.",
+"32": "Welkom bij Luk Rááks Shuttle-school! Met Shuttle-school maak je spelenderwijs en stapje voor stapje kennis met de bedmin-tónsport. Maak elke toets foutloos, dan gaat de volgende stap open. En met elk goed antwoord spaar je shuttles.",
+"33": "Welkom bij Luk Rááks Shuttle-school! Met Shuttle-school maak je spelenderwijs en stapje voor stapje kennis met de bedmintonsport. Maak elke toets foutloos, dan gaat de volgende stap open. En met elk goed antwoord spaar je shuttles.",
+"34": "Welkom bij Luk Rááks Shuttle-school! Met Shuttle-school maak je spelenderwijs en stapje voor stapje kennis met de bètmintonsport. Maak elke toets foutloos, dan gaat de volgende stap open. En met elk goed antwoord spaar je shuttles.",
+"35": "Welkom bij Luk Rááks Shuttle-school! Met Shuttle-school maak je spelenderwijs en stapje voor stapje kennis met de bedmintonnsport. Maak elke toets foutloos, dan gaat de volgende stap open. En met elk goed antwoord spaar je shuttles.",
+"36": "Welkom bij Luk Rááks Shuttle-school! Met Shuttle-school maak je spelenderwijs en stapje voor stapje kennis met de bed min tonsport. Maak elke toets foutloos, dan gaat de volgende stap open. En met elk goed antwoord spaar je shuttles.",
+"37": "Welkom bij Luk Rááks Shuttle-school! Met Shuttle-school maak je spelenderwijs en stapje voor stapje kennis met de bedmintònsport. Maak elke toets foutloos, dan gaat de volgende stap open. En met elk goed antwoord spaar je shuttles."
+}
 },
 {
 "id": "b2dddee402",
@@ -26798,5 +26926,33 @@
 3,
 4
 ]
+},
+{
+"id": "22ff79ef88",
+"s": "Of als de ander de shuttle uit slaat. Hij kan dan wel aan jouw kant op de grond komen, maar buiten de lijnen. Ook dan krijg jij het punt.",
+"n": [
+30,
+31,
+32,
+33,
+34,
+35,
+36,
+37,
+38,
+39
+],
+"v": {
+"30": "Óf als de ander de shuttle úít slaat. Hij kan dan wel aan jóúw kant op de grond komen, maar buiten de lijnen. Ook dan krijg jíj het punt.",
+"31": "OF als de ander de shuttle UIT slaat. Hij kan dan wel aan JOUW kant op de grond komen, maar buiten de lijnen. Ook dan krijg JIJ het punt.",
+"32": "Óf als de ander de shuttle úit slaat. Hij kan dan wel aan jóuw kant op de grond komen, maar buiten de lijnen. Ook dan krijg jíj het punt!",
+"33": "OF als de ander de shuttle UIT slaat. Hij kan dan wel aan JOUW kant op de grond komen, maar buiten de lijnen. Ook dan krijg JIJ het punt!",
+"34": "Óf als de ander de shuttle UIT slaat. Hij kan dan wel aan jóuw kant op de grond komen, maar buiten de lijnen. Ook dan krijg JIJ het punt.",
+"35": "OF als de ander de shuttle úit slaat. Hij kan dan wel aan JOUW kant op de grond komen, maar buiten de lijnen. Ook dan krijg jíj het punt!",
+"36": "Óf als de ander de shuttle úit slaat. Hij kan dan wel aan jóuw kant op de grond komen, maar buiten de lijnen. Ook dan krijg jíj het punt.",
+"37": "OF als de ander de shuttle UIT slaat. Hij kan dan wel aan jóuw kant op de grond komen, maar buiten de lijnen. Ook dan krijg jíj het punt!",
+"38": "Óf als de ander de shuttle úit slaat. Hij kan dan wel aan JOUW kant op de grond komen, maar buiten de lijnen. Ook dan krijg JIJ het punt!",
+"39": "OF als de ander de shuttle UIT slaat. Hij kan dan wel aan JOUW kant op de grond komen, maar buiten de lijnen. Ook dan krijg JIJ het punt."
+}
 }
 ]
