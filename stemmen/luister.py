@@ -2,7 +2,15 @@
 python3 stemmen/luister.py <deel> <delen> -> bree/luister-<deel>.json, zelfde vorm als bree/tekst.json."""
 import glob, json, os, subprocess, sys, time
 
+import numpy as np
 from faster_whisper import WhisperModel
+
+
+def geluid(pad):
+    r = subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', pad, '-ar', '16000', '-ac', '1', '-f', 's16le', '-'],
+                       capture_output=True, check=True).stdout
+    return np.frombuffer(r, np.int16).astype(np.float32) / 32768
+
 
 deel, delen = int(sys.argv[1]), int(sys.argv[2])
 uit = f'bree/luister-{deel}.json'
@@ -15,7 +23,7 @@ for i in ids:
         naam = os.path.basename(pad)[:-4]
         if naam in R:
             continue
-        delen_, _ = model.transcribe(pad, language='nl', beam_size=5, temperature=0, word_timestamps=True,
+        delen_, _ = model.transcribe(geluid(pad), language='nl', beam_size=5, temperature=0, word_timestamps=True,
                                      condition_on_previous_text=False)
         D = list(delen_)
         R[naam] = {'t': ' '.join(d.text.strip() for d in D), 'z': round(min([d.avg_logprob for d in D] or [-9]), 3),

@@ -2,7 +2,7 @@ name: Opnames van Bree (Shuttle-school 2.0)
 on:
   push:
     branches: ['claude/project-thread-uwcz23']
-    paths: ['stemmen/bree.json', 'stemmen/bree.py']
+    paths: ['stemmen/bree.json', 'stemmen/bree.py', 'stemmen/luister.py']
 permissions:
   contents: write
 concurrency: bree
@@ -38,7 +38,8 @@ jobs:
           ref: ${{ github.ref_name }}
       - name: Uitschrijven met Whisper
         run: |
-          pip install -q faster-whisper
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -q faster-whisper numpy
           git config user.name "stemmen-bot"
           git config user.email "stemmen-bot@users.noreply.github.com"
           python3 stemmen/luister.py ${{ matrix.deel }} 6
