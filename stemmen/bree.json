@@ -203,7 +203,15 @@
 34,
 35,
 36,
-37
+37,
+70,
+71,
+72,
+73,
+74,
+75,
+76,
+77
 ],
 "v": {
 "30": "Wat is de bedoeling bij bedmintón?",
@@ -213,7 +221,15 @@
 "34": "Wat is de bedoeling bij bètminton?",
 "35": "Wat is de bedoeling bij bedmintonn?",
 "36": "Wat is de bedoeling bij bed min ton?",
-"37": "Wat is de bedoeling bij bedmintòn?"
+"37": "Wat is de bedoeling bij bedmintòn?",
+"70": "Wat is de bedoeling bij bedmintonn??",
+"71": "Wat is de bedoeling bij bedmintonn???",
+"72": "Wat is de bedoeling bij bedmintonn?!",
+"73": "Hm? Wat is de bedoeling bij bedmintonn?",
+"74": "Wat is de bedoeling bij bedmintonn?",
+"75": "Wat is de bedoeling bij bedmintonn??",
+"76": "Wat is de bedoeling bij bedmintonn?",
+"77": "Wat is de bedoeling bij bedmintonn… ?"
 }
 },
 {
@@ -872,8 +888,26 @@
 "id": "e1dcc75957",
 "s": "Je mag onder het net door kruipen om de shuttle te pakken, is dat waar of niet waar?",
 "n": [
-1
-]
+1,
+70,
+71,
+72,
+73,
+74,
+75,
+76,
+77
+],
+"v": {
+"70": "Je mag onder het net door kruipen om de shuttle te pakken, is dat waar of niet waar??",
+"71": "Je mag onder het net door kruipen om de shuttle te pakken, is dat waar of niet waar???",
+"72": "Je mag onder het net door kruipen om de shuttle te pakken, is dat waar of niet waar?!",
+"73": "Hm? Je mag onder het net door kruipen om de shuttle te pakken, is dat waar of niet waar?",
+"74": "Je mag onder het net door kruipen om de shuttle te pakken, is dat waar of niet waar?",
+"75": "Je mag onder het net door kruipen om de shuttle te pakken, is dat waar of niet waar??",
+"76": "Je mag onder het net door kruipen om de shuttle te pakken, is dat waar of niet waar?",
+"77": "Je mag onder het net door kruipen om de shuttle te pakken, is dat waar of niet waar… ?"
+}
 },
 {
 "id": "ed5182ebf4",
@@ -1602,8 +1636,26 @@
 "id": "8a3f6a5444",
 "s": "Bij enkelspel serveer jij van rechts. Is de service hier in of uit?",
 "n": [
-1
-]
+1,
+70,
+71,
+72,
+73,
+74,
+75,
+76,
+77
+],
+"v": {
+"70": "Bij enkelspel serveer jij van rechts. Is de service hier in of uit??",
+"71": "Bij enkelspel serveer jij van rechts. Is de service hier in of uit???",
+"72": "Bij enkelspel serveer jij van rechts. Is de service hier in of uit?!",
+"73": "Hm? Bij enkelspel serveer jij van rechts. Is de service hier in of uit?",
+"74": "Bij enkelspel serveer jij van rechts. Is de service hier in of uit?",
+"75": "Bij enkelspel serveer jij van rechts. Is de service hier in of uit??",
+"76": "Bij enkelspel serveer jij van rechts. Is de service hier in of uit?",
+"77": "Bij enkelspel serveer jij van rechts. Is de service hier in of uit… ?"
+}
 },
 {
 "id": "c463ab6914",
@@ -4452,8 +4504,26 @@
 "id": "b6ad78128f",
 "s": "De korte service?",
 "n": [
-1
-]
+1,
+70,
+71,
+72,
+73,
+74,
+75,
+76,
+77
+],
+"v": {
+"70": "De korte service??",
+"71": "De korte service???",
+"72": "De korte service?!",
+"73": "De korte service?!?",
+"74": "De korte service?",
+"75": "De korte service??",
+"76": "De korte service?",
+"77": "De korte service… ?"
+}
 },
 {
 "id": "539821fe27",
@@ -15195,8 +15265,26 @@
 "id": "8a4b8e9e89",
 "s": "Waar sla je je drive naartoe?",
 "n": [
-1
-]
+1,
+70,
+71,
+72,
+73,
+74,
+75,
+76,
+77
+],
+"v": {
+"70": "Waar sla je je drive naartoe??",
+"71": "Waar sla je je drive naartoe???",
+"72": "Waar sla je je drive naartoe?!",
+"73": "Waar sla je je drive naartoe?!?",
+"74": "Waar sla je je drive naartoe?",
+"75": "Waar sla je je drive naartoe??",
+"76": "Waar sla je je drive naartoe?",
+"77": "Waar sla je je drive naartoe… ?"
+}
 },
 {
 "id": "0c3b7f62a4",
@@ -19996,8 +20084,26 @@
 "id": "ebd1b101ff",
 "s": "Veertien vijftien?",
 "n": [
-1
-]
+1,
+70,
+71,
+72,
+73,
+74,
+75,
+76,
+77
+],
+"v": {
+"70": "Veertien vijftien??",
+"71": "Veertien vijftien???",
+"72": "Veertien vijftien?!",
+"73": "Veertien vijftien?!?",
+"74": "Veertien vijftien?",
+"75": "Veertien vijftien??",
+"76": "Veertien vijftien?",
+"77": "Veertien vijftien… ?"
+}
 },
 {
 "id": "ae4872310c",
