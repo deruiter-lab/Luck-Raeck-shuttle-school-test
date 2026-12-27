@@ -24,3 +24,21 @@ jobs:
           git config user.name "stemmen-bot"
           git config user.email "stemmen-bot@users.noreply.github.com"
           python3 stemmen/bree.py
+  luisteren:
+    needs: opnemen
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        deel: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Uitschrijven met Whisper
+        run: |
+          pip install -q faster-whisper
+          git config user.name "stemmen-bot"
+          git config user.email "stemmen-bot@users.noreply.github.com"
+          python3 stemmen/luister.py ${{ matrix.deel }} 6
