@@ -236,8 +236,16 @@
 "id": "c55b1808c3",
 "s": "Dat de shuttle bij de ander op de grond komt?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dat de shuttle bij de ander op de grond komt???",
+"81": "Dat de shuttle bij de ander op de grond komt?!",
+"82": "Dat de shuttle bij de ander op de grond komt???"
+}
 },
 {
 "id": "2e3315ce9b",
@@ -246,15 +254,31 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Dat de shuttle zo hoog mogelijk gaat???",
+"81": "Dat de shuttle zo hoog mogelijk gaat?!",
+"82": "Dat de shuttle zo hoog mogelijk gaat???"
+}
 },
 {
 "id": "9698711cb0",
 "s": "Zo hard mogelijk rennen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zo hard mogelijk rennen???",
+"81": "Zo hard mogelijk rennen?!",
+"82": "Zo hard mogelijk rennen???"
+}
 },
 {
 "id": "4818f46d68",
@@ -267,22 +291,46 @@
 "id": "fdf6dc14ba",
 "s": "Denk aan wat je wilt bereiken: waar moet de shuttle terechtkomen om een punt te krijgen? En wat gebeurt er als de ander een fout maakt?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Denk aan wat je wilt bereiken: waar moet de shuttle terechtkomen om een punt te krijgen? En wat gebeurt er als de ander een fout maakt???",
+"81": "Denk aan wat je wilt bereiken: waar moet de shuttle terechtkomen om een punt te krijgen? En wat gebeurt er als de ander een fout maakt?!",
+"82": "Denk aan wat je wilt bereiken: waar moet de shuttle terechtkomen om een punt te krijgen? En wat gebeurt er als de ander een fout maakt???"
+}
 },
 {
 "id": "f89ff8aaec",
 "s": "De ander slaat de shuttle naar jou. Wat doe je?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "De ander slaat de shuttle naar jou. Wat doe je???",
+"81": "De ander slaat de shuttle naar jou. Wat doe je?!",
+"82": "De ander slaat de shuttle naar jou. Wat doe je???"
+}
 },
 {
 "id": "a9b9149d45",
 "s": "Terugslaan over het net?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Terugslaan over het net???",
+"81": "Terugslaan over het net?!",
+"82": "Terugslaan over het net???"
+}
 },
 {
 "id": "abebb23443",
@@ -290,15 +338,31 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Laten vallen???",
+"81": "Laten vallen?!",
+"82": "Laten vallen???"
+}
 },
 {
 "id": "395b24feab",
 "s": "Opvangen met je hand?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Opvangen met je hand???",
+"81": "Opvangen met je hand?!",
+"82": "Opvangen met je hand???"
+}
 },
 {
 "id": "ce4c889bda",
@@ -311,8 +375,16 @@
 "id": "80a913ceda",
 "s": "De shuttle valt aan de kant van Oranje op de grond. Wie krijgt er nu een punt? Blauw of Oranje?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "De shuttle valt aan de kant van Oranje op de grond. Wie krijgt er nu een punt? Blauw of Oranje???",
+"81": "De shuttle valt aan de kant van Oranje op de grond. Wie krijgt er nu een punt? Blauw of Oranje?!",
+"82": "De shuttle valt aan de kant van Oranje op de grond. Wie krijgt er nu een punt? Blauw of Oranje???"
+}
 },
 {
 "id": "59deba1cbc",
@@ -332,8 +404,16 @@
 "id": "0edcbb0ee9",
 "s": "Blauw slaat de shuttle in het net. Wie krijgt nu het punt? Blauw of Oranje?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Blauw slaat de shuttle in het net. Wie krijgt nu het punt? Blauw of Oranje???",
+"81": "Blauw slaat de shuttle in het net. Wie krijgt nu het punt? Blauw of Oranje?!",
+"82": "Blauw slaat de shuttle in het net. Wie krijgt nu het punt? Blauw of Oranje???"
+}
 },
 {
 "id": "7ccf8a362f",
@@ -349,8 +429,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Oranje slaat de shuttle. Hij landt achter de achterste lijn van Blauw. Wie krijgt nu het punt? Blauw of Oranje???",
+"81": "Oranje slaat de shuttle. Hij landt achter de achterste lijn van Blauw. Wie krijgt nu het punt? Blauw of Oranje?!",
+"82": "Oranje slaat de shuttle. Hij landt achter de achterste lijn van Blauw. Wie krijgt nu het punt? Blauw of Oranje???"
+}
 },
 {
 "id": "4fc3f58be4",
@@ -363,8 +451,16 @@
 "id": "5f2bbcb6f3",
 "s": "Je kunt alleen een punt krijgen als de shuttle bij de ander op de grond valt, is dat waar of niet waar?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Je kunt alleen een punt krijgen als de shuttle bij de ander op de grond valt, is dat waar of niet waar???",
+"81": "Je kunt alleen een punt krijgen als de shuttle bij de ander op de grond valt, is dat waar of niet waar?!",
+"82": "Je kunt alleen een punt krijgen als de shuttle bij de ander op de grond valt, is dat waar of niet waar???"
+}
 },
 {
 "id": "eedfb251aa",
@@ -436,8 +532,16 @@
 "id": "97732002a1",
 "s": "Blauw slaat de shuttle. Hij landt achter de achterste lijn van Oranje. Wie krijgt nu het punt? Blauw of Oranje?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Blauw slaat de shuttle. Hij landt achter de achterste lijn van Oranje. Wie krijgt nu het punt? Blauw of Oranje???",
+"81": "Blauw slaat de shuttle. Hij landt achter de achterste lijn van Oranje. Wie krijgt nu het punt? Blauw of Oranje?!",
+"82": "Blauw slaat de shuttle. Hij landt achter de achterste lijn van Oranje. Wie krijgt nu het punt? Blauw of Oranje???"
+}
 },
 {
 "id": "1d078fe1dc",
@@ -464,8 +568,16 @@
 "id": "bed5c21a52",
 "s": "Een shuttle die buiten de lijnen valt, is uit, is dat waar of niet waar?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Een shuttle die buiten de lijnen valt, is uit, is dat waar of niet waar???",
+"81": "Een shuttle die buiten de lijnen valt, is uit, is dat waar of niet waar?!",
+"82": "Een shuttle die buiten de lijnen valt, is uit, is dat waar of niet waar???"
+}
 },
 {
 "id": "f0dac88586",
@@ -485,8 +597,16 @@
 "id": "b93c133952",
 "s": "Een shuttle op de lijn is uit, is dat waar of niet waar?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Een shuttle op de lijn is uit, is dat waar of niet waar???",
+"81": "Een shuttle op de lijn is uit, is dat waar of niet waar?!",
+"82": "Een shuttle op de lijn is uit, is dat waar of niet waar???"
+}
 },
 {
 "id": "8339bdda29",
@@ -537,29 +657,61 @@
 "id": "999a77c020",
 "s": "Hoe pak je je racket vast?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Hoe pak je je racket vast???",
+"81": "Hoe pak je je racket vast?!",
+"82": "Hoe pak je je racket vast???"
+}
 },
 {
 "id": "1a3de2b04d",
 "s": "Alsof je iemand een hand geeft?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Alsof je iemand een hand geeft???",
+"81": "Alsof je iemand een hand geeft?!",
+"82": "Alsof je iemand een hand geeft???"
+}
 },
 {
 "id": "1db2822d5f",
 "s": "Aan het blad?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Aan het blad???",
+"81": "Aan het blad?!",
+"82": "Aan het blad???"
+}
 },
 {
 "id": "64b1831ccb",
 "s": "Met twee handen heel hard?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Met twee handen heel hard???",
+"81": "Met twee handen heel hard?!",
+"82": "Met twee handen heel hard???"
+}
 },
 {
 "id": "9103c2d6c7",
@@ -582,8 +734,16 @@
 "id": "6af0ee799f",
 "s": "Hoe pak je de shuttle vast?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Hoe pak je de shuttle vast???",
+"81": "Hoe pak je de shuttle vast?!",
+"82": "Hoe pak je de shuttle vast???"
+}
 },
 {
 "id": "06a6348835",
@@ -596,8 +756,16 @@
 "id": "b582bc993e",
 "s": "Met je hele vuist?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Met je hele vuist???",
+"81": "Met je hele vuist?!",
+"82": "Met je hele vuist???"
+}
 },
 {
 "id": "2e5b9d77dc",
@@ -605,8 +773,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Met je mond???",
+"81": "Met je mond?!",
+"82": "Met je mond???"
+}
 },
 {
 "id": "ff3cee77d7",
@@ -619,15 +795,31 @@
 "id": "f9bfc64f07",
 "s": "Hoe sla je de service?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Hoe sla je de service???",
+"81": "Hoe sla je de service?!",
+"82": "Hoe sla je de service???"
+}
 },
 {
 "id": "fd31dcc5ee",
 "s": "Onderhands, van onder naar boven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Onderhands, van onder naar boven???",
+"81": "Onderhands, van onder naar boven?!",
+"82": "Onderhands, van onder naar boven???"
+}
 },
 {
 "id": "d70d39ee8d",
@@ -635,8 +827,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Bovenhands, keihard???",
+"81": "Bovenhands, keihard?!",
+"82": "Bovenhands, keihard???"
+}
 },
 {
 "id": "658fb34553",
@@ -644,8 +844,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Met je voet???",
+"81": "Met je voet?!",
+"82": "Met je voet???"
+}
 },
 {
 "id": "27c9684b4f",
@@ -658,8 +866,16 @@
 "id": "e1d5b473f9",
 "s": "Je serveert pas als de ander klaar is, is dat waar of niet waar?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Je serveert pas als de ander klaar is, is dat waar of niet waar???",
+"81": "Je serveert pas als de ander klaar is, is dat waar of niet waar?!",
+"82": "Je serveert pas als de ander klaar is, is dat waar of niet waar???"
+}
 },
 {
 "id": "a40b77138b",
@@ -706,8 +922,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Vier???",
+"81": "Vier?!",
+"82": "Vier???"
+}
 },
 {
 "id": "a6f53fd32b",
@@ -740,15 +964,31 @@
 "id": "605322b2ec",
 "s": "Tel er steeds één bij op. Tot hoeveel spelen wij ook alweer?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Tel er steeds één bij op. Tot hoeveel spelen wij ook alweer???",
+"81": "Tel er steeds één bij op. Tot hoeveel spelen wij ook alweer?!",
+"82": "Tel er steeds één bij op. Tot hoeveel spelen wij ook alweer???"
+}
 },
 {
 "id": "89a1b930c6",
 "s": "Tot hoeveel punten spelen wij?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Tot hoeveel punten spelen wij???",
+"81": "Tot hoeveel punten spelen wij?!",
+"82": "Tot hoeveel punten spelen wij???"
+}
 },
 {
 "id": "bd820682f6",
@@ -757,8 +997,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Eenentwintig???",
+"81": "Eenentwintig?!",
+"82": "Eenentwintig???"
+}
 },
 {
 "id": "533625dae9",
@@ -767,8 +1015,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Honderd???",
+"81": "Honderd?!",
+"82": "Honderd???"
+}
 },
 {
 "id": "3bb8cf00e9",
@@ -784,8 +1040,16 @@
 "id": "752a984b9b",
 "s": "De shuttle valt aan de kant van Blauw op de grond. Wie krijgt nu het punt? Blauw of Oranje?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "De shuttle valt aan de kant van Blauw op de grond. Wie krijgt nu het punt? Blauw of Oranje???",
+"81": "De shuttle valt aan de kant van Blauw op de grond. Wie krijgt nu het punt? Blauw of Oranje?!",
+"82": "De shuttle valt aan de kant van Blauw op de grond. Wie krijgt nu het punt? Blauw of Oranje???"
+}
 },
 {
 "id": "3cff072a4f",
@@ -846,8 +1110,16 @@
 "id": "b944e7ef6a",
 "s": "Blauw slaat de shuttle onder het net door. Wie krijgt nu het punt? Blauw of Oranje?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Blauw slaat de shuttle onder het net door. Wie krijgt nu het punt? Blauw of Oranje???",
+"81": "Blauw slaat de shuttle onder het net door. Wie krijgt nu het punt? Blauw of Oranje?!",
+"82": "Blauw slaat de shuttle onder het net door. Wie krijgt nu het punt? Blauw of Oranje???"
+}
 },
 {
 "id": "ffdb8d67ab",
@@ -860,8 +1132,16 @@
 "id": "26a22dca1f",
 "s": "Oranje raakt met haar racket het net. Wie krijgt nu het punt? Blauw of Oranje?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Oranje raakt met haar racket het net. Wie krijgt nu het punt? Blauw of Oranje???",
+"81": "Oranje raakt met haar racket het net. Wie krijgt nu het punt? Blauw of Oranje?!",
+"82": "Oranje raakt met haar racket het net. Wie krijgt nu het punt? Blauw of Oranje???"
+}
 },
 {
 "id": "55663d242f",
@@ -941,29 +1221,61 @@
 "id": "b8805ab4f5",
 "s": "Er komt een shuttle van een buurbaan op jullie baan, wat doe je?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Er komt een shuttle van een buurbaan op jullie baan, wat doe je???",
+"81": "Er komt een shuttle van een buurbaan op jullie baan, wat doe je?!",
+"82": "Er komt een shuttle van een buurbaan op jullie baan, wat doe je???"
+}
 },
 {
 "id": "fb7c6b4228",
 "s": "De rally opnieuw spelen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "De rally opnieuw spelen???",
+"81": "De rally opnieuw spelen?!",
+"82": "De rally opnieuw spelen???"
+}
 },
 {
 "id": "a099a0b997",
 "s": "Naar huis gaan?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Naar huis gaan???",
+"81": "Naar huis gaan?!",
+"82": "Naar huis gaan???"
+}
 },
 {
 "id": "fde484027b",
 "s": "De ander krijgt een punt?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "De ander krijgt een punt???",
+"81": "De ander krijgt een punt?!",
+"82": "De ander krijgt een punt???"
+}
 },
 {
 "id": "80e9d65ccb",
@@ -976,15 +1288,31 @@
 "id": "b2f4931476",
 "s": "Kon iemand er iets aan doen? Of gebeurde er iets geks, van buitenaf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Kon iemand er iets aan doen? Of gebeurde er iets geks, van buitenaf???",
+"81": "Kon iemand er iets aan doen? Of gebeurde er iets geks, van buitenaf?!",
+"82": "Kon iemand er iets aan doen? Of gebeurde er iets geks, van buitenaf???"
+}
 },
 {
 "id": "4b1ec1e31c",
 "s": "Bij een let krijgt niemand een punt, is dat waar of niet waar?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Bij een let krijgt niemand een punt, is dat waar of niet waar???",
+"81": "Bij een let krijgt niemand een punt, is dat waar of niet waar?!",
+"82": "Bij een let krijgt niemand een punt, is dat waar of niet waar???"
+}
 },
 {
 "id": "5df1a48a45",
@@ -997,8 +1325,16 @@
 "id": "e95209d0d5",
 "s": "Hoe heet het als je de rally opnieuw speelt?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Hoe heet het als je de rally opnieuw speelt???",
+"81": "Hoe heet het als je de rally opnieuw speelt?!",
+"82": "Hoe heet het als je de rally opnieuw speelt???"
+}
 },
 {
 "id": "0de0c81867",
@@ -1007,8 +1343,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Let???",
+"81": "Let?!",
+"82": "Let???"
+}
 },
 {
 "id": "979007ea1a",
@@ -1017,8 +1361,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Fout???",
+"81": "Fout?!",
+"82": "Fout???"
+}
 },
 {
 "id": "f6f47ae66d",
@@ -1068,8 +1420,16 @@
 "id": "5577f7f3c5",
 "s": "Met hoeveel spelers speel je dubbelspel?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Met hoeveel spelers speel je dubbelspel???",
+"81": "Met hoeveel spelers speel je dubbelspel?!",
+"82": "Met hoeveel spelers speel je dubbelspel???"
+}
 },
 {
 "id": "15233e18bb",
@@ -1078,8 +1438,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Twee???",
+"81": "Twee?!",
+"82": "Twee???"
+}
 },
 {
 "id": "ce926c32df",
@@ -1088,8 +1456,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén???",
+"81": "Eén?!",
+"82": "Eén???"
+}
 },
 {
 "id": "fd22df69a4",
@@ -1102,15 +1478,31 @@
 "id": "7630d7e443",
 "s": "Hoeveel teams zijn er, en hoeveel spelers zitten in een team?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Hoeveel teams zijn er, en hoeveel spelers zitten in een team???",
+"81": "Hoeveel teams zijn er, en hoeveel spelers zitten in een team?!",
+"82": "Hoeveel teams zijn er, en hoeveel spelers zitten in een team???"
+}
 },
 {
 "id": "505351422e",
 "s": "Bij dubbelspel mogen jij en je maatje de shuttle allebei raken voordat hij teruggaat, is dat waar of niet waar?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Bij dubbelspel mogen jij en je maatje de shuttle allebei raken voordat hij teruggaat, is dat waar of niet waar???",
+"81": "Bij dubbelspel mogen jij en je maatje de shuttle allebei raken voordat hij teruggaat, is dat waar of niet waar?!",
+"82": "Bij dubbelspel mogen jij en je maatje de shuttle allebei raken voordat hij teruggaat, is dat waar of niet waar???"
+}
 },
 {
 "id": "60dd845169",
@@ -1123,22 +1515,46 @@
 "id": "cd4b28ec4b",
 "s": "Welke baan is breder?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Welke baan is breder???",
+"81": "Welke baan is breder?!",
+"82": "Welke baan is breder???"
+}
 },
 {
 "id": "23e86c50bd",
 "s": "De baan voor dubbelspel?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "De baan voor dubbelspel???",
+"81": "De baan voor dubbelspel?!",
+"82": "De baan voor dubbelspel???"
+}
 },
 {
 "id": "a7968858ce",
 "s": "De baan voor enkelspel?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "De baan voor enkelspel???",
+"81": "De baan voor enkelspel?!",
+"82": "De baan voor enkelspel???"
+}
 },
 {
 "id": "49426b04da",
@@ -1196,8 +1612,16 @@
 "id": "05933adf06",
 "s": "De ander is nog niet klaar. Wat doe je?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "De ander is nog niet klaar. Wat doe je???",
+"81": "De ander is nog niet klaar. Wat doe je?!",
+"82": "De ander is nog niet klaar. Wat doe je???"
+}
 },
 {
 "id": "1c9a1dac68",
@@ -1206,8 +1630,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Wachten???",
+"81": "Wachten?!",
+"82": "Wachten???"
+}
 },
 {
 "id": "638fab2150",
@@ -1225,8 +1657,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Weglopen???",
+"81": "Weglopen?!",
+"82": "Weglopen???"
+}
 },
 {
 "id": "71e85fe0de",
@@ -1239,8 +1679,16 @@
 "id": "2f9f9f3588",
 "s": "Na het spelen geef je elkaar een high-five of een boks, is dat waar of niet waar?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Na het spelen geef je elkaar een high-five of een boks, is dat waar of niet waar???",
+"81": "Na het spelen geef je elkaar een high-five of een boks, is dat waar of niet waar?!",
+"82": "Na het spelen geef je elkaar een high-five of een boks, is dat waar of niet waar???"
+}
 },
 {
 "id": "2e40ba2c3f",
@@ -1284,8 +1732,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Onderhands???",
+"81": "Onderhands?!",
+"82": "Onderhands???"
+}
 },
 {
 "id": "2e05dbc5ec",
@@ -1312,8 +1768,16 @@
 "id": "5d7cfc54dc",
 "s": "Hoe hoog komt de shuttle: laag of boven je hoofd?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Hoe hoog komt de shuttle: laag of boven je hoofd???",
+"81": "Hoe hoog komt de shuttle: laag of boven je hoofd?!",
+"82": "Hoe hoog komt de shuttle: laag of boven je hoofd???"
+}
 },
 {
 "id": "dd9669611b",
@@ -1363,8 +1827,16 @@
 "id": "eeb2a32af7",
 "s": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Onderhands of bovenhands?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Onderhands of bovenhands???",
+"81": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Onderhands of bovenhands?!",
+"82": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Onderhands of bovenhands???"
+}
 },
 {
 "id": "ece81d5882",
@@ -1384,8 +1856,16 @@
 "id": "8de829d0f2",
 "s": "Oranje slaat de shuttle in het net. Wie krijgt nu het punt? Blauw of Oranje?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Oranje slaat de shuttle in het net. Wie krijgt nu het punt? Blauw of Oranje???",
+"81": "Oranje slaat de shuttle in het net. Wie krijgt nu het punt? Blauw of Oranje?!",
+"82": "Oranje slaat de shuttle in het net. Wie krijgt nu het punt? Blauw of Oranje???"
+}
 },
 {
 "id": "2ef930529d",
@@ -1398,8 +1878,16 @@
 "id": "6217451f0e",
 "s": "Blauw raakt met zijn racket het net. Wie krijgt nu het punt? Blauw of Oranje?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Blauw raakt met zijn racket het net. Wie krijgt nu het punt? Blauw of Oranje???",
+"81": "Blauw raakt met zijn racket het net. Wie krijgt nu het punt? Blauw of Oranje?!",
+"82": "Blauw raakt met zijn racket het net. Wie krijgt nu het punt? Blauw of Oranje???"
+}
 },
 {
 "id": "a365bbc12f",
@@ -1412,8 +1900,16 @@
 "id": "ae50ccf68b",
 "s": "Blauw slaat de shuttle tegen het lichaam van Oranje. Wie krijgt nu het punt? Blauw of Oranje?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Blauw slaat de shuttle tegen het lichaam van Oranje. Wie krijgt nu het punt? Blauw of Oranje???",
+"81": "Blauw slaat de shuttle tegen het lichaam van Oranje. Wie krijgt nu het punt? Blauw of Oranje?!",
+"82": "Blauw slaat de shuttle tegen het lichaam van Oranje. Wie krijgt nu het punt? Blauw of Oranje???"
+}
 },
 {
 "id": "eb9ab78984",
@@ -1496,15 +1992,31 @@
 "id": "27e958a8c0",
 "s": "Wanneer is een rally voorbij?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wanneer is een rally voorbij???",
+"81": "Wanneer is een rally voorbij?!",
+"82": "Wanneer is een rally voorbij???"
+}
 },
 {
 "id": "7cbfefe76e",
 "s": "Als de shuttle de grond raakt of iemand een fout maakt?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Als de shuttle de grond raakt of iemand een fout maakt???",
+"81": "Als de shuttle de grond raakt of iemand een fout maakt?!",
+"82": "Als de shuttle de grond raakt of iemand een fout maakt???"
+}
 },
 {
 "id": "0c2fcb3d4f",
@@ -1517,8 +2029,16 @@
 "id": "640e9c3baa",
 "s": "Na tien slagen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Na tien slagen???",
+"81": "Na tien slagen?!",
+"82": "Na tien slagen???"
+}
 },
 {
 "id": "9bab39999c",
@@ -1552,29 +2072,61 @@
 "id": "f41710d480",
 "s": "De ander staat vlak bij het net. Waar speel je de shuttle naartoe?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "De ander staat vlak bij het net. Waar speel je de shuttle naartoe???",
+"81": "De ander staat vlak bij het net. Waar speel je de shuttle naartoe?!",
+"82": "De ander staat vlak bij het net. Waar speel je de shuttle naartoe???"
+}
 },
 {
 "id": "cbcfce4ee4",
 "s": "Ver naar achteren?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Ver naar achteren???",
+"81": "Ver naar achteren?!",
+"82": "Ver naar achteren???"
+}
 },
 {
 "id": "26256bc7dd",
 "s": "Vlak achter het net?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vlak achter het net???",
+"81": "Vlak achter het net?!",
+"82": "Vlak achter het net???"
+}
 },
 {
 "id": "407e7532af",
 "s": "Recht op de ander af?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Recht op de ander af???",
+"81": "Recht op de ander af?!",
+"82": "Recht op de ander af???"
+}
 },
 {
 "id": "aa99cde575",
@@ -1644,7 +2196,10 @@
 74,
 75,
 76,
-77
+77,
+80,
+81,
+82
 ],
 "v": {
 "70": "Bij enkelspel serveer jij van rechts. Is de service hier in of uit??",
@@ -1654,7 +2209,10 @@
 "74": "Bij enkelspel serveer jij van rechts. Is de service hier in of uit?",
 "75": "Bij enkelspel serveer jij van rechts. Is de service hier in of uit??",
 "76": "Bij enkelspel serveer jij van rechts. Is de service hier in of uit?",
-"77": "Bij enkelspel serveer jij van rechts. Is de service hier in of uit… ?"
+"77": "Bij enkelspel serveer jij van rechts. Is de service hier in of uit… ?",
+"80": "Bij enkelspel serveer jij van rechts. Is de service hier in of uit???",
+"81": "Bij enkelspel serveer jij van rechts. Is de service hier in of uit?!",
+"82": "Bij enkelspel serveer jij van rechts. Is de service hier in of uit???"
 }
 },
 {
@@ -1696,8 +2254,16 @@
 "id": "1eac48c160",
 "s": "Het dopje landt op de lijn. De rok valt daarna buiten de lijn. Is dit in of uit?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Het dopje landt op de lijn. De rok valt daarna buiten de lijn. Is dit in of uit???",
+"81": "Het dopje landt op de lijn. De rok valt daarna buiten de lijn. Is dit in of uit?!",
+"82": "Het dopje landt op de lijn. De rok valt daarna buiten de lijn. Is dit in of uit???"
+}
 },
 {
 "id": "38636b4bb3",
@@ -1794,8 +2360,16 @@
 "id": "f573ed0653",
 "s": "Bij dubbelspel serveer jij van rechts. Is de service hier in of uit?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Bij dubbelspel serveer jij van rechts. Is de service hier in of uit???",
+"81": "Bij dubbelspel serveer jij van rechts. Is de service hier in of uit?!",
+"82": "Bij dubbelspel serveer jij van rechts. Is de service hier in of uit???"
+}
 },
 {
 "id": "568087806b",
@@ -1808,22 +2382,46 @@
 "id": "4f99b75693",
 "s": "Bij welke service telt de strook achteraan niet mee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Bij welke service telt de strook achteraan niet mee???",
+"81": "Bij welke service telt de strook achteraan niet mee?!",
+"82": "Bij welke service telt de strook achteraan niet mee???"
+}
 },
 {
 "id": "b80adf411f",
 "s": "Bij de service in dubbel?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Bij de service in dubbel???",
+"81": "Bij de service in dubbel?!",
+"82": "Bij de service in dubbel???"
+}
 },
 {
 "id": "3d6d2ab4bf",
 "s": "Bij de service in enkel?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Bij de service in enkel???",
+"81": "Bij de service in enkel?!",
+"82": "Bij de service in enkel???"
+}
 },
 {
 "id": "517664186b",
@@ -1866,8 +2464,16 @@
 "id": "825ce2bb18",
 "s": "Waar staat de ontvanger bij de service?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Waar staat de ontvanger bij de service???",
+"81": "Waar staat de ontvanger bij de service?!",
+"82": "Waar staat de ontvanger bij de service???"
+}
 },
 {
 "id": "0941b5bb4c",
@@ -1882,15 +2488,31 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Naast je???",
+"81": "Naast je?!",
+"82": "Naast je???"
+}
 },
 {
 "id": "58e9bc47f6",
 "s": "Recht tegenover je?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Recht tegenover je???",
+"81": "Recht tegenover je?!",
+"82": "Recht tegenover je???"
+}
 },
 {
 "id": "4413db1e3e",
@@ -1903,8 +2525,16 @@
 "id": "f4cf3fce32",
 "s": "Denk aan het woord schuin. En wat doe je met de lijnen van je vak?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Denk aan het woord schuin. En wat doe je met de lijnen van je vak???",
+"81": "Denk aan het woord schuin. En wat doe je met de lijnen van je vak?!",
+"82": "Denk aan het woord schuin. En wat doe je met de lijnen van je vak???"
+}
 },
 {
 "id": "bfd512156f",
@@ -1924,22 +2554,46 @@
 "id": "251471ca56",
 "s": "Waar moet de service naartoe?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Waar moet de service naartoe???",
+"81": "Waar moet de service naartoe?!",
+"82": "Waar moet de service naartoe???"
+}
 },
 {
 "id": "6d727c5287",
 "s": "Over het net?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Over het net???",
+"81": "Over het net?!",
+"82": "Over het net???"
+}
 },
 {
 "id": "38c8daa660",
 "s": "Naar de buurbaan?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Naar de buurbaan???",
+"81": "Naar de buurbaan?!",
+"82": "Naar de buurbaan???"
+}
 },
 {
 "id": "7f7b062f85",
@@ -1987,22 +2641,46 @@
 "id": "ac33f29b6f",
 "s": "Jij wint de set met eenentwintig achttien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Jij wint de set met eenentwintig achttien???",
+"81": "Jij wint de set met eenentwintig achttien?!",
+"82": "Jij wint de set met eenentwintig achttien???"
+}
 },
 {
 "id": "50a76be86f",
 "s": "Je moet nog door?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Je moet nog door???",
+"81": "Je moet nog door?!",
+"82": "Je moet nog door???"
+}
 },
 {
 "id": "045c1d98ed",
 "s": "Het is gelijkspel?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Het is gelijkspel???",
+"81": "Het is gelijkspel?!",
+"82": "Het is gelijkspel???"
+}
 },
 {
 "id": "a058039c7e",
@@ -2015,8 +2693,16 @@
 "id": "e82186a33a",
 "s": "Tel er één bij op. En denk terug: wat gebeurt er als het twintig twintig staat?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Tel er één bij op. En denk terug: wat gebeurt er als het twintig twintig staat???",
+"81": "Tel er één bij op. En denk terug: wat gebeurt er als het twintig twintig staat?!",
+"82": "Tel er één bij op. En denk terug: wat gebeurt er als het twintig twintig staat???"
+}
 },
 {
 "id": "41ae654640",
@@ -2031,8 +2717,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén drie???",
+"81": "Eén drie?!",
+"82": "Eén drie???"
+}
 },
 {
 "id": "488830757b",
@@ -2040,8 +2734,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Drie één???",
+"81": "Drie één?!",
+"82": "Drie één???"
+}
 },
 {
 "id": "ba147e5ccb",
@@ -2057,15 +2759,31 @@
 "id": "caabe4b13e",
 "s": "Het staat eenentwintig twintig. Is de set klaar?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Het staat eenentwintig twintig. Is de set klaar???",
+"81": "Het staat eenentwintig twintig. Is de set klaar?!",
+"82": "Het staat eenentwintig twintig. Is de set klaar???"
+}
 },
 {
 "id": "cae835418a",
 "s": "Nee, je moet twee punten meer hebben?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Nee, je moet twee punten meer hebben???",
+"81": "Nee, je moet twee punten meer hebben?!",
+"82": "Nee, je moet twee punten meer hebben???"
+}
 },
 {
 "id": "2cd4d81ba4",
@@ -2095,8 +2813,16 @@
 "id": "5ecd5cefff",
 "s": "Jij wint de set met dertig negenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Jij wint de set met dertig negenentwintig???",
+"81": "Jij wint de set met dertig negenentwintig?!",
+"82": "Jij wint de set met dertig negenentwintig???"
+}
 },
 {
 "id": "5233135a83",
@@ -2137,8 +2863,16 @@
 "id": "9105d0790a",
 "s": "Hoe vaak mag je de shuttle raken voordat hij over het net gaat?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Hoe vaak mag je de shuttle raken voordat hij over het net gaat???",
+"81": "Hoe vaak mag je de shuttle raken voordat hij over het net gaat?!",
+"82": "Hoe vaak mag je de shuttle raken voordat hij over het net gaat???"
+}
 },
 {
 "id": "773d45c455",
@@ -2146,15 +2880,31 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén keer???",
+"81": "Eén keer?!",
+"82": "Eén keer???"
+}
 },
 {
 "id": "da8f84fae0",
 "s": "Zo vaak als je wilt?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zo vaak als je wilt???",
+"81": "Zo vaak als je wilt?!",
+"82": "Zo vaak als je wilt???"
+}
 },
 {
 "id": "a38591d344",
@@ -2162,8 +2912,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Twee keer???",
+"81": "Twee keer?!",
+"82": "Twee keer???"
+}
 },
 {
 "id": "3b480d93be",
@@ -2176,15 +2934,31 @@
 "id": "7ff23063d3",
 "s": "Hoe vaak mag één speler de shuttle raken? En waar moet de shuttle landen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Hoe vaak mag één speler de shuttle raken? En waar moet de shuttle landen???",
+"81": "Hoe vaak mag één speler de shuttle raken? En waar moet de shuttle landen?!",
+"82": "Hoe vaak mag één speler de shuttle raken? En waar moet de shuttle landen???"
+}
 },
 {
 "id": "d2c2ca813c",
 "s": "Blauw tikt de shuttle eerst zelf omhoog en slaat hem daarna over het net. Wat beslis jij? Fout, géén fout, of let?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Blauw tikt de shuttle eerst zelf omhoog en slaat hem daarna over het net. Wat beslis jij? Fout, géén fout, of let???",
+"81": "Blauw tikt de shuttle eerst zelf omhoog en slaat hem daarna over het net. Wat beslis jij? Fout, géén fout, of let?!",
+"82": "Blauw tikt de shuttle eerst zelf omhoog en slaat hem daarna over het net. Wat beslis jij? Fout, géén fout, of let???"
+}
 },
 {
 "id": "51fdabc36f",
@@ -2211,8 +2985,16 @@
 "id": "598f59a4bd",
 "s": "Blauw serveert, maar Oranje stond nog niet klaar en probeerde niet terug te slaan. Wat beslis jij? Fout, géén fout, of let?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Blauw serveert, maar Oranje stond nog niet klaar en probeerde niet terug te slaan. Wat beslis jij? Fout, géén fout, of let???",
+"81": "Blauw serveert, maar Oranje stond nog niet klaar en probeerde niet terug te slaan. Wat beslis jij? Fout, géén fout, of let?!",
+"82": "Blauw serveert, maar Oranje stond nog niet klaar en probeerde niet terug te slaan. Wat beslis jij? Fout, géén fout, of let???"
+}
 },
 {
 "id": "1323cdddf5",
@@ -2225,8 +3007,16 @@
 "id": "e20e81d1fc",
 "s": "Kijk goed wat de ontvanger deed. Probeerde hij te slaan, of niet?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Kijk goed wat de ontvanger deed. Probeerde hij te slaan, of niet???",
+"81": "Kijk goed wat de ontvanger deed. Probeerde hij te slaan, of niet?!",
+"82": "Kijk goed wat de ontvanger deed. Probeerde hij te slaan, of niet???"
+}
 },
 {
 "id": "82ae0cc7a5",
@@ -2280,8 +3070,16 @@
 "id": "dcec382bcb",
 "s": "Sam serveert schuin naar Mo. Wie mag de service terugslaan?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Sam serveert schuin naar Mo. Wie mag de service terugslaan???",
+"81": "Sam serveert schuin naar Mo. Wie mag de service terugslaan?!",
+"82": "Sam serveert schuin naar Mo. Wie mag de service terugslaan???"
+}
 },
 {
 "id": "6898a065a0",
@@ -2289,8 +3087,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Alleen Mo???",
+"81": "Alleen Mo?!",
+"82": "Alleen Mo???"
+}
 },
 {
 "id": "29813ef6a0",
@@ -2299,8 +3105,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Iedereen???",
+"81": "Iedereen?!",
+"82": "Iedereen???"
+}
 },
 {
 "id": "53c33e8667",
@@ -2308,8 +3122,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Mo of Lisa???",
+"81": "Mo of Lisa?!",
+"82": "Mo of Lisa???"
+}
 },
 {
 "id": "6d3bc6e0ba",
@@ -2325,15 +3147,31 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Kijk naar het woord schuin. En hoeveel slagen per team zijn er per keer???",
+"81": "Kijk naar het woord schuin. En hoeveel slagen per team zijn er per keer?!",
+"82": "Kijk naar het woord schuin. En hoeveel slagen per team zijn er per keer???"
+}
 },
 {
 "id": "9a779135ee",
 "s": "Na de service mogen beide spelers van een team slaan, maar niet allebei achter elkaar, is dat waar of niet waar?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Na de service mogen beide spelers van een team slaan, maar niet allebei achter elkaar, is dat waar of niet waar???",
+"81": "Na de service mogen beide spelers van een team slaan, maar niet allebei achter elkaar, is dat waar of niet waar?!",
+"82": "Na de service mogen beide spelers van een team slaan, maar niet allebei achter elkaar, is dat waar of niet waar???"
+}
 },
 {
 "id": "351b36a51e",
@@ -2381,8 +3219,16 @@
 "id": "a36878e802",
 "s": "Wat is eerlijk en sportief, ook als je verliest?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wat is eerlijk en sportief, ook als je verliest???",
+"81": "Wat is eerlijk en sportief, ook als je verliest?!",
+"82": "Wat is eerlijk en sportief, ook als je verliest???"
+}
 },
 {
 "id": "bab9d3995e",
@@ -2402,8 +3248,16 @@
 "id": "11cbf7351b",
 "s": "Ook als je verliest, geef je de ander een boks of een high-five, is dat waar of niet waar?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Ook als je verliest, geef je de ander een boks of een high-five, is dat waar of niet waar???",
+"81": "Ook als je verliest, geef je de ander een boks of een high-five, is dat waar of niet waar?!",
+"82": "Ook als je verliest, geef je de ander een boks of een high-five, is dat waar of niet waar???"
+}
 },
 {
 "id": "968e22fa7c",
@@ -2430,8 +3284,16 @@
 "id": "6297227a27",
 "s": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob of drop?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob of drop???",
+"81": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob of drop?!",
+"82": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob of drop???"
+}
 },
 {
 "id": "bcf99254a3",
@@ -2451,22 +3313,46 @@
 "id": "e254eb2897",
 "s": "De ander staat ver achterin. Welke slag is slim?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "De ander staat ver achterin. Welke slag is slim???",
+"81": "De ander staat ver achterin. Welke slag is slim?!",
+"82": "De ander staat ver achterin. Welke slag is slim???"
+}
 },
 {
 "id": "8356de5ca8",
 "s": "Een drop, net over het net?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Een drop, net over het net???",
+"81": "Een drop, net over het net?!",
+"82": "Een drop, net over het net???"
+}
 },
 {
 "id": "1acbb7e1f4",
 "s": "Een lob, hoog naar achteren?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Een lob, hoog naar achteren???",
+"81": "Een lob, hoog naar achteren?!",
+"82": "Een lob, hoog naar achteren???"
+}
 },
 {
 "id": "de46a2a9a4",
@@ -2482,15 +3368,31 @@
 "id": "ab6fcc3ed9",
 "s": "Gaat de shuttle hoog en ver, of zacht en kort?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Gaat de shuttle hoog en ver, of zacht en kort???",
+"81": "Gaat de shuttle hoog en ver, of zacht en kort?!",
+"82": "Gaat de shuttle hoog en ver, of zacht en kort???"
+}
 },
 {
 "id": "e2d6c98257",
 "s": "Welke slag gaat hoog en ver naar achteren?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Welke slag gaat hoog en ver naar achteren???",
+"81": "Welke slag gaat hoog en ver naar achteren?!",
+"82": "Welke slag gaat hoog en ver naar achteren???"
+}
 },
 {
 "id": "43d9e3fea2",
@@ -2507,8 +3409,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "De drop???",
+"81": "De drop?!",
+"82": "De drop???"
+}
 },
 {
 "id": "d715ac37b5",
@@ -2597,8 +3507,16 @@
 "id": "830e63da43",
 "s": "Ook als de ontvanger de rally wint, krijgt hij een punt, is dat waar of niet waar?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Ook als de ontvanger de rally wint, krijgt hij een punt, is dat waar of niet waar???",
+"81": "Ook als de ontvanger de rally wint, krijgt hij een punt, is dat waar of niet waar?!",
+"82": "Ook als de ontvanger de rally wint, krijgt hij een punt, is dat waar of niet waar???"
+}
 },
 {
 "id": "c55ab9c38d",
@@ -2611,8 +3529,16 @@
 "id": "b08d1af865",
 "s": "Wie de rally wint, krijgt het punt. En wie mag er daarna serveren?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie de rally wint, krijgt het punt. En wie mag er daarna serveren???",
+"81": "Wie de rally wint, krijgt het punt. En wie mag er daarna serveren?!",
+"82": "Wie de rally wint, krijgt het punt. En wie mag er daarna serveren???"
+}
 },
 {
 "id": "bd47704d5b",
@@ -2621,8 +3547,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Jij serveert, maar de ander wint de rally. Wat gebeurt er???",
+"81": "Jij serveert, maar de ander wint de rally. Wat gebeurt er?!",
+"82": "Jij serveert, maar de ander wint de rally. Wat gebeurt er???"
+}
 },
 {
 "id": "93430ed988",
@@ -2635,15 +3569,31 @@
 "id": "e517874fb5",
 "s": "Niemand krijgt een punt?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Niemand krijgt een punt???",
+"81": "Niemand krijgt een punt?!",
+"82": "Niemand krijgt een punt???"
+}
 },
 {
 "id": "16ac93ad3a",
 "s": "Jij krijgt toch een punt?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Jij krijgt toch een punt???",
+"81": "Jij krijgt toch een punt?!",
+"82": "Jij krijgt toch een punt???"
+}
 },
 {
 "id": "fe8c59f06b",
@@ -2656,15 +3606,31 @@
 "id": "aa32eafc95",
 "s": "Wanneer heb je de partij gewonnen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wanneer heb je de partij gewonnen???",
+"81": "Wanneer heb je de partij gewonnen?!",
+"82": "Wanneer heb je de partij gewonnen???"
+}
 },
 {
 "id": "e80242c2d3",
 "s": "Als je twee sets wint?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Als je twee sets wint???",
+"81": "Als je twee sets wint?!",
+"82": "Als je twee sets wint???"
+}
 },
 {
 "id": "7142a19a6d",
@@ -2672,15 +3638,31 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Na één punt???",
+"81": "Na één punt?!",
+"82": "Na één punt???"
+}
 },
 {
 "id": "129a965f69",
 "s": "Als je eenentwintig punten hebt?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Als je eenentwintig punten hebt???",
+"81": "Als je eenentwintig punten hebt?!",
+"82": "Als je eenentwintig punten hebt???"
+}
 },
 {
 "id": "c570a27901",
@@ -2693,8 +3675,16 @@
 "id": "5885e95251",
 "s": "Jij hebt de eerste set gewonnen. Wie serveert als eerste in set twee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Jij hebt de eerste set gewonnen. Wie serveert als eerste in set twee???",
+"81": "Jij hebt de eerste set gewonnen. Wie serveert als eerste in set twee?!",
+"82": "Jij hebt de eerste set gewonnen. Wie serveert als eerste in set twee???"
+}
 },
 {
 "id": "e2ac29942f",
@@ -2719,8 +3709,16 @@
 "id": "7db8968937",
 "s": "We gooien een muntje?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "We gooien een muntje???",
+"81": "We gooien een muntje?!",
+"82": "We gooien een muntje???"
+}
 },
 {
 "id": "59db20d406",
@@ -2803,8 +3801,16 @@
 "id": "96549ea5e5",
 "s": "Even getallen zijn nul, twee, vier, zes en acht. Oneven getallen zijn één, drie, vijf, zeven en negen. Bij even serveer je van rechts en bij oneven van links. Is de score even of oneven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Even getallen zijn nul, twee, vier, zes en acht. Oneven getallen zijn één, drie, vijf, zeven en negen. Bij even serveer je van rechts en bij oneven van links. Is de score even of oneven???",
+"81": "Even getallen zijn nul, twee, vier, zes en acht. Oneven getallen zijn één, drie, vijf, zeven en negen. Bij even serveer je van rechts en bij oneven van links. Is de score even of oneven?!",
+"82": "Even getallen zijn nul, twee, vier, zes en acht. Oneven getallen zijn één, drie, vijf, zeven en negen. Bij even serveer je van rechts en bij oneven van links. Is de score even of oneven???"
+}
 },
 {
 "id": "f434824f88",
@@ -2838,8 +3844,16 @@
 "id": "a0d33ab603",
 "s": "Jij serveert met drie punten. In welk vak staat de ontvanger, vanuit zichzelf gezien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Jij serveert met drie punten. In welk vak staat de ontvanger, vanuit zichzelf gezien???",
+"81": "Jij serveert met drie punten. In welk vak staat de ontvanger, vanuit zichzelf gezien?!",
+"82": "Jij serveert met drie punten. In welk vak staat de ontvanger, vanuit zichzelf gezien???"
+}
 },
 {
 "id": "5f2ae24d57",
@@ -2955,22 +3969,46 @@
 "id": "2808415d4f",
 "s": "Het staat tweeëntwintig eenentwintig. Is de set klaar?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Het staat tweeëntwintig eenentwintig. Is de set klaar???",
+"81": "Het staat tweeëntwintig eenentwintig. Is de set klaar?!",
+"82": "Het staat tweeëntwintig eenentwintig. Is de set klaar???"
+}
 },
 {
 "id": "936629a330",
 "s": "Nee, nog geen twee punten verschil?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Nee, nog geen twee punten verschil???",
+"81": "Nee, nog geen twee punten verschil?!",
+"82": "Nee, nog geen twee punten verschil???"
+}
 },
 {
 "id": "de627c555f",
 "s": "Ja, tweeëntwintig is meer dan eenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Ja, tweeëntwintig is meer dan eenentwintig???",
+"81": "Ja, tweeëntwintig is meer dan eenentwintig?!",
+"82": "Ja, tweeëntwintig is meer dan eenentwintig???"
+}
 },
 {
 "id": "782d4923a4",
@@ -3000,15 +4038,31 @@
 "id": "4d282d6e10",
 "s": "Set gewonnen met dertig achtentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Set gewonnen met dertig achtentwintig???",
+"81": "Set gewonnen met dertig achtentwintig?!",
+"82": "Set gewonnen met dertig achtentwintig???"
+}
 },
 {
 "id": "94d9c1500b",
 "s": "Door tot eenendertig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Door tot eenendertig???",
+"81": "Door tot eenendertig?!",
+"82": "Door tot eenendertig???"
+}
 },
 {
 "id": "9462d6a6a9",
@@ -3016,8 +4070,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Opnieuw beginnen???",
+"81": "Opnieuw beginnen?!",
+"82": "Opnieuw beginnen???"
+}
 },
 {
 "id": "8c23c2ef13",
@@ -3159,8 +4221,16 @@
 "id": "1373f4c0d0",
 "s": "Wie serveert er na een let?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie serveert er na een let???",
+"81": "Wie serveert er na een let?!",
+"82": "Wie serveert er na een let???"
+}
 },
 {
 "id": "708596e35c",
@@ -3173,8 +4243,16 @@
 "id": "a0bdf42652",
 "s": "Niemand, de set stopt?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Niemand, de set stopt???",
+"81": "Niemand, de set stopt?!",
+"82": "Niemand, de set stopt???"
+}
 },
 {
 "id": "1ac029a786",
@@ -3196,8 +4274,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeven vijf???",
+"81": "Zeven vijf?!",
+"82": "Zeven vijf???"
+}
 },
 {
 "id": "b1f6689572",
@@ -3205,8 +4291,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Acht vijf???",
+"81": "Acht vijf?!",
+"82": "Acht vijf???"
+}
 },
 {
 "id": "8816c23024",
@@ -3214,8 +4308,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeven zes???",
+"81": "Zeven zes?!",
+"82": "Zeven zes???"
+}
 },
 {
 "id": "e352c19d0a",
@@ -3249,22 +4351,46 @@
 "id": "71dc851f82",
 "s": "Wie in het rechter vak staat?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie in het rechter vak staat???",
+"81": "Wie in het rechter vak staat?!",
+"82": "Wie in het rechter vak staat???"
+}
 },
 {
 "id": "8ad5ed33bc",
 "s": "Wie in het linker vak staat?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie in het linker vak staat???",
+"81": "Wie in het linker vak staat?!",
+"82": "Wie in het linker vak staat???"
+}
 },
 {
 "id": "19ae98b009",
 "s": "Wie het snelst is?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie het snelst is???",
+"81": "Wie het snelst is?!",
+"82": "Wie het snelst is???"
+}
 },
 {
 "id": "a953405b0c",
@@ -3280,8 +4406,16 @@
 "id": "09ae98052e",
 "s": "Kijk naar de score van het hele team. Is die even of oneven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Kijk naar de score van het hele team. Is die even of oneven???",
+"81": "Kijk naar de score van het hele team. Is die even of oneven?!",
+"82": "Kijk naar de score van het hele team. Is die even of oneven???"
+}
 },
 {
 "id": "bd2b152467",
@@ -3350,15 +4484,31 @@
 "id": "d861116372",
 "s": "Wie kan het beste zien wat er aan zijn kant gebeurt? En wat doe je bij twijfel?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie kan het beste zien wat er aan zijn kant gebeurt? En wat doe je bij twijfel???",
+"81": "Wie kan het beste zien wat er aan zijn kant gebeurt? En wat doe je bij twijfel?!",
+"82": "Wie kan het beste zien wat er aan zijn kant gebeurt? En wat doe je bij twijfel???"
+}
 },
 {
 "id": "51f9ae0e33",
 "s": "De shuttle landt aan de kant van Oranje. Wie roept in of uit?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "De shuttle landt aan de kant van Oranje. Wie roept in of uit???",
+"81": "De shuttle landt aan de kant van Oranje. Wie roept in of uit?!",
+"82": "De shuttle landt aan de kant van Oranje. Wie roept in of uit???"
+}
 },
 {
 "id": "4ea44f40f5",
@@ -3367,8 +4517,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Oranje???",
+"81": "Oranje?!",
+"82": "Oranje???"
+}
 },
 {
 "id": "b2b4a6b6d2",
@@ -3377,8 +4535,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Blauw???",
+"81": "Blauw?!",
+"82": "Blauw???"
+}
 },
 {
 "id": "a0c30ce786",
@@ -3442,8 +4608,16 @@
 "id": "4823d0b6a2",
 "s": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Clear, drop of lob?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Clear, drop of lob???",
+"81": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Clear, drop of lob?!",
+"82": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Clear, drop of lob???"
+}
 },
 {
 "id": "3473bedc3d",
@@ -3456,8 +4630,16 @@
 "id": "0a3ac98a96",
 "s": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Drive, clear of smash?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Drive, clear of smash???",
+"81": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Drive, clear of smash?!",
+"82": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Drive, clear of smash???"
+}
 },
 {
 "id": "b2e933e7d9",
@@ -3473,8 +4655,16 @@
 "id": "c7a26af3ae",
 "s": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob, drive of smash?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob, drive of smash???",
+"81": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob, drive of smash?!",
+"82": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob, drive of smash???"
+}
 },
 {
 "id": "3e12b5984b",
@@ -3490,8 +4680,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Welke slag gaat hard en steil naar beneden???",
+"81": "Welke slag gaat hard en steil naar beneden?!",
+"82": "Welke slag gaat hard en steil naar beneden???"
+}
 },
 {
 "id": "78092bd73c",
@@ -3499,8 +4697,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "De smash???",
+"81": "De smash?!",
+"82": "De smash???"
+}
 },
 {
 "id": "659a477228",
@@ -3510,8 +4716,16 @@
 2,
 3,
 4,
-5
-]
+5,
+80,
+81,
+82
+],
+"v": {
+"80": "De clear???",
+"81": "De clear?!",
+"82": "De clear???"
+}
 },
 {
 "id": "d3773800b8",
@@ -3530,8 +4744,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Begint de slag hoog of laag? En vliegt de shuttle hoog, vlak of steil???",
+"81": "Begint de slag hoog of laag? En vliegt de shuttle hoog, vlak of steil?!",
+"82": "Begint de slag hoog of laag? En vliegt de shuttle hoog, vlak of steil???"
+}
 },
 {
 "id": "1e3495652b",
@@ -3623,15 +4845,31 @@
 "id": "fa054937bc",
 "s": "Je wint de toss. Wat mag je kiezen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Je wint de toss. Wat mag je kiezen???",
+"81": "Je wint de toss. Wat mag je kiezen?!",
+"82": "Je wint de toss. Wat mag je kiezen???"
+}
 },
 {
 "id": "46abc4e4e5",
 "s": "Wie er serveert, óf de speelhelft?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie er serveert, óf de speelhelft???",
+"81": "Wie er serveert, óf de speelhelft?!",
+"82": "Wie er serveert, óf de speelhelft???"
+}
 },
 {
 "id": "7cba6caf85",
@@ -3670,22 +4908,46 @@
 "id": "0f1a509061",
 "s": "Jullie spelen de derde set. Wanneer wissel je van helft?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Jullie spelen de derde set. Wanneer wissel je van helft???",
+"81": "Jullie spelen de derde set. Wanneer wissel je van helft?!",
+"82": "Jullie spelen de derde set. Wanneer wissel je van helft???"
+}
 },
 {
 "id": "26d67f33b7",
 "s": "Als iemand elf punten heeft?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Als iemand elf punten heeft???",
+"81": "Als iemand elf punten heeft?!",
+"82": "Als iemand elf punten heeft???"
+}
 },
 {
 "id": "72149cd5d5",
 "s": "Bij vijf punten?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Bij vijf punten???",
+"81": "Bij vijf punten?!",
+"82": "Bij vijf punten???"
+}
 },
 {
 "id": "464c467ad4",
@@ -3694,8 +4956,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Nooit???",
+"81": "Nooit?!",
+"82": "Nooit???"
+}
 },
 {
 "id": "16c2625077",
@@ -3711,22 +4981,46 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Je merkt bij veertien twaalf in set drie dat je vergeten bent te wisselen. Wat doe je???",
+"81": "Je merkt bij veertien twaalf in set drie dat je vergeten bent te wisselen. Wat doe je?!",
+"82": "Je merkt bij veertien twaalf in set drie dat je vergeten bent te wisselen. Wat doe je???"
+}
 },
 {
 "id": "e90db84278",
 "s": "Nu wisselen, stand blijft veertien twaalf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Nu wisselen, stand blijft veertien twaalf???",
+"81": "Nu wisselen, stand blijft veertien twaalf?!",
+"82": "Nu wisselen, stand blijft veertien twaalf???"
+}
 },
 {
 "id": "1e3458b891",
 "s": "Terug naar elf tien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Terug naar elf tien???",
+"81": "Terug naar elf tien?!",
+"82": "Terug naar elf tien???"
+}
 },
 {
 "id": "3e7edd1b10",
@@ -3805,15 +5099,31 @@
 "id": "1cab33d498",
 "s": "Bij dubbelspel valt de shuttle tussen de achterste serveerlijn en de achterste lijn op de grond. Wanneer is hij in, en wanneer is hij uit?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Bij dubbelspel valt de shuttle tussen de achterste serveerlijn en de achterste lijn op de grond. Wanneer is hij in, en wanneer is hij uit???",
+"81": "Bij dubbelspel valt de shuttle tussen de achterste serveerlijn en de achterste lijn op de grond. Wanneer is hij in, en wanneer is hij uit?!",
+"82": "Bij dubbelspel valt de shuttle tussen de achterste serveerlijn en de achterste lijn op de grond. Wanneer is hij in, en wanneer is hij uit???"
+}
 },
 {
 "id": "ef8f13e180",
 "s": "Bij de service uit, tijdens de rally in?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Bij de service uit, tijdens de rally in???",
+"81": "Bij de service uit, tijdens de rally in?!",
+"82": "Bij de service uit, tijdens de rally in???"
+}
 },
 {
 "id": "259f941da9",
@@ -3830,8 +5140,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Altijd uit???",
+"81": "Altijd uit?!",
+"82": "Altijd uit???"
+}
 },
 {
 "id": "970c924670",
@@ -3871,15 +5189,31 @@
 "id": "ebcc3265a9",
 "s": "Waar moet de shuttle zijn als je hem raakt bij de service?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Waar moet de shuttle zijn als je hem raakt bij de service???",
+"81": "Waar moet de shuttle zijn als je hem raakt bij de service?!",
+"82": "Waar moet de shuttle zijn als je hem raakt bij de service???"
+}
 },
 {
 "id": "a2537c84f6",
 "s": "Helemaal onder één meter vijftien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Helemaal onder één meter vijftien???",
+"81": "Helemaal onder één meter vijftien?!",
+"82": "Helemaal onder één meter vijftien???"
+}
 },
 {
 "id": "f3966ead45",
@@ -3906,8 +5240,16 @@
 "id": "30ac51d655",
 "s": "Denk aan drie dingen. Hoe hoog raak je de shuttle, welk deel raak je eerst, en draait hij?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Denk aan drie dingen. Hoe hoog raak je de shuttle, welk deel raak je eerst, en draait hij???",
+"81": "Denk aan drie dingen. Hoe hoog raak je de shuttle, welk deel raak je eerst, en draait hij?!",
+"82": "Denk aan drie dingen. Hoe hoog raak je de shuttle, welk deel raak je eerst, en draait hij???"
+}
 },
 {
 "id": "80a5e9bbe0",
@@ -3927,8 +5269,16 @@
 "id": "eb8dcd8dd8",
 "s": "Blauw serveert en raakt met het racket eerst de rok in plaats van de dop. Wat beslis jij? Fout, géén fout, of let?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Blauw serveert en raakt met het racket eerst de rok in plaats van de dop. Wat beslis jij? Fout, géén fout, of let???",
+"81": "Blauw serveert en raakt met het racket eerst de rok in plaats van de dop. Wat beslis jij? Fout, géén fout, of let?!",
+"82": "Blauw serveert en raakt met het racket eerst de rok in plaats van de dop. Wat beslis jij? Fout, géén fout, of let???"
+}
 },
 {
 "id": "805c32f51e",
@@ -4034,8 +5384,16 @@
 "id": "e60265c737",
 "s": "Blauw serveert, maar stopt halverwege de zwaai even en slaat dan pas. Wat beslis jij? Fout, géén fout, of let?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Blauw serveert, maar stopt halverwege de zwaai even en slaat dan pas. Wat beslis jij? Fout, géén fout, of let???",
+"81": "Blauw serveert, maar stopt halverwege de zwaai even en slaat dan pas. Wat beslis jij? Fout, géén fout, of let?!",
+"82": "Blauw serveert, maar stopt halverwege de zwaai even en slaat dan pas. Wat beslis jij? Fout, géén fout, of let???"
+}
 },
 {
 "id": "bbfc3a6a04",
@@ -4089,8 +5447,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Nee???",
+"81": "Nee?!",
+"82": "Nee???"
+}
 },
 {
 "id": "24f4d17c90",
@@ -4215,8 +5581,16 @@
 "id": "40a9fb4a03",
 "s": "Tijdens de rally breekt een stukje van de rok af. De shuttle vliegt verder. Wat beslis jij? Fout, géén fout, of let?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Tijdens de rally breekt een stukje van de rok af. De shuttle vliegt verder. Wat beslis jij? Fout, géén fout, of let???",
+"81": "Tijdens de rally breekt een stukje van de rok af. De shuttle vliegt verder. Wat beslis jij? Fout, géén fout, of let?!",
+"82": "Tijdens de rally breekt een stukje van de rok af. De shuttle vliegt verder. Wat beslis jij? Fout, géén fout, of let???"
+}
 },
 {
 "id": "594ad3f851",
@@ -4229,8 +5603,16 @@
 "id": "a24626c965",
 "s": "Kan de shuttle nog gewoon vliegen? En gebeurde er iets wat niemand kon helpen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Kan de shuttle nog gewoon vliegen? En gebeurde er iets wat niemand kon helpen???",
+"81": "Kan de shuttle nog gewoon vliegen? En gebeurde er iets wat niemand kon helpen?!",
+"82": "Kan de shuttle nog gewoon vliegen? En gebeurde er iets wat niemand kon helpen???"
+}
 },
 {
 "id": "cedc0f0202",
@@ -4250,8 +5632,16 @@
 "id": "1ccc29cfb4",
 "s": "Tijdens de rally slaat Blauw de shuttle tegen de netrand. De shuttle valt toch over het net, naar de kant van Oranje. Wat beslis jij? Fout, géén fout, of let?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Tijdens de rally slaat Blauw de shuttle tegen de netrand. De shuttle valt toch over het net, naar de kant van Oranje. Wat beslis jij? Fout, géén fout, of let???",
+"81": "Tijdens de rally slaat Blauw de shuttle tegen de netrand. De shuttle valt toch over het net, naar de kant van Oranje. Wat beslis jij? Fout, géén fout, of let?!",
+"82": "Tijdens de rally slaat Blauw de shuttle tegen de netrand. De shuttle valt toch over het net, naar de kant van Oranje. Wat beslis jij? Fout, géén fout, of let???"
+}
 },
 {
 "id": "9c6b7082bd",
@@ -4264,8 +5654,16 @@
 "id": "e697021570",
 "s": "Oranje slaat de shuttle tegen het plafond. Wat beslis jij? Fout, géén fout, of let?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Oranje slaat de shuttle tegen het plafond. Wat beslis jij? Fout, géén fout, of let???",
+"81": "Oranje slaat de shuttle tegen het plafond. Wat beslis jij? Fout, géén fout, of let?!",
+"82": "Oranje slaat de shuttle tegen het plafond. Wat beslis jij? Fout, géén fout, of let???"
+}
 },
 {
 "id": "112680e6fd",
@@ -4313,8 +5711,16 @@
 "id": "2f8e40cb47",
 "s": "Wie mag de service terugslaan? En hoeveel slagen heeft een team per keer?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie mag de service terugslaan? En hoeveel slagen heeft een team per keer???",
+"81": "Wie mag de service terugslaan? En hoeveel slagen heeft een team per keer?!",
+"82": "Wie mag de service terugslaan? En hoeveel slagen heeft een team per keer???"
+}
 },
 {
 "id": "9ed0531ae9",
@@ -4334,8 +5740,16 @@
 "id": "8a53c1c1a3",
 "s": "Bij dubbelspel raakt Sam de shuttle eerst, en meteen daarna slaat zijn partner Noor hem over het net. Wat beslis jij? Fout, géén fout, of let?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Bij dubbelspel raakt Sam de shuttle eerst, en meteen daarna slaat zijn partner Noor hem over het net. Wat beslis jij? Fout, géén fout, of let???",
+"81": "Bij dubbelspel raakt Sam de shuttle eerst, en meteen daarna slaat zijn partner Noor hem over het net. Wat beslis jij? Fout, géén fout, of let?!",
+"82": "Bij dubbelspel raakt Sam de shuttle eerst, en meteen daarna slaat zijn partner Noor hem over het net. Wat beslis jij? Fout, géén fout, of let???"
+}
 },
 {
 "id": "288e360c10",
@@ -4379,8 +5793,16 @@
 "id": "9cb6931468",
 "s": "Hoe lang duurt de pauze tussen twee sets?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Hoe lang duurt de pauze tussen twee sets???",
+"81": "Hoe lang duurt de pauze tussen twee sets?!",
+"82": "Hoe lang duurt de pauze tussen twee sets???"
+}
 },
 {
 "id": "14b45dc3c2",
@@ -4397,8 +5819,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Zestig seconden???",
+"81": "Zestig seconden?!",
+"82": "Zestig seconden???"
+}
 },
 {
 "id": "fdf60fae87",
@@ -4420,22 +5850,46 @@
 "id": "11c0d80956",
 "s": "In de set is er een korte pauze, en tussen de sets een langere. En wanneer mag de coach iets zeggen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "In de set is er een korte pauze, en tussen de sets een langere. En wanneer mag de coach iets zeggen???",
+"81": "In de set is er een korte pauze, en tussen de sets een langere. En wanneer mag de coach iets zeggen?!",
+"82": "In de set is er een korte pauze, en tussen de sets een langere. En wanneer mag de coach iets zeggen???"
+}
 },
 {
 "id": "0aa4aa3b8c",
 "s": "Wanneer is de pauze in de set?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wanneer is de pauze in de set???",
+"81": "Wanneer is de pauze in de set?!",
+"82": "Wanneer is de pauze in de set???"
+}
 },
 {
 "id": "261b267532",
 "s": "Er is geen pauze?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Er is geen pauze???",
+"81": "Er is geen pauze?!",
+"82": "Er is geen pauze???"
+}
 },
 {
 "id": "eb6b09bb81",
@@ -4448,8 +5902,16 @@
 "id": "572b8209dd",
 "s": "Je mag midden in de rally even stoppen om advies te vragen, is dat waar of niet waar?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Je mag midden in de rally even stoppen om advies te vragen, is dat waar of niet waar???",
+"81": "Je mag midden in de rally even stoppen om advies te vragen, is dat waar of niet waar?!",
+"82": "Je mag midden in de rally even stoppen om advies te vragen, is dat waar of niet waar???"
+}
 },
 {
 "id": "792c7cff16",
@@ -4497,8 +5959,16 @@
 "id": "0e244d882a",
 "s": "Welke service zie je het meest bij dubbelspel?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Welke service zie je het meest bij dubbelspel???",
+"81": "Welke service zie je het meest bij dubbelspel?!",
+"82": "Welke service zie je het meest bij dubbelspel???"
+}
 },
 {
 "id": "b6ad78128f",
@@ -4512,7 +5982,10 @@
 74,
 75,
 76,
-77
+77,
+80,
+81,
+82
 ],
 "v": {
 "70": "De korte service??",
@@ -4522,15 +5995,26 @@
 "74": "De korte service?",
 "75": "De korte service??",
 "76": "De korte service?",
-"77": "De korte service… ?"
+"77": "De korte service… ?",
+"80": "De korte service???",
+"81": "De korte service?!",
+"82": "De korte service???"
 }
 },
 {
 "id": "539821fe27",
 "s": "De lange service?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "De lange service???",
+"81": "De lange service?!",
+"82": "De lange service???"
+}
 },
 {
 "id": "2ad11c4347",
@@ -4543,8 +6027,16 @@
 "id": "c33387e5cf",
 "s": "Kijk waar de shuttle landt. Is dat vlak achter het net of helemaal achterin?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Kijk waar de shuttle landt. Is dat vlak achter het net of helemaal achterin???",
+"81": "Kijk waar de shuttle landt. Is dat vlak achter het net of helemaal achterin?!",
+"82": "Kijk waar de shuttle landt. Is dat vlak achter het net of helemaal achterin???"
+}
 },
 {
 "id": "e41a3a4e90",
@@ -4564,8 +6056,16 @@
 "id": "8a83ac4b6d",
 "s": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Korte service, lange service of drop?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Korte service, lange service of drop???",
+"81": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Korte service, lange service of drop?!",
+"82": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Korte service, lange service of drop???"
+}
 },
 {
 "id": "14f729218f",
@@ -4651,8 +6151,16 @@
 "id": "24c9f4940a",
 "s": "Wie roept de stand voor elke service?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie roept de stand voor elke service???",
+"81": "Wie roept de stand voor elke service?!",
+"82": "Wie roept de stand voor elke service???"
+}
 },
 {
 "id": "a63d154e67",
@@ -4660,8 +6168,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "De serveerder???",
+"81": "De serveerder?!",
+"82": "De serveerder???"
+}
 },
 {
 "id": "8524a7543a",
@@ -4679,8 +6195,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Niemand???",
+"81": "Niemand?!",
+"82": "Niemand???"
+}
 },
 {
 "id": "fc6e33316e",
@@ -4693,15 +6217,31 @@
 "id": "03d377f2a8",
 "s": "Wie kan het best zien wat er aan zijn kant gebeurt? En hoe tel je sets bij elkaar op?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie kan het best zien wat er aan zijn kant gebeurt? En hoe tel je sets bij elkaar op???",
+"81": "Wie kan het best zien wat er aan zijn kant gebeurt? En hoe tel je sets bij elkaar op?!",
+"82": "Wie kan het best zien wat er aan zijn kant gebeurt? En hoe tel je sets bij elkaar op???"
+}
 },
 {
 "id": "b82a3b2023",
 "s": "De uitslag is eenentwintig achttien, negentien eenentwintig, eenentwintig vijftien voor Tim. Wie heeft de partij gewonnen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "De uitslag is eenentwintig achttien, negentien eenentwintig, eenentwintig vijftien voor Tim. Wie heeft de partij gewonnen???",
+"81": "De uitslag is eenentwintig achttien, negentien eenentwintig, eenentwintig vijftien voor Tim. Wie heeft de partij gewonnen?!",
+"82": "De uitslag is eenentwintig achttien, negentien eenentwintig, eenentwintig vijftien voor Tim. Wie heeft de partij gewonnen???"
+}
 },
 {
 "id": "6ee727fd89",
@@ -4720,15 +6260,31 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Fleur???",
+"81": "Fleur?!",
+"82": "Fleur???"
+}
 },
 {
 "id": "e1cbbba94e",
 "s": "Niemand, het is gelijk?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Niemand, het is gelijk???",
+"81": "Niemand, het is gelijk?!",
+"82": "Niemand, het is gelijk???"
+}
 },
 {
 "id": "313cf96422",
@@ -4741,8 +6297,16 @@
 "id": "6760dc64ee",
 "s": "Voordat de partij begint, speel je eerst even in, is dat waar of niet waar?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Voordat de partij begint, speel je eerst even in, is dat waar of niet waar???",
+"81": "Voordat de partij begint, speel je eerst even in, is dat waar of niet waar?!",
+"82": "Voordat de partij begint, speel je eerst even in, is dat waar of niet waar???"
+}
 },
 {
 "id": "b7d7fd0660",
@@ -4755,8 +6319,16 @@
 "id": "a99997de86",
 "s": "De shuttle landt vlak bij de lijn aan jouw kant. Wie roept in of uit?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "De shuttle landt vlak bij de lijn aan jouw kant. Wie roept in of uit???",
+"81": "De shuttle landt vlak bij de lijn aan jouw kant. Wie roept in of uit?!",
+"82": "De shuttle landt vlak bij de lijn aan jouw kant. Wie roept in of uit???"
+}
 },
 {
 "id": "192122ed39",
@@ -4799,22 +6371,46 @@
 "id": "12d79ed261",
 "s": "In het midden?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "In het midden???",
+"81": "In het midden?!",
+"82": "In het midden???"
+}
 },
 {
 "id": "6dbb1b0dcc",
 "s": "Bij de palen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Bij de palen???",
+"81": "Bij de palen?!",
+"82": "Bij de palen???"
+}
 },
 {
 "id": "2cd24b4994",
 "s": "Overal even hoog?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Overal even hoog???",
+"81": "Overal even hoog?!",
+"82": "Overal even hoog???"
+}
 },
 {
 "id": "58d5b440ae",
@@ -4834,8 +6430,16 @@
 "id": "e25f86d435",
 "s": "Bij enkelspel staan de netpalen op de enkelspellijnen, is dat waar of niet waar?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Bij enkelspel staan de netpalen op de enkelspellijnen, is dat waar of niet waar???",
+"81": "Bij enkelspel staan de netpalen op de enkelspellijnen, is dat waar of niet waar?!",
+"82": "Bij enkelspel staan de netpalen op de enkelspellijnen, is dat waar of niet waar???"
+}
 },
 {
 "id": "00a899fbde",
@@ -4848,15 +6452,31 @@
 "id": "380b60dae3",
 "s": "De dubbelspelbaan, zes meter tien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "De dubbelspelbaan, zes meter tien???",
+"81": "De dubbelspelbaan, zes meter tien?!",
+"82": "De dubbelspelbaan, zes meter tien???"
+}
 },
 {
 "id": "a8c96df06f",
 "s": "De enkelspelbaan, vijf meter achttien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "De enkelspelbaan, vijf meter achttien???",
+"81": "De enkelspelbaan, vijf meter achttien?!",
+"82": "De enkelspelbaan, vijf meter achttien???"
+}
 },
 {
 "id": "5b2516f55d",
@@ -4893,8 +6513,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Blauw serveert. De shuttle blijft boven op de netrand liggen. Wat beslis jij? Fout, géén fout, of let???",
+"81": "Blauw serveert. De shuttle blijft boven op de netrand liggen. Wat beslis jij? Fout, géén fout, of let?!",
+"82": "Blauw serveert. De shuttle blijft boven op de netrand liggen. Wat beslis jij? Fout, géén fout, of let???"
+}
 },
 {
 "id": "78db483885",
@@ -4907,15 +6535,31 @@
 "id": "568f807291",
 "s": "Wie maakte er een fout? Was dat één speler, of allebei tegelijk?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie maakte er een fout? Was dat één speler, of allebei tegelijk???",
+"81": "Wie maakte er een fout? Was dat één speler, of allebei tegelijk?!",
+"82": "Wie maakte er een fout? Was dat één speler, of allebei tegelijk???"
+}
 },
 {
 "id": "edc00d5e72",
 "s": "Blauw zet bij de service een stap, en Oranje staat tegelijk op de lijn. Wat beslis jij? Fout, géén fout, of let?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Blauw zet bij de service een stap, en Oranje staat tegelijk op de lijn. Wat beslis jij? Fout, géén fout, of let???",
+"81": "Blauw zet bij de service een stap, en Oranje staat tegelijk op de lijn. Wat beslis jij? Fout, géén fout, of let?!",
+"82": "Blauw zet bij de service een stap, en Oranje staat tegelijk op de lijn. Wat beslis jij? Fout, géén fout, of let???"
+}
 },
 {
 "id": "46e287db03",
@@ -4973,8 +6617,16 @@
 "id": "96ba48b08b",
 "s": "Nee, je hebt twee punten verschil nodig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Nee, je hebt twee punten verschil nodig???",
+"81": "Nee, je hebt twee punten verschil nodig?!",
+"82": "Nee, je hebt twee punten verschil nodig???"
+}
 },
 {
 "id": "61b0385821",
@@ -4994,22 +6646,46 @@
 "id": "8ae6abc0d8",
 "s": "Je speelt met de telling tot vijftien. Het staat twintig twintig. Wat nu?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Je speelt met de telling tot vijftien. Het staat twintig twintig. Wat nu???",
+"81": "Je speelt met de telling tot vijftien. Het staat twintig twintig. Wat nu?!",
+"82": "Je speelt met de telling tot vijftien. Het staat twintig twintig. Wat nu???"
+}
 },
 {
 "id": "ef95ce89cb",
 "s": "Het volgende punt beslist?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Het volgende punt beslist???",
+"81": "Het volgende punt beslist?!",
+"82": "Het volgende punt beslist???"
+}
 },
 {
 "id": "aa81ad9863",
 "s": "Door tot dertig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Door tot dertig???",
+"81": "Door tot dertig?!",
+"82": "Door tot dertig???"
+}
 },
 {
 "id": "7047e73140",
@@ -5018,8 +6694,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Gelijkspel???",
+"81": "Gelijkspel?!",
+"82": "Gelijkspel???"
+}
 },
 {
 "id": "9d88c0759c",
@@ -5032,29 +6716,61 @@
 "id": "4be8990de6",
 "s": "Je speelt met de telling tot vijftien. Wanneer wissel je in de derde set?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Je speelt met de telling tot vijftien. Wanneer wissel je in de derde set???",
+"81": "Je speelt met de telling tot vijftien. Wanneer wissel je in de derde set?!",
+"82": "Je speelt met de telling tot vijftien. Wanneer wissel je in de derde set???"
+}
 },
 {
 "id": "abb0092035",
 "s": "Bij acht punten?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Bij acht punten???",
+"81": "Bij acht punten?!",
+"82": "Bij acht punten???"
+}
 },
 {
 "id": "e60263e3ef",
 "s": "Bij elf punten?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Bij elf punten???",
+"81": "Bij elf punten?!",
+"82": "Bij elf punten???"
+}
 },
 {
 "id": "5688453566",
 "s": "Bij vijftien punten?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Bij vijftien punten???",
+"81": "Bij vijftien punten?!",
+"82": "Bij vijftien punten???"
+}
 },
 {
 "id": "2eea6606f5",
@@ -5112,15 +6828,31 @@
 "id": "f44ff633b8",
 "s": "Ging de shuttle echt over het net? En aan welke kant werd hij geraakt?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Ging de shuttle echt over het net? En aan welke kant werd hij geraakt???",
+"81": "Ging de shuttle echt over het net? En aan welke kant werd hij geraakt?!",
+"82": "Ging de shuttle echt over het net? En aan welke kant werd hij geraakt???"
+}
 },
 {
 "id": "5a8e0c4c52",
 "s": "Oranje schuift met een voet onder het net door en hindert Blauw. Wat beslis jij? Fout, géén fout, of let?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Oranje schuift met een voet onder het net door en hindert Blauw. Wat beslis jij? Fout, géén fout, of let???",
+"81": "Oranje schuift met een voet onder het net door en hindert Blauw. Wat beslis jij? Fout, géén fout, of let?!",
+"82": "Oranje schuift met een voet onder het net door en hindert Blauw. Wat beslis jij? Fout, géén fout, of let???"
+}
 },
 {
 "id": "3986e9da51",
@@ -5171,15 +6903,31 @@
 "id": "330f74ba8e",
 "s": "Gebeurde het bij de service zelf, of later in de rally?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Gebeurde het bij de service zelf, of later in de rally???",
+"81": "Gebeurde het bij de service zelf, of later in de rally?!",
+"82": "Gebeurde het bij de service zelf, of later in de rally???"
+}
 },
 {
 "id": "a57fe4bada",
 "s": "Een coach loopt midden in de rally de baan op. Wat beslis jij? Fout, géén fout, of let?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Een coach loopt midden in de rally de baan op. Wat beslis jij? Fout, géén fout, of let???",
+"81": "Een coach loopt midden in de rally de baan op. Wat beslis jij? Fout, géén fout, of let?!",
+"82": "Een coach loopt midden in de rally de baan op. Wat beslis jij? Fout, géén fout, of let???"
+}
 },
 {
 "id": "6d71523b17",
@@ -5233,8 +6981,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Het ontvangende team wisselt van vak na elk punt, is dat waar of niet waar???",
+"81": "Het ontvangende team wisselt van vak na elk punt, is dat waar of niet waar?!",
+"82": "Het ontvangende team wisselt van vak na elk punt, is dat waar of niet waar???"
+}
 },
 {
 "id": "0672b7eda0",
@@ -5268,8 +7024,16 @@
 "id": "f2981e6d7f",
 "s": "Na de rally merken jullie dat iemand uit het verkeerde vak serveerde. Wat doe je?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Na de rally merken jullie dat iemand uit het verkeerde vak serveerde. Wat doe je???",
+"81": "Na de rally merken jullie dat iemand uit het verkeerde vak serveerde. Wat doe je?!",
+"82": "Na de rally merken jullie dat iemand uit het verkeerde vak serveerde. Wat doe je???"
+}
 },
 {
 "id": "906781eaa9",
@@ -5278,8 +7042,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Opstelling goedzetten, stand blijft staan???",
+"81": "Opstelling goedzetten, stand blijft staan?!",
+"82": "Opstelling goedzetten, stand blijft staan???"
+}
 },
 {
 "id": "16f6f10c78",
@@ -5294,7 +7066,10 @@
 22,
 23,
 24,
-25
+25,
+80,
+81,
+82
 ],
 "v": {
 "20": "Terug naar nul nul?",
@@ -5302,15 +7077,26 @@
 "22": "Terug naar nul Nul?",
 "23": "Terug naar nul nul?",
 "24": "Terug naar nul-nul?",
-"25": "Terug naar nul – nul?"
+"25": "Terug naar nul – nul?",
+"80": "Terug naar nul nul???",
+"81": "Terug naar nul nul?!",
+"82": "Terug naar nul nul???"
 }
 },
 {
 "id": "49d53ec76f",
 "s": "De rally telt dubbel?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "De rally telt dubbel???",
+"81": "De rally telt dubbel?!",
+"82": "De rally telt dubbel???"
+}
 },
 {
 "id": "cb6b299735",
@@ -5330,8 +7116,16 @@
 "id": "e278a130fb",
 "s": "Bij een opstellingsfout gaat de stand terug naar het begin van de set, is dat waar of niet waar?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Bij een opstellingsfout gaat de stand terug naar het begin van de set, is dat waar of niet waar???",
+"81": "Bij een opstellingsfout gaat de stand terug naar het begin van de set, is dat waar of niet waar?!",
+"82": "Bij een opstellingsfout gaat de stand terug naar het begin van de set, is dat waar of niet waar???"
+}
 },
 {
 "id": "e6b6980b57",
@@ -5372,8 +7166,16 @@
 "id": "a100a7d164",
 "s": "Nee, dat is wangedrag?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Nee, dat is wangedrag???",
+"81": "Nee, dat is wangedrag?!",
+"82": "Nee, dat is wangedrag???"
+}
 },
 {
 "id": "fd3b40cdf5",
@@ -5393,15 +7195,31 @@
 "id": "c14c3f3ee1",
 "s": "Straffen worden stap voor stap zwaarder. En hoe los je het netjes op als je het niet eens bent?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Straffen worden stap voor stap zwaarder. En hoe los je het netjes op als je het niet eens bent???",
+"81": "Straffen worden stap voor stap zwaarder. En hoe los je het netjes op als je het niet eens bent?!",
+"82": "Straffen worden stap voor stap zwaarder. En hoe los je het netjes op als je het niet eens bent???"
+}
 },
 {
 "id": "ec388c63f7",
 "s": "Wat krijg je meestal als eerste bij onsportief gedrag?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wat krijg je meestal als eerste bij onsportief gedrag???",
+"81": "Wat krijg je meestal als eerste bij onsportief gedrag?!",
+"82": "Wat krijg je meestal als eerste bij onsportief gedrag???"
+}
 },
 {
 "id": "7e3f9661bb",
@@ -5409,15 +7227,31 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Een waarschuwing???",
+"81": "Een waarschuwing?!",
+"82": "Een waarschuwing???"
+}
 },
 {
 "id": "e7907f578a",
 "s": "Meteen een verloren partij?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Meteen een verloren partij???",
+"81": "Meteen een verloren partij?!",
+"82": "Meteen een verloren partij???"
+}
 },
 {
 "id": "388ba3cd6a",
@@ -5444,8 +7278,16 @@
 "id": "c5e597cb84",
 "s": "Rustig samen de stand nalopen of de trainer vragen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Rustig samen de stand nalopen of de trainer vragen???",
+"81": "Rustig samen de stand nalopen of de trainer vragen?!",
+"82": "Rustig samen de stand nalopen of de trainer vragen???"
+}
 },
 {
 "id": "4b52c4383b",
@@ -5453,15 +7295,31 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Boos weglopen???",
+"81": "Boos weglopen?!",
+"82": "Boos weglopen???"
+}
 },
 {
 "id": "9a365af206",
 "s": "Zelf een andere stand roepen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zelf een andere stand roepen???",
+"81": "Zelf een andere stand roepen?!",
+"82": "Zelf een andere stand roepen???"
+}
 },
 {
 "id": "94e38c101f",
@@ -5504,8 +7362,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Een smash???",
+"81": "Een smash?!",
+"82": "Een smash???"
+}
 },
 {
 "id": "cc9c67afa7",
@@ -5513,15 +7379,31 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Een netdrop???",
+"81": "Een netdrop?!",
+"82": "Een netdrop???"
+}
 },
 {
 "id": "e40042eb32",
 "s": "Een korte service?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Een korte service???",
+"81": "Een korte service?!",
+"82": "Een korte service???"
+}
 },
 {
 "id": "564524d1a1",
@@ -5534,22 +7416,46 @@
 "id": "901aa47782",
 "s": "Waar staat de ander? En hoe hoog komt de shuttle bij jou?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Waar staat de ander? En hoe hoog komt de shuttle bij jou???",
+"81": "Waar staat de ander? En hoe hoog komt de shuttle bij jou?!",
+"82": "Waar staat de ander? En hoe hoog komt de shuttle bij jou???"
+}
 },
 {
 "id": "7497669960",
 "s": "Je staat diep achterin en bent te laat. Wat kies je?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Je staat diep achterin en bent te laat. Wat kies je???",
+"81": "Je staat diep achterin en bent te laat. Wat kies je?!",
+"82": "Je staat diep achterin en bent te laat. Wat kies je???"
+}
 },
 {
 "id": "1d94eb943b",
 "s": "Een lob of clear, hoog en ver?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Een lob of clear, hoog en ver???",
+"81": "Een lob of clear, hoog en ver?!",
+"82": "Een lob of clear, hoog en ver???"
+}
 },
 {
 "id": "b9a961d517",
@@ -5557,8 +7463,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Een drive???",
+"81": "Een drive?!",
+"82": "Een drive???"
+}
 },
 {
 "id": "5f1be2b1c1",
@@ -5571,15 +7485,31 @@
 "id": "0c97a7ba73",
 "s": "De ander staat vlak bij het net. Wat kies je?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "De ander staat vlak bij het net. Wat kies je???",
+"81": "De ander staat vlak bij het net. Wat kies je?!",
+"82": "De ander staat vlak bij het net. Wat kies je???"
+}
 },
 {
 "id": "1b0d2adf93",
 "s": "Een lob of clear naar achteren?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Een lob of clear naar achteren???",
+"81": "Een lob of clear naar achteren?!",
+"82": "Een lob of clear naar achteren???"
+}
 },
 {
 "id": "1ff29a3163",
@@ -5587,8 +7517,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Een drop???",
+"81": "Een drop?!",
+"82": "Een drop???"
+}
 },
 {
 "id": "fc9d293f57",
@@ -8493,8 +10431,16 @@
 "id": "c4bbed8376",
 "s": "Wie serveert nu, en van welk vak, vanuit zichzelf gezien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie serveert nu, en van welk vak, vanuit zichzelf gezien???",
+"81": "Wie serveert nu, en van welk vak, vanuit zichzelf gezien?!",
+"82": "Wie serveert nu, en van welk vak, vanuit zichzelf gezien???"
+}
 },
 {
 "id": "9de112c079",
@@ -8519,8 +10465,16 @@
 "id": "33c2466581",
 "s": "Sam, van links?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Sam, van links???",
+"81": "Sam, van links?!",
+"82": "Sam, van links???"
+}
 },
 {
 "id": "a59bbefbdd",
@@ -8680,8 +10634,16 @@
 "id": "1aa6a609ed",
 "s": "Noor, van links?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Noor, van links???",
+"81": "Noor, van links?!",
+"82": "Noor, van links???"
+}
 },
 {
 "id": "219a6a2448",
@@ -8694,8 +10656,16 @@
 "id": "3f17bbd4ab",
 "s": "Noor, van rechts?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Noor, van rechts???",
+"81": "Noor, van rechts?!",
+"82": "Noor, van rechts???"
+}
 },
 {
 "id": "9964f37dd7",
@@ -8814,8 +10784,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Mo, van links???",
+"81": "Mo, van links?!",
+"82": "Mo, van links???"
+}
 },
 {
 "id": "9eaad1ba34",
@@ -8828,8 +10806,16 @@
 "id": "f458317531",
 "s": "Mo, van rechts?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Mo, van rechts???",
+"81": "Mo, van rechts?!",
+"82": "Mo, van rechts???"
+}
 },
 {
 "id": "d10c926674",
@@ -8951,8 +10937,16 @@
 "id": "cfe6225b48",
 "s": "Lisa, van links?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Lisa, van links???",
+"81": "Lisa, van links?!",
+"82": "Lisa, van links???"
+}
 },
 {
 "id": "1757b206e8",
@@ -8965,8 +10959,16 @@
 "id": "5a7c994ce2",
 "s": "Lisa, van rechts?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Lisa, van rechts???",
+"81": "Lisa, van rechts?!",
+"82": "Lisa, van rechts???"
+}
 },
 {
 "id": "38139cfab2",
@@ -9317,8 +11319,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Let of fout???",
+"81": "Let of fout?!",
+"82": "Let of fout???"
+}
 },
 {
 "id": "9e28575bb8",
@@ -10025,8 +12035,16 @@
 "id": "67086664dd",
 "s": "Kun je met één punt verschil winnen als het gelijk staat?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Kun je met één punt verschil winnen als het gelijk staat???",
+"81": "Kun je met één punt verschil winnen als het gelijk staat?!",
+"82": "Kun je met één punt verschil winnen als het gelijk staat???"
+}
 },
 {
 "id": "5cf90d3dbc",
@@ -10129,8 +12147,16 @@
 "id": "d5a85796a5",
 "s": "Wie krijgt nu het punt? Blauw, Oranje of nog niemand?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie krijgt nu het punt? Blauw, Oranje of nog niemand???",
+"81": "Wie krijgt nu het punt? Blauw, Oranje of nog niemand?!",
+"82": "Wie krijgt nu het punt? Blauw, Oranje of nog niemand???"
+}
 },
 {
 "id": "304b25b7c1",
@@ -10143,8 +12169,16 @@
 "id": "89ec33d4e0",
 "s": "Wat is dit? Doorspelen, let of fout?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wat is dit? Doorspelen, let of fout???",
+"81": "Wat is dit? Doorspelen, let of fout?!",
+"82": "Wat is dit? Doorspelen, let of fout???"
+}
 },
 {
 "id": "16c929b7fe",
@@ -10157,8 +12191,16 @@
 "id": "f2e8b15db7",
 "s": "Wat vind jij? Goed, fout of let?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wat vind jij? Goed, fout of let???",
+"81": "Wat vind jij? Goed, fout of let?!",
+"82": "Wat vind jij? Goed, fout of let???"
+}
 },
 {
 "id": "ae5bb7e33c",
@@ -10167,8 +12209,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Denk aan de regels. Raak de shuttle onder de één meter vijftien en eerst op de dop, houd je voeten stil, sta niet op de lijn en sla in één beweging. En was de ontvanger klaar???",
+"81": "Denk aan de regels. Raak de shuttle onder de één meter vijftien en eerst op de dop, houd je voeten stil, sta niet op de lijn en sla in één beweging. En was de ontvanger klaar?!",
+"82": "Denk aan de regels. Raak de shuttle onder de één meter vijftien en eerst op de dop, houd je voeten stil, sta niet op de lijn en sla in één beweging. En was de ontvanger klaar???"
+}
 },
 {
 "id": "bef3c56caf",
@@ -10275,8 +12325,16 @@
 "id": "417618a626",
 "s": "De shuttle wijst naar jou: jij wint de toss! Wat kies je?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "De shuttle wijst naar jou: jij wint de toss! Wat kies je???",
+"81": "De shuttle wijst naar jou: jij wint de toss! Wat kies je?!",
+"82": "De shuttle wijst naar jou: jij wint de toss! Wat kies je???"
+}
 },
 {
 "id": "f2a12de8b8",
@@ -10305,8 +12363,16 @@
 "id": "bea38f64e0",
 "s": "Wie de toss wint, krijgt één keuze. Wat blijft er dan over voor jou?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie de toss wint, krijgt één keuze. Wat blijft er dan over voor jou???",
+"81": "Wie de toss wint, krijgt één keuze. Wat blijft er dan over voor jou?!",
+"82": "Wie de toss wint, krijgt één keuze. Wat blijft er dan over voor jou???"
+}
 },
 {
 "id": "12dbee7976",
@@ -10315,8 +12381,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Wat kies je: serveren of ontvangen???",
+"81": "Wat kies je: serveren of ontvangen?!",
+"82": "Wat kies je: serveren of ontvangen???"
+}
 },
 {
 "id": "46aa736616",
@@ -10343,8 +12417,16 @@
 "id": "f7e40b40e0",
 "s": "Wie noem je eerst? Jezelf of de ander?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie noem je eerst? Jezelf of de ander???",
+"81": "Wie noem je eerst? Jezelf of de ander?!",
+"82": "Wie noem je eerst? Jezelf of de ander???"
+}
 },
 {
 "id": "eb165fab9b",
@@ -10433,8 +12515,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear, een drop of een smash. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander???",
+"81": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear, een drop of een smash. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander?!",
+"82": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear, een drop of een smash. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander???"
+}
 },
 {
 "id": "1f82ba324c",
@@ -10800,8 +12890,16 @@
 "id": "dcba7e129b",
 "s": "Is nul even of oneven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Is nul even of oneven???",
+"81": "Is nul even of oneven?!",
+"82": "Is nul even of oneven???"
+}
 },
 {
 "id": "cdfc12aac8",
@@ -10845,8 +12943,16 @@
 "id": "a1ab48ac25",
 "s": "Is één even of oneven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Is één even of oneven???",
+"81": "Is één even of oneven?!",
+"82": "Is één even of oneven???"
+}
 },
 {
 "id": "fa892d9ca8",
@@ -10893,8 +12999,16 @@
 "id": "c69b9ef2a8",
 "s": "Is twee even of oneven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Is twee even of oneven???",
+"81": "Is twee even of oneven?!",
+"82": "Is twee even of oneven???"
+}
 },
 {
 "id": "790d5ab746",
@@ -10938,8 +13052,16 @@
 "id": "5dc4d4cdcc",
 "s": "Is drie even of oneven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Is drie even of oneven???",
+"81": "Is drie even of oneven?!",
+"82": "Is drie even of oneven???"
+}
 },
 {
 "id": "2a740f0ec8",
@@ -11081,8 +13203,16 @@
 "id": "2adbe101c9",
 "s": "Is zes even of oneven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Is zes even of oneven???",
+"81": "Is zes even of oneven?!",
+"82": "Is zes even of oneven???"
+}
 },
 {
 "id": "6ab5a1a5ff",
@@ -11126,8 +13256,16 @@
 "id": "ef72b37466",
 "s": "Is zeven even of oneven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Is zeven even of oneven???",
+"81": "Is zeven even of oneven?!",
+"82": "Is zeven even of oneven???"
+}
 },
 {
 "id": "b3f191c5c8",
@@ -11174,8 +13312,16 @@
 "id": "4febc771f2",
 "s": "Is acht even of oneven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Is acht even of oneven???",
+"81": "Is acht even of oneven?!",
+"82": "Is acht even of oneven???"
+}
 },
 {
 "id": "05233db2e7",
@@ -11219,8 +13365,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Is negen even of oneven???",
+"81": "Is negen even of oneven?!",
+"82": "Is negen even of oneven???"
+}
 },
 {
 "id": "caaa12729b",
@@ -11261,8 +13415,16 @@
 "id": "f8fc83c0ec",
 "s": "Is tien even of oneven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Is tien even of oneven???",
+"81": "Is tien even of oneven?!",
+"82": "Is tien even of oneven???"
+}
 },
 {
 "id": "ad449366d2",
@@ -11345,8 +13507,16 @@
 "id": "9d300d91c9",
 "s": "Is twaalf even of oneven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Is twaalf even of oneven???",
+"81": "Is twaalf even of oneven?!",
+"82": "Is twaalf even of oneven???"
+}
 },
 {
 "id": "ad50c48e00",
@@ -11429,8 +13599,16 @@
 "id": "df2cdd3638",
 "s": "Is veertien even of oneven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Is veertien even of oneven???",
+"81": "Is veertien even of oneven?!",
+"82": "Is veertien even of oneven???"
+}
 },
 {
 "id": "0fa7c56731",
@@ -11471,8 +13649,16 @@
 "id": "e1e38a6eab",
 "s": "Is vijftien even of oneven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Is vijftien even of oneven???",
+"81": "Is vijftien even of oneven?!",
+"82": "Is vijftien even of oneven???"
+}
 },
 {
 "id": "db4e0fde2d",
@@ -11513,8 +13699,16 @@
 "id": "a325661235",
 "s": "Is zestien even of oneven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Is zestien even of oneven???",
+"81": "Is zestien even of oneven?!",
+"82": "Is zestien even of oneven???"
+}
 },
 {
 "id": "9296efd24e",
@@ -11555,8 +13749,16 @@
 "id": "c058305d2e",
 "s": "Is zeventien even of oneven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Is zeventien even of oneven???",
+"81": "Is zeventien even of oneven?!",
+"82": "Is zeventien even of oneven???"
+}
 },
 {
 "id": "4a813ccde9",
@@ -11600,8 +13802,16 @@
 "id": "4fe31d5b4b",
 "s": "Is achttien even of oneven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Is achttien even of oneven???",
+"81": "Is achttien even of oneven?!",
+"82": "Is achttien even of oneven???"
+}
 },
 {
 "id": "6876d85d34",
@@ -11645,8 +13855,16 @@
 "id": "e4116069bc",
 "s": "Is negentien even of oneven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Is negentien even of oneven???",
+"81": "Is negentien even of oneven?!",
+"82": "Is negentien even of oneven???"
+}
 },
 {
 "id": "c52a607079",
@@ -12077,15 +14295,31 @@
 "id": "1dd4b8d3e0",
 "s": "Uit welk vak serveer je? Links of rechts?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Uit welk vak serveer je? Links of rechts???",
+"81": "Uit welk vak serveer je? Links of rechts?!",
+"82": "Uit welk vak serveer je? Links of rechts???"
+}
 },
 {
 "id": "44e8a7744c",
 "s": "In welk vak ga jij staan? Links of rechts?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "In welk vak ga jij staan? Links of rechts???",
+"81": "In welk vak ga jij staan? Links of rechts?!",
+"82": "In welk vak ga jij staan? Links of rechts???"
+}
 },
 {
 "id": "7b6a759c83",
@@ -12098,8 +14332,16 @@
 "id": "c6a6a734fa",
 "s": "Is hij in of uit?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Is hij in of uit???",
+"81": "Is hij in of uit?!",
+"82": "Is hij in of uit???"
+}
 },
 {
 "id": "d97597b5de",
@@ -12764,8 +15006,16 @@
 "id": "33b64cfa2c",
 "s": "Wie ontvangt de service?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie ontvangt de service???",
+"81": "Wie ontvangt de service?!",
+"82": "Wie ontvangt de service???"
+}
 },
 {
 "id": "e427e2b4af",
@@ -12839,8 +15089,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Noor???",
+"81": "Noor?!",
+"82": "Noor???"
+}
 },
 {
 "id": "7d0ab63be1",
@@ -12888,8 +15146,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Mo???",
+"81": "Mo?!",
+"82": "Mo???"
+}
 },
 {
 "id": "3f5bbf8f32",
@@ -12937,8 +15203,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Lisa???",
+"81": "Lisa?!",
+"82": "Lisa???"
+}
 },
 {
 "id": "e371ee5405",
@@ -12981,8 +15255,16 @@
 "id": "32ded5b28c",
 "s": "Moeten Sam en Noor nu van vak wisselen? Ja of nee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Moeten Sam en Noor nu van vak wisselen? Ja of nee???",
+"81": "Moeten Sam en Noor nu van vak wisselen? Ja of nee?!",
+"82": "Moeten Sam en Noor nu van vak wisselen? Ja of nee???"
+}
 },
 {
 "id": "ce930faaf7",
@@ -13016,8 +15298,16 @@
 "id": "cb4a096cac",
 "s": "Moeten Lisa en Mo nu van vak wisselen? Ja of nee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Moeten Lisa en Mo nu van vak wisselen? Ja of nee???",
+"81": "Moeten Lisa en Mo nu van vak wisselen? Ja of nee?!",
+"82": "Moeten Lisa en Mo nu van vak wisselen? Ja of nee???"
+}
 },
 {
 "id": "8d1882ef2f",
@@ -13155,8 +15445,16 @@
 "id": "4829daebb5",
 "s": "Wie ontvangt nu?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie ontvangt nu???",
+"81": "Wie ontvangt nu?!",
+"82": "Wie ontvangt nu???"
+}
 },
 {
 "id": "f0ee7d015f",
@@ -13421,22 +15719,46 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Met welke slag krijg je hem achterin???",
+"81": "Met welke slag krijg je hem achterin?!",
+"82": "Met welke slag krijg je hem achterin???"
+}
 },
 {
 "id": "450bd6d55a",
 "s": "Met welke slag krijg je hem vlak achter het net?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Met welke slag krijg je hem vlak achter het net???",
+"81": "Met welke slag krijg je hem vlak achter het net?!",
+"82": "Met welke slag krijg je hem vlak achter het net???"
+}
 },
 {
 "id": "63024848c3",
 "s": "Met welke slag krijg je hem snel in het midden?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Met welke slag krijg je hem snel in het midden???",
+"81": "Met welke slag krijg je hem snel in het midden?!",
+"82": "Met welke slag krijg je hem snel in het midden???"
+}
 },
 {
 "id": "9cfeb83080",
@@ -14831,8 +17153,16 @@
 "id": "33368a166e",
 "s": "Welke slag kies je?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Welke slag kies je???",
+"81": "Welke slag kies je?!",
+"82": "Welke slag kies je???"
+}
 },
 {
 "id": "828734e29c",
@@ -14883,8 +17213,16 @@
 "id": "8f977d8249",
 "s": "Wat mag jij nu kiezen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wat mag jij nu kiezen???",
+"81": "Wat mag jij nu kiezen?!",
+"82": "Wat mag jij nu kiezen???"
+}
 },
 {
 "id": "cdbbd87eac",
@@ -15129,8 +17467,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Waar sla je je lob naartoe???",
+"81": "Waar sla je je lob naartoe?!",
+"82": "Waar sla je je lob naartoe???"
+}
 },
 {
 "id": "a050794dc9",
@@ -15194,8 +17540,16 @@
 "id": "4ceb0b7900",
 "s": "Waar sla je je netdrop naartoe?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Waar sla je je netdrop naartoe???",
+"81": "Waar sla je je netdrop naartoe?!",
+"82": "Waar sla je je netdrop naartoe???"
+}
 },
 {
 "id": "b17088225c",
@@ -15273,7 +17627,10 @@
 74,
 75,
 76,
-77
+77,
+80,
+81,
+82
 ],
 "v": {
 "70": "Waar sla je je drive naartoe??",
@@ -15283,7 +17640,10 @@
 "74": "Waar sla je je drive naartoe?",
 "75": "Waar sla je je drive naartoe??",
 "76": "Waar sla je je drive naartoe?",
-"77": "Waar sla je je drive naartoe… ?"
+"77": "Waar sla je je drive naartoe… ?",
+"80": "Waar sla je je drive naartoe???",
+"81": "Waar sla je je drive naartoe?!",
+"82": "Waar sla je je drive naartoe???"
 }
 },
 {
@@ -15431,8 +17791,16 @@
 "id": "25e32ab00b",
 "s": "Nul één?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Nul één???",
+"81": "Nul één?!",
+"82": "Nul één???"
+}
 },
 {
 "id": "1a254dcaa2",
@@ -15501,8 +17869,16 @@
 "id": "66de348af5",
 "s": "Nul zes?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Nul zes???",
+"81": "Nul zes?!",
+"82": "Nul zes???"
+}
 },
 {
 "id": "9f0515f4dd",
@@ -15518,8 +17894,16 @@
 "id": "3435773bc2",
 "s": "Nul zeven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Nul zeven???",
+"81": "Nul zeven?!",
+"82": "Nul zeven???"
+}
 },
 {
 "id": "1e297a5a13",
@@ -15532,8 +17916,16 @@
 "id": "e05b2b8046",
 "s": "Nul acht?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Nul acht???",
+"81": "Nul acht?!",
+"82": "Nul acht???"
+}
 },
 {
 "id": "8fadc65021",
@@ -15546,8 +17938,16 @@
 "id": "2f387a95db",
 "s": "Nul negen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Nul negen???",
+"81": "Nul negen?!",
+"82": "Nul negen???"
+}
 },
 {
 "id": "fb0af2a4b5",
@@ -15574,8 +17974,16 @@
 "id": "f5e1487d72",
 "s": "Nul elf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Nul elf???",
+"81": "Nul elf?!",
+"82": "Nul elf???"
+}
 },
 {
 "id": "09a83b2605",
@@ -15633,8 +18041,16 @@
 "id": "de8fac048c",
 "s": "Nul vijftien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Nul vijftien???",
+"81": "Nul vijftien?!",
+"82": "Nul vijftien???"
+}
 },
 {
 "id": "6b3cb32b55",
@@ -15717,8 +18133,16 @@
 "id": "485011472e",
 "s": "Nul eenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Nul eenentwintig???",
+"81": "Nul eenentwintig?!",
+"82": "Nul eenentwintig???"
+}
 },
 {
 "id": "5d369289ce",
@@ -15731,8 +18155,16 @@
 "id": "014373700c",
 "s": "Eén nul?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén nul???",
+"81": "Eén nul?!",
+"82": "Eén nul???"
+}
 },
 {
 "id": "a1aa3f1e2d",
@@ -15745,8 +18177,16 @@
 "id": "0ddb9905bd",
 "s": "Eén één?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén één???",
+"81": "Eén één?!",
+"82": "Eén één???"
+}
 },
 {
 "id": "83409717d9",
@@ -15759,8 +18199,16 @@
 "id": "b27472ba13",
 "s": "Eén twee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén twee???",
+"81": "Eén twee?!",
+"82": "Eén twee???"
+}
 },
 {
 "id": "3ff5b1bed2",
@@ -15780,8 +18228,16 @@
 "id": "789d4951de",
 "s": "Eén vier?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén vier???",
+"81": "Eén vier?!",
+"82": "Eén vier???"
+}
 },
 {
 "id": "a6bf2dae92",
@@ -15794,8 +18250,16 @@
 "id": "c867f40bac",
 "s": "Eén vijf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén vijf???",
+"81": "Eén vijf?!",
+"82": "Eén vijf???"
+}
 },
 {
 "id": "64532231a5",
@@ -15808,8 +18272,16 @@
 "id": "fc922d4e66",
 "s": "Eén zes?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén zes???",
+"81": "Eén zes?!",
+"82": "Eén zes???"
+}
 },
 {
 "id": "cdf1057d3a",
@@ -15853,8 +18325,16 @@
 "id": "061b0c77fa",
 "s": "Eén negen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén negen???",
+"81": "Eén negen?!",
+"82": "Eén negen???"
+}
 },
 {
 "id": "b596b2185c",
@@ -15867,8 +18347,16 @@
 "id": "6383ff5a70",
 "s": "Eén tien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén tien???",
+"81": "Eén tien?!",
+"82": "Eén tien???"
+}
 },
 {
 "id": "ebd6225302",
@@ -15881,8 +18369,16 @@
 "id": "e107d1cc92",
 "s": "Eén elf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén elf???",
+"81": "Eén elf?!",
+"82": "Eén elf???"
+}
 },
 {
 "id": "86a4f7201e",
@@ -15895,8 +18391,16 @@
 "id": "e1618ef7ad",
 "s": "Eén twaalf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén twaalf???",
+"81": "Eén twaalf?!",
+"82": "Eén twaalf???"
+}
 },
 {
 "id": "4862a0b8a6",
@@ -15912,8 +18416,16 @@
 "id": "e257b23f6d",
 "s": "Eén dertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén dertien???",
+"81": "Eén dertien?!",
+"82": "Eén dertien???"
+}
 },
 {
 "id": "aec0fd9425",
@@ -15926,8 +18438,16 @@
 "id": "ad8232abeb",
 "s": "Eén veertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén veertien???",
+"81": "Eén veertien?!",
+"82": "Eén veertien???"
+}
 },
 {
 "id": "3cf1d93d67",
@@ -15940,8 +18460,16 @@
 "id": "a7ad1a8121",
 "s": "Eén vijftien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén vijftien???",
+"81": "Eén vijftien?!",
+"82": "Eén vijftien???"
+}
 },
 {
 "id": "3e418274c5",
@@ -15954,8 +18482,16 @@
 "id": "b2c6e16c57",
 "s": "Eén zestien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén zestien???",
+"81": "Eén zestien?!",
+"82": "Eén zestien???"
+}
 },
 {
 "id": "60b60ab068",
@@ -15968,8 +18504,16 @@
 "id": "da33d1ac27",
 "s": "Eén zeventien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén zeventien???",
+"81": "Eén zeventien?!",
+"82": "Eén zeventien???"
+}
 },
 {
 "id": "2b764cbe6a",
@@ -15982,8 +18526,16 @@
 "id": "cc51873f2f",
 "s": "Eén achttien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén achttien???",
+"81": "Eén achttien?!",
+"82": "Eén achttien???"
+}
 },
 {
 "id": "728616d0b0",
@@ -15996,8 +18548,16 @@
 "id": "f91d6ac67f",
 "s": "Eén negentien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén negentien???",
+"81": "Eén negentien?!",
+"82": "Eén negentien???"
+}
 },
 {
 "id": "4c0cfb22dd",
@@ -16010,8 +18570,16 @@
 "id": "4aca6ade0f",
 "s": "Eén twintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén twintig???",
+"81": "Eén twintig?!",
+"82": "Eén twintig???"
+}
 },
 {
 "id": "b54df7dacc",
@@ -16024,8 +18592,16 @@
 "id": "3f8cac7e45",
 "s": "Eén eenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eén eenentwintig???",
+"81": "Eén eenentwintig?!",
+"82": "Eén eenentwintig???"
+}
 },
 {
 "id": "d5ec819c21",
@@ -16072,8 +18648,16 @@
 "id": "41e30380da",
 "s": "Twee één?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twee één???",
+"81": "Twee één?!",
+"82": "Twee één???"
+}
 },
 {
 "id": "7107150f31",
@@ -16086,8 +18670,16 @@
 "id": "6b0092f16e",
 "s": "Twee twee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twee twee???",
+"81": "Twee twee?!",
+"82": "Twee twee???"
+}
 },
 {
 "id": "245ee0b86d",
@@ -16100,8 +18692,16 @@
 "id": "1660c44be2",
 "s": "Twee drie?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twee drie???",
+"81": "Twee drie?!",
+"82": "Twee drie???"
+}
 },
 {
 "id": "a04250f587",
@@ -16114,8 +18714,16 @@
 "id": "3941bb56ec",
 "s": "Twee vier?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twee vier???",
+"81": "Twee vier?!",
+"82": "Twee vier???"
+}
 },
 {
 "id": "589cd65ac1",
@@ -16128,8 +18736,16 @@
 "id": "cbb79d8aa2",
 "s": "Twee vijf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twee vijf???",
+"81": "Twee vijf?!",
+"82": "Twee vijf???"
+}
 },
 {
 "id": "fc631af213",
@@ -16142,8 +18758,16 @@
 "id": "516ab0afb9",
 "s": "Twee zes?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twee zes???",
+"81": "Twee zes?!",
+"82": "Twee zes???"
+}
 },
 {
 "id": "d81ea4641b",
@@ -16156,8 +18780,16 @@
 "id": "19f2e7d205",
 "s": "Twee zeven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twee zeven???",
+"81": "Twee zeven?!",
+"82": "Twee zeven???"
+}
 },
 {
 "id": "bf47a6cefa",
@@ -16184,8 +18816,16 @@
 "id": "aec99064bb",
 "s": "Twee negen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twee negen???",
+"81": "Twee negen?!",
+"82": "Twee negen???"
+}
 },
 {
 "id": "11cbf309d0",
@@ -16198,8 +18838,16 @@
 "id": "746b7b7bde",
 "s": "Twee tien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twee tien???",
+"81": "Twee tien?!",
+"82": "Twee tien???"
+}
 },
 {
 "id": "bfdae16538",
@@ -16212,8 +18860,16 @@
 "id": "f9ea2a67e2",
 "s": "Twee elf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twee elf???",
+"81": "Twee elf?!",
+"82": "Twee elf???"
+}
 },
 {
 "id": "b5dc6909de",
@@ -16240,8 +18896,16 @@
 "id": "fe593bd02e",
 "s": "Twee dertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twee dertien???",
+"81": "Twee dertien?!",
+"82": "Twee dertien???"
+}
 },
 {
 "id": "4bccf0c7c6",
@@ -16254,8 +18918,16 @@
 "id": "bb5c782cd1",
 "s": "Twee veertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twee veertien???",
+"81": "Twee veertien?!",
+"82": "Twee veertien???"
+}
 },
 {
 "id": "0102d9926b",
@@ -16268,8 +18940,16 @@
 "id": "71b3f0416a",
 "s": "Twee vijftien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twee vijftien???",
+"81": "Twee vijftien?!",
+"82": "Twee vijftien???"
+}
 },
 {
 "id": "18512fcf1d",
@@ -16282,8 +18962,16 @@
 "id": "3b31f61c03",
 "s": "Twee zestien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twee zestien???",
+"81": "Twee zestien?!",
+"82": "Twee zestien???"
+}
 },
 {
 "id": "1782c91d1a",
@@ -16310,8 +18998,16 @@
 "id": "ec75b933c8",
 "s": "Twee achttien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twee achttien???",
+"81": "Twee achttien?!",
+"82": "Twee achttien???"
+}
 },
 {
 "id": "f6b1ce9c62",
@@ -16324,8 +19020,16 @@
 "id": "7b358528d9",
 "s": "Twee negentien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twee negentien???",
+"81": "Twee negentien?!",
+"82": "Twee negentien???"
+}
 },
 {
 "id": "7c07e97578",
@@ -16338,8 +19042,16 @@
 "id": "a397b06365",
 "s": "Twee twintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twee twintig???",
+"81": "Twee twintig?!",
+"82": "Twee twintig???"
+}
 },
 {
 "id": "7dd438ce92",
@@ -16352,8 +19064,16 @@
 "id": "97982a7fd4",
 "s": "Twee eenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twee eenentwintig???",
+"81": "Twee eenentwintig?!",
+"82": "Twee eenentwintig???"
+}
 },
 {
 "id": "3fe30eda32",
@@ -16366,8 +19086,16 @@
 "id": "ae9f98fe52",
 "s": "Drie nul?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Drie nul???",
+"81": "Drie nul?!",
+"82": "Drie nul???"
+}
 },
 {
 "id": "e8abee0a2a",
@@ -16387,8 +19115,16 @@
 "id": "8f6e08e217",
 "s": "Drie twee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Drie twee???",
+"81": "Drie twee?!",
+"82": "Drie twee???"
+}
 },
 {
 "id": "092717cc09",
@@ -16415,8 +19151,16 @@
 "id": "e33dcfebc1",
 "s": "Drie vier?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Drie vier???",
+"81": "Drie vier?!",
+"82": "Drie vier???"
+}
 },
 {
 "id": "4e02c6a1c1",
@@ -16443,8 +19187,16 @@
 "id": "30ef57f001",
 "s": "Drie zes?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Drie zes???",
+"81": "Drie zes?!",
+"82": "Drie zes???"
+}
 },
 {
 "id": "7f39b7cfc6",
@@ -16457,8 +19209,16 @@
 "id": "65f5d650b1",
 "s": "Drie zeven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Drie zeven???",
+"81": "Drie zeven?!",
+"82": "Drie zeven???"
+}
 },
 {
 "id": "32445dbe32",
@@ -16471,8 +19231,16 @@
 "id": "97d77f1c53",
 "s": "Drie acht?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Drie acht???",
+"81": "Drie acht?!",
+"82": "Drie acht???"
+}
 },
 {
 "id": "302a0aa8db",
@@ -16485,8 +19253,16 @@
 "id": "070530c69a",
 "s": "Drie negen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Drie negen???",
+"81": "Drie negen?!",
+"82": "Drie negen???"
+}
 },
 {
 "id": "7d15abc7fb",
@@ -16499,8 +19275,16 @@
 "id": "4c3a31949c",
 "s": "Drie tien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Drie tien???",
+"81": "Drie tien?!",
+"82": "Drie tien???"
+}
 },
 {
 "id": "7ef11a215e",
@@ -16513,8 +19297,16 @@
 "id": "5ef4a64ccc",
 "s": "Drie elf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Drie elf???",
+"81": "Drie elf?!",
+"82": "Drie elf???"
+}
 },
 {
 "id": "219fa46353",
@@ -16527,8 +19319,16 @@
 "id": "413c1c937f",
 "s": "Drie twaalf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Drie twaalf???",
+"81": "Drie twaalf?!",
+"82": "Drie twaalf???"
+}
 },
 {
 "id": "968411029f",
@@ -16555,8 +19355,16 @@
 "id": "b76ef97fc3",
 "s": "Drie veertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Drie veertien???",
+"81": "Drie veertien?!",
+"82": "Drie veertien???"
+}
 },
 {
 "id": "f2362d5823",
@@ -16569,8 +19377,16 @@
 "id": "089d0606d6",
 "s": "Drie vijftien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Drie vijftien???",
+"81": "Drie vijftien?!",
+"82": "Drie vijftien???"
+}
 },
 {
 "id": "523d7fef13",
@@ -16597,8 +19413,16 @@
 "id": "190507f9dc",
 "s": "Drie zeventien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Drie zeventien???",
+"81": "Drie zeventien?!",
+"82": "Drie zeventien???"
+}
 },
 {
 "id": "7f3fc86813",
@@ -16625,8 +19449,16 @@
 "id": "07a23e9c94",
 "s": "Drie negentien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Drie negentien???",
+"81": "Drie negentien?!",
+"82": "Drie negentien???"
+}
 },
 {
 "id": "c3b1b866c5",
@@ -16667,8 +19499,16 @@
 "id": "a4bcf2314e",
 "s": "Vier nul?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vier nul???",
+"81": "Vier nul?!",
+"82": "Vier nul???"
+}
 },
 {
 "id": "08782f0f83",
@@ -16684,8 +19524,16 @@
 "id": "45c444bd36",
 "s": "Vier één?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vier één???",
+"81": "Vier één?!",
+"82": "Vier één???"
+}
 },
 {
 "id": "6fb363026c",
@@ -16701,8 +19549,16 @@
 "id": "f9ac2d1205",
 "s": "Vier twee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vier twee???",
+"81": "Vier twee?!",
+"82": "Vier twee???"
+}
 },
 {
 "id": "7374106cd0",
@@ -16715,8 +19571,16 @@
 "id": "4902bc9b78",
 "s": "Vier drie?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vier drie???",
+"81": "Vier drie?!",
+"82": "Vier drie???"
+}
 },
 {
 "id": "1c58c73855",
@@ -16757,8 +19621,16 @@
 "id": "d04139b699",
 "s": "Vier zes?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vier zes???",
+"81": "Vier zes?!",
+"82": "Vier zes???"
+}
 },
 {
 "id": "eda3d159fa",
@@ -16785,8 +19657,16 @@
 "id": "7022bc201f",
 "s": "Vier acht?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vier acht???",
+"81": "Vier acht?!",
+"82": "Vier acht???"
+}
 },
 {
 "id": "b7953aeae7",
@@ -16799,8 +19679,16 @@
 "id": "c4e755731a",
 "s": "Vier negen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vier negen???",
+"81": "Vier negen?!",
+"82": "Vier negen???"
+}
 },
 {
 "id": "c8ec427933",
@@ -16813,8 +19701,16 @@
 "id": "3990c6d523",
 "s": "Vier tien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vier tien???",
+"81": "Vier tien?!",
+"82": "Vier tien???"
+}
 },
 {
 "id": "5b92d91c99",
@@ -16827,8 +19723,16 @@
 "id": "91a41d785f",
 "s": "Vier elf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vier elf???",
+"81": "Vier elf?!",
+"82": "Vier elf???"
+}
 },
 {
 "id": "f84e368f06",
@@ -16855,8 +19759,16 @@
 "id": "8cdfa47106",
 "s": "Vier dertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vier dertien???",
+"81": "Vier dertien?!",
+"82": "Vier dertien???"
+}
 },
 {
 "id": "4552dbdef7",
@@ -16883,8 +19795,16 @@
 "id": "c61c8298e0",
 "s": "Vier vijftien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vier vijftien???",
+"81": "Vier vijftien?!",
+"82": "Vier vijftien???"
+}
 },
 {
 "id": "78de266240",
@@ -16897,8 +19817,16 @@
 "id": "2bdaeec722",
 "s": "Vier zestien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vier zestien???",
+"81": "Vier zestien?!",
+"82": "Vier zestien???"
+}
 },
 {
 "id": "0b263e5016",
@@ -16911,8 +19839,16 @@
 "id": "52614319e1",
 "s": "Vier zeventien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vier zeventien???",
+"81": "Vier zeventien?!",
+"82": "Vier zeventien???"
+}
 },
 {
 "id": "8cfe4fb939",
@@ -16925,8 +19861,16 @@
 "id": "1fb5aca968",
 "s": "Vier achttien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vier achttien???",
+"81": "Vier achttien?!",
+"82": "Vier achttien???"
+}
 },
 {
 "id": "237d747fcd",
@@ -16939,8 +19883,16 @@
 "id": "775f0535d9",
 "s": "Vier negentien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vier negentien???",
+"81": "Vier negentien?!",
+"82": "Vier negentien???"
+}
 },
 {
 "id": "4ac5487602",
@@ -16981,8 +19933,16 @@
 "id": "8c517e7369",
 "s": "Vijf nul?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijf nul???",
+"81": "Vijf nul?!",
+"82": "Vijf nul???"
+}
 },
 {
 "id": "3b5286f2be",
@@ -16998,8 +19958,16 @@
 "id": "940ef35168",
 "s": "Vijf één?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijf één???",
+"81": "Vijf één?!",
+"82": "Vijf één???"
+}
 },
 {
 "id": "246f509cf2",
@@ -17012,8 +19980,16 @@
 "id": "0e4fdedcd2",
 "s": "Vijf twee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijf twee???",
+"81": "Vijf twee?!",
+"82": "Vijf twee???"
+}
 },
 {
 "id": "0d344781f2",
@@ -17026,8 +20002,16 @@
 "id": "c95c81c6ee",
 "s": "Vijf drie?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijf drie???",
+"81": "Vijf drie?!",
+"82": "Vijf drie???"
+}
 },
 {
 "id": "fec76b17ed",
@@ -17040,8 +20024,16 @@
 "id": "26222a4c98",
 "s": "Vijf vier?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijf vier???",
+"81": "Vijf vier?!",
+"82": "Vijf vier???"
+}
 },
 {
 "id": "ffc3d4632c",
@@ -17088,8 +20080,16 @@
 "id": "e9e8b5ac16",
 "s": "Vijf zes?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijf zes???",
+"81": "Vijf zes?!",
+"82": "Vijf zes???"
+}
 },
 {
 "id": "b34ea040f6",
@@ -17102,8 +20102,16 @@
 "id": "9134afce92",
 "s": "Vijf zeven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijf zeven???",
+"81": "Vijf zeven?!",
+"82": "Vijf zeven???"
+}
 },
 {
 "id": "93b33442e3",
@@ -17116,8 +20124,16 @@
 "id": "3bdb01b6e6",
 "s": "Vijf acht?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijf acht???",
+"81": "Vijf acht?!",
+"82": "Vijf acht???"
+}
 },
 {
 "id": "8b7ab6839e",
@@ -17130,8 +20146,16 @@
 "id": "3bc7663ffd",
 "s": "Vijf negen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijf negen???",
+"81": "Vijf negen?!",
+"82": "Vijf negen???"
+}
 },
 {
 "id": "37013dbcb6",
@@ -17144,8 +20168,16 @@
 "id": "1220a06836",
 "s": "Vijf tien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijf tien???",
+"81": "Vijf tien?!",
+"82": "Vijf tien???"
+}
 },
 {
 "id": "168f4204ff",
@@ -17158,8 +20190,16 @@
 "id": "79e83ec8fa",
 "s": "Vijf elf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijf elf???",
+"81": "Vijf elf?!",
+"82": "Vijf elf???"
+}
 },
 {
 "id": "d54b98b6bc",
@@ -17172,8 +20212,16 @@
 "id": "b29d320890",
 "s": "Vijf twaalf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijf twaalf???",
+"81": "Vijf twaalf?!",
+"82": "Vijf twaalf???"
+}
 },
 {
 "id": "41ae40807b",
@@ -17200,8 +20248,16 @@
 "id": "016352c320",
 "s": "Vijf veertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijf veertien???",
+"81": "Vijf veertien?!",
+"82": "Vijf veertien???"
+}
 },
 {
 "id": "b0805f64f0",
@@ -17270,8 +20326,16 @@
 "id": "e15459b2bd",
 "s": "Vijf negentien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijf negentien???",
+"81": "Vijf negentien?!",
+"82": "Vijf negentien???"
+}
 },
 {
 "id": "2a74b44f44",
@@ -17298,8 +20362,16 @@
 "id": "b5b942357f",
 "s": "Vijf eenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijf eenentwintig???",
+"81": "Vijf eenentwintig?!",
+"82": "Vijf eenentwintig???"
+}
 },
 {
 "id": "74770611ed",
@@ -17312,8 +20384,16 @@
 "id": "ccf2a8cb92",
 "s": "Zes nul?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zes nul???",
+"81": "Zes nul?!",
+"82": "Zes nul???"
+}
 },
 {
 "id": "de3afa8e51",
@@ -17329,8 +20409,16 @@
 "id": "46ca1a06de",
 "s": "Zes één?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zes één???",
+"81": "Zes één?!",
+"82": "Zes één???"
+}
 },
 {
 "id": "00999ccb4d",
@@ -17343,8 +20431,16 @@
 "id": "faf7911d1c",
 "s": "Zes twee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zes twee???",
+"81": "Zes twee?!",
+"82": "Zes twee???"
+}
 },
 {
 "id": "436d220994",
@@ -17357,8 +20453,16 @@
 "id": "e746f32ba3",
 "s": "Zes drie?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zes drie???",
+"81": "Zes drie?!",
+"82": "Zes drie???"
+}
 },
 {
 "id": "822614146c",
@@ -17371,8 +20475,16 @@
 "id": "f0de195127",
 "s": "Zes vier?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zes vier???",
+"81": "Zes vier?!",
+"82": "Zes vier???"
+}
 },
 {
 "id": "bb5e3ca169",
@@ -17385,8 +20497,16 @@
 "id": "7812d5fd51",
 "s": "Zes vijf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zes vijf???",
+"81": "Zes vijf?!",
+"82": "Zes vijf???"
+}
 },
 {
 "id": "d74a8f9c21",
@@ -17399,8 +20519,16 @@
 "id": "b67ed47505",
 "s": "Zes zes?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zes zes???",
+"81": "Zes zes?!",
+"82": "Zes zes???"
+}
 },
 {
 "id": "9c07ad7b53",
@@ -17413,8 +20541,16 @@
 "id": "75b6c0e9d5",
 "s": "Zes zeven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zes zeven???",
+"81": "Zes zeven?!",
+"82": "Zes zeven???"
+}
 },
 {
 "id": "40eb780e34",
@@ -17427,8 +20563,16 @@
 "id": "acb16515be",
 "s": "Zes acht?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zes acht???",
+"81": "Zes acht?!",
+"82": "Zes acht???"
+}
 },
 {
 "id": "3d2b8283bf",
@@ -17441,8 +20585,16 @@
 "id": "3fb990635b",
 "s": "Zes negen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zes negen???",
+"81": "Zes negen?!",
+"82": "Zes negen???"
+}
 },
 {
 "id": "57fe843978",
@@ -17455,8 +20607,16 @@
 "id": "bd77a15443",
 "s": "Zes tien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zes tien???",
+"81": "Zes tien?!",
+"82": "Zes tien???"
+}
 },
 {
 "id": "c91f444b0f",
@@ -17469,8 +20629,16 @@
 "id": "d88a910cec",
 "s": "Zes elf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zes elf???",
+"81": "Zes elf?!",
+"82": "Zes elf???"
+}
 },
 {
 "id": "db22f0a1db",
@@ -17497,8 +20665,16 @@
 "id": "1a5f9b2a92",
 "s": "Zes dertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zes dertien???",
+"81": "Zes dertien?!",
+"82": "Zes dertien???"
+}
 },
 {
 "id": "a7ec1233d2",
@@ -17511,8 +20687,16 @@
 "id": "c8412d8aab",
 "s": "Zes veertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zes veertien???",
+"81": "Zes veertien?!",
+"82": "Zes veertien???"
+}
 },
 {
 "id": "7c234a9d4c",
@@ -17525,8 +20709,16 @@
 "id": "8a45443c25",
 "s": "Zes vijftien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zes vijftien???",
+"81": "Zes vijftien?!",
+"82": "Zes vijftien???"
+}
 },
 {
 "id": "628502cfca",
@@ -17539,8 +20731,16 @@
 "id": "c04ad0b486",
 "s": "Zes zestien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zes zestien???",
+"81": "Zes zestien?!",
+"82": "Zes zestien???"
+}
 },
 {
 "id": "5610d5fdec",
@@ -17553,8 +20753,16 @@
 "id": "cdc2347077",
 "s": "Zes zeventien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zes zeventien???",
+"81": "Zes zeventien?!",
+"82": "Zes zeventien???"
+}
 },
 {
 "id": "af02d4944b",
@@ -17567,8 +20775,16 @@
 "id": "d3dbd072e8",
 "s": "Zes achttien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zes achttien???",
+"81": "Zes achttien?!",
+"82": "Zes achttien???"
+}
 },
 {
 "id": "c5e4f3fc69",
@@ -17581,8 +20797,16 @@
 "id": "6603d0a8f4",
 "s": "Zes negentien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zes negentien???",
+"81": "Zes negentien?!",
+"82": "Zes negentien???"
+}
 },
 {
 "id": "f25afb0b0b",
@@ -17595,8 +20819,16 @@
 "id": "44398a9d89",
 "s": "Zes twintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zes twintig???",
+"81": "Zes twintig?!",
+"82": "Zes twintig???"
+}
 },
 {
 "id": "55578f3249",
@@ -17623,8 +20855,16 @@
 "id": "9bf58e8af2",
 "s": "Zeven nul?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeven nul???",
+"81": "Zeven nul?!",
+"82": "Zeven nul???"
+}
 },
 {
 "id": "e24bb4c645",
@@ -17637,8 +20877,16 @@
 "id": "98db9b44a7",
 "s": "Zeven één?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeven één???",
+"81": "Zeven één?!",
+"82": "Zeven één???"
+}
 },
 {
 "id": "e47d968422",
@@ -17651,8 +20899,16 @@
 "id": "315db6c597",
 "s": "Zeven twee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeven twee???",
+"81": "Zeven twee?!",
+"82": "Zeven twee???"
+}
 },
 {
 "id": "7c7914fd80",
@@ -17679,8 +20935,16 @@
 "id": "e1d8d1a5e3",
 "s": "Zeven vier?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeven vier???",
+"81": "Zeven vier?!",
+"82": "Zeven vier???"
+}
 },
 {
 "id": "6ad11f9cdc",
@@ -17707,8 +20971,16 @@
 "id": "c8a5feba12",
 "s": "Zeven zeven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeven zeven???",
+"81": "Zeven zeven?!",
+"82": "Zeven zeven???"
+}
 },
 {
 "id": "60e0410ca4",
@@ -17721,8 +20993,16 @@
 "id": "3c3767824d",
 "s": "Zeven acht?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeven acht???",
+"81": "Zeven acht?!",
+"82": "Zeven acht???"
+}
 },
 {
 "id": "6ca1c2574b",
@@ -17735,8 +21015,16 @@
 "id": "09b7a8b60b",
 "s": "Zeven negen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeven negen???",
+"81": "Zeven negen?!",
+"82": "Zeven negen???"
+}
 },
 {
 "id": "4712f6ace6",
@@ -17749,8 +21037,16 @@
 "id": "2a4b0a054d",
 "s": "Zeven tien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeven tien???",
+"81": "Zeven tien?!",
+"82": "Zeven tien???"
+}
 },
 {
 "id": "894a929ac4",
@@ -17763,8 +21059,16 @@
 "id": "0bfe410dcd",
 "s": "Zeven elf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeven elf???",
+"81": "Zeven elf?!",
+"82": "Zeven elf???"
+}
 },
 {
 "id": "dfe9710621",
@@ -17805,8 +21109,16 @@
 "id": "e8595bca7e",
 "s": "Zeven veertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeven veertien???",
+"81": "Zeven veertien?!",
+"82": "Zeven veertien???"
+}
 },
 {
 "id": "5aad63bfe5",
@@ -17822,8 +21134,16 @@
 "id": "73ceae1061",
 "s": "Zeven vijftien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeven vijftien???",
+"81": "Zeven vijftien?!",
+"82": "Zeven vijftien???"
+}
 },
 {
 "id": "9889c33606",
@@ -17850,8 +21170,16 @@
 "id": "523318635d",
 "s": "Zeven zeventien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeven zeventien???",
+"81": "Zeven zeventien?!",
+"82": "Zeven zeventien???"
+}
 },
 {
 "id": "4df343f9cc",
@@ -17864,8 +21192,16 @@
 "id": "fbe4fcbdfe",
 "s": "Zeven achttien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeven achttien???",
+"81": "Zeven achttien?!",
+"82": "Zeven achttien???"
+}
 },
 {
 "id": "1e7341d0f0",
@@ -17909,8 +21245,16 @@
 "id": "0c28fabc72",
 "s": "Zeven eenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeven eenentwintig???",
+"81": "Zeven eenentwintig?!",
+"82": "Zeven eenentwintig???"
+}
 },
 {
 "id": "b22b8a87c0",
@@ -17923,8 +21267,16 @@
 "id": "8410f0617c",
 "s": "Acht nul?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Acht nul???",
+"81": "Acht nul?!",
+"82": "Acht nul???"
+}
 },
 {
 "id": "e09a07e1b1",
@@ -17968,8 +21320,16 @@
 "id": "16d482b2a0",
 "s": "Acht twee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Acht twee???",
+"81": "Acht twee?!",
+"82": "Acht twee???"
+}
 },
 {
 "id": "aca1944f8d",
@@ -17982,8 +21342,16 @@
 "id": "3a3a4a7ba1",
 "s": "Acht drie?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Acht drie???",
+"81": "Acht drie?!",
+"82": "Acht drie???"
+}
 },
 {
 "id": "0199f96cbc",
@@ -17996,8 +21364,16 @@
 "id": "d2740f7036",
 "s": "Acht vier?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Acht vier???",
+"81": "Acht vier?!",
+"82": "Acht vier???"
+}
 },
 {
 "id": "4ede20ed24",
@@ -18031,8 +21407,16 @@
 "id": "0de297d8cd",
 "s": "Acht zeven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Acht zeven???",
+"81": "Acht zeven?!",
+"82": "Acht zeven???"
+}
 },
 {
 "id": "7200fc38af",
@@ -18048,8 +21432,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Acht acht???",
+"81": "Acht acht?!",
+"82": "Acht acht???"
+}
 },
 {
 "id": "e4238a8173",
@@ -18062,8 +21454,16 @@
 "id": "68694ae846",
 "s": "Acht negen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Acht negen???",
+"81": "Acht negen?!",
+"82": "Acht negen???"
+}
 },
 {
 "id": "4afefcc1b2",
@@ -18076,8 +21476,16 @@
 "id": "7c86cf608c",
 "s": "Acht tien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Acht tien???",
+"81": "Acht tien?!",
+"82": "Acht tien???"
+}
 },
 {
 "id": "fff8639484",
@@ -18093,8 +21501,16 @@
 "id": "117b23a929",
 "s": "Acht elf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Acht elf???",
+"81": "Acht elf?!",
+"82": "Acht elf???"
+}
 },
 {
 "id": "4b7abc581e",
@@ -18121,8 +21537,16 @@
 "id": "c84730ce08",
 "s": "Acht dertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Acht dertien???",
+"81": "Acht dertien?!",
+"82": "Acht dertien???"
+}
 },
 {
 "id": "f7b7e82687",
@@ -18135,8 +21559,16 @@
 "id": "ba89ffd0dc",
 "s": "Acht veertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Acht veertien???",
+"81": "Acht veertien?!",
+"82": "Acht veertien???"
+}
 },
 {
 "id": "189935920b",
@@ -18149,8 +21581,16 @@
 "id": "0cf7fc8d7c",
 "s": "Acht vijftien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Acht vijftien???",
+"81": "Acht vijftien?!",
+"82": "Acht vijftien???"
+}
 },
 {
 "id": "7f243ce7a6",
@@ -18163,8 +21603,16 @@
 "id": "e46d13ea53",
 "s": "Acht zestien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Acht zestien???",
+"81": "Acht zestien?!",
+"82": "Acht zestien???"
+}
 },
 {
 "id": "6490a11934",
@@ -18177,8 +21625,16 @@
 "id": "d6cf99a388",
 "s": "Acht zeventien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Acht zeventien???",
+"81": "Acht zeventien?!",
+"82": "Acht zeventien???"
+}
 },
 {
 "id": "ecf0e42ee5",
@@ -18191,8 +21647,16 @@
 "id": "4b4f8a2b6f",
 "s": "Acht achttien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Acht achttien???",
+"81": "Acht achttien?!",
+"82": "Acht achttien???"
+}
 },
 {
 "id": "4fc98ed3a9",
@@ -18205,8 +21669,16 @@
 "id": "75d4ba0f3e",
 "s": "Acht negentien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Acht negentien???",
+"81": "Acht negentien?!",
+"82": "Acht negentien???"
+}
 },
 {
 "id": "805098ae2c",
@@ -18233,8 +21705,16 @@
 "id": "0f41ef9e64",
 "s": "Acht eenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Acht eenentwintig???",
+"81": "Acht eenentwintig?!",
+"82": "Acht eenentwintig???"
+}
 },
 {
 "id": "8cfbad0557",
@@ -18247,8 +21727,16 @@
 "id": "826839865b",
 "s": "Negen nul?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negen nul???",
+"81": "Negen nul?!",
+"82": "Negen nul???"
+}
 },
 {
 "id": "d81abea219",
@@ -18264,8 +21752,16 @@
 "id": "061ebaeffb",
 "s": "Negen één?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negen één???",
+"81": "Negen één?!",
+"82": "Negen één???"
+}
 },
 {
 "id": "1e81353096",
@@ -18278,8 +21774,16 @@
 "id": "a521ea6624",
 "s": "Negen twee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negen twee???",
+"81": "Negen twee?!",
+"82": "Negen twee???"
+}
 },
 {
 "id": "abc4657042",
@@ -18306,8 +21810,16 @@
 "id": "46fe850914",
 "s": "Negen vier?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negen vier???",
+"81": "Negen vier?!",
+"82": "Negen vier???"
+}
 },
 {
 "id": "3ee82308dd",
@@ -18320,8 +21832,16 @@
 "id": "a922d25cff",
 "s": "Negen vijf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negen vijf???",
+"81": "Negen vijf?!",
+"82": "Negen vijf???"
+}
 },
 {
 "id": "268f4bc64c",
@@ -18334,8 +21854,16 @@
 "id": "44267fd0b2",
 "s": "Negen zes?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negen zes???",
+"81": "Negen zes?!",
+"82": "Negen zes???"
+}
 },
 {
 "id": "22b02b93e7",
@@ -18348,8 +21876,16 @@
 "id": "7bad3c8698",
 "s": "Negen zeven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negen zeven???",
+"81": "Negen zeven?!",
+"82": "Negen zeven???"
+}
 },
 {
 "id": "2f7a8f116b",
@@ -18362,8 +21898,16 @@
 "id": "0b0f24dfed",
 "s": "Negen acht?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negen acht???",
+"81": "Negen acht?!",
+"82": "Negen acht???"
+}
 },
 {
 "id": "852063c506",
@@ -18376,8 +21920,16 @@
 "id": "acde975365",
 "s": "Negen negen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negen negen???",
+"81": "Negen negen?!",
+"82": "Negen negen???"
+}
 },
 {
 "id": "03e3aed793",
@@ -18404,8 +21956,16 @@
 "id": "5b7b512314",
 "s": "Negen elf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negen elf???",
+"81": "Negen elf?!",
+"82": "Negen elf???"
+}
 },
 {
 "id": "d93bdfcc6a",
@@ -18432,8 +21992,16 @@
 "id": "afcfee1faf",
 "s": "Negen dertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negen dertien???",
+"81": "Negen dertien?!",
+"82": "Negen dertien???"
+}
 },
 {
 "id": "5e57891138",
@@ -18446,8 +22014,16 @@
 "id": "0402ddca18",
 "s": "Negen veertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negen veertien???",
+"81": "Negen veertien?!",
+"82": "Negen veertien???"
+}
 },
 {
 "id": "887dc2713a",
@@ -18460,8 +22036,16 @@
 "id": "dd26cb5063",
 "s": "Negen vijftien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negen vijftien???",
+"81": "Negen vijftien?!",
+"82": "Negen vijftien???"
+}
 },
 {
 "id": "fc480eb29e",
@@ -18474,8 +22058,16 @@
 "id": "76a23b2471",
 "s": "Negen zestien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negen zestien???",
+"81": "Negen zestien?!",
+"82": "Negen zestien???"
+}
 },
 {
 "id": "e515a4b81d",
@@ -18488,8 +22080,16 @@
 "id": "51a2e3face",
 "s": "Negen zeventien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negen zeventien???",
+"81": "Negen zeventien?!",
+"82": "Negen zeventien???"
+}
 },
 {
 "id": "d80932c938",
@@ -18502,8 +22102,16 @@
 "id": "97ba3ed4c7",
 "s": "Negen achttien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negen achttien???",
+"81": "Negen achttien?!",
+"82": "Negen achttien???"
+}
 },
 {
 "id": "053ba12b37",
@@ -18516,8 +22124,16 @@
 "id": "9be9ab25ad",
 "s": "Negen negentien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negen negentien???",
+"81": "Negen negentien?!",
+"82": "Negen negentien???"
+}
 },
 {
 "id": "ffbe7644cc",
@@ -18530,8 +22146,16 @@
 "id": "83b237fd1b",
 "s": "Negen twintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negen twintig???",
+"81": "Negen twintig?!",
+"82": "Negen twintig???"
+}
 },
 {
 "id": "0ae70a3e4d",
@@ -18544,8 +22168,16 @@
 "id": "6589563696",
 "s": "Negen eenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negen eenentwintig???",
+"81": "Negen eenentwintig?!",
+"82": "Negen eenentwintig???"
+}
 },
 {
 "id": "19c9eb14a3",
@@ -18558,8 +22190,16 @@
 "id": "45f830ea65",
 "s": "Tien nul?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Tien nul???",
+"81": "Tien nul?!",
+"82": "Tien nul???"
+}
 },
 {
 "id": "67d940d93c",
@@ -18586,8 +22226,16 @@
 "id": "de8035c7ad",
 "s": "Tien twee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Tien twee???",
+"81": "Tien twee?!",
+"82": "Tien twee???"
+}
 },
 {
 "id": "3639a189e8",
@@ -18614,8 +22262,16 @@
 "id": "d5947f9eb2",
 "s": "Tien vier?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Tien vier???",
+"81": "Tien vier?!",
+"82": "Tien vier???"
+}
 },
 {
 "id": "f7206627cd",
@@ -18628,8 +22284,16 @@
 "id": "436bc605f4",
 "s": "Tien vijf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Tien vijf???",
+"81": "Tien vijf?!",
+"82": "Tien vijf???"
+}
 },
 {
 "id": "720be32095",
@@ -18642,8 +22306,16 @@
 "id": "171983ade8",
 "s": "Tien zes?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Tien zes???",
+"81": "Tien zes?!",
+"82": "Tien zes???"
+}
 },
 {
 "id": "bc491ba6e5",
@@ -18690,8 +22362,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Tien negen???",
+"81": "Tien negen?!",
+"82": "Tien negen???"
+}
 },
 {
 "id": "a9da417bd5",
@@ -18777,8 +22457,16 @@
 "id": "f36d1e131b",
 "s": "Tien vijftien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Tien vijftien???",
+"81": "Tien vijftien?!",
+"82": "Tien vijftien???"
+}
 },
 {
 "id": "7dac965c19",
@@ -18833,8 +22521,16 @@
 "id": "4aa307b863",
 "s": "Tien negentien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Tien negentien???",
+"81": "Tien negentien?!",
+"82": "Tien negentien???"
+}
 },
 {
 "id": "a5ea0b4658",
@@ -18875,8 +22571,16 @@
 "id": "aec942638f",
 "s": "Elf nul?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Elf nul???",
+"81": "Elf nul?!",
+"82": "Elf nul???"
+}
 },
 {
 "id": "ef2e1c3ae1",
@@ -18889,8 +22593,16 @@
 "id": "8258ab99f8",
 "s": "Elf één?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Elf één???",
+"81": "Elf één?!",
+"82": "Elf één???"
+}
 },
 {
 "id": "7f0c5b694a",
@@ -18903,8 +22615,16 @@
 "id": "72328fafb6",
 "s": "Elf twee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Elf twee???",
+"81": "Elf twee?!",
+"82": "Elf twee???"
+}
 },
 {
 "id": "7bcdc7d1e2",
@@ -18917,8 +22637,16 @@
 "id": "7b8b8c3cf0",
 "s": "Elf drie?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Elf drie???",
+"81": "Elf drie?!",
+"82": "Elf drie???"
+}
 },
 {
 "id": "aae102a8d9",
@@ -18931,8 +22659,16 @@
 "id": "8863dd74c4",
 "s": "Elf vier?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Elf vier???",
+"81": "Elf vier?!",
+"82": "Elf vier???"
+}
 },
 {
 "id": "3ac56f9944",
@@ -18945,8 +22681,16 @@
 "id": "547715c1d4",
 "s": "Elf vijf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Elf vijf???",
+"81": "Elf vijf?!",
+"82": "Elf vijf???"
+}
 },
 {
 "id": "f8a4244545",
@@ -18959,8 +22703,16 @@
 "id": "5fa8aa1657",
 "s": "Elf zes?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Elf zes???",
+"81": "Elf zes?!",
+"82": "Elf zes???"
+}
 },
 {
 "id": "f71072bb62",
@@ -18987,8 +22739,16 @@
 "id": "502e2e4dc9",
 "s": "Elf acht?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Elf acht???",
+"81": "Elf acht?!",
+"82": "Elf acht???"
+}
 },
 {
 "id": "5918f1a9cc",
@@ -19001,8 +22761,16 @@
 "id": "8af1e7f351",
 "s": "Elf negen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Elf negen???",
+"81": "Elf negen?!",
+"82": "Elf negen???"
+}
 },
 {
 "id": "4184486e4d",
@@ -19015,8 +22783,16 @@
 "id": "5bc2a6758f",
 "s": "Elf tien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Elf tien???",
+"81": "Elf tien?!",
+"82": "Elf tien???"
+}
 },
 {
 "id": "7a7c3464be",
@@ -19029,8 +22805,16 @@
 "id": "284ba258be",
 "s": "Elf elf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Elf elf???",
+"81": "Elf elf?!",
+"82": "Elf elf???"
+}
 },
 {
 "id": "66537bc007",
@@ -19043,8 +22827,16 @@
 "id": "12fc07236a",
 "s": "Elf twaalf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Elf twaalf???",
+"81": "Elf twaalf?!",
+"82": "Elf twaalf???"
+}
 },
 {
 "id": "c886fe3544",
@@ -19057,8 +22849,16 @@
 "id": "bad4dc4c88",
 "s": "Elf dertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Elf dertien???",
+"81": "Elf dertien?!",
+"82": "Elf dertien???"
+}
 },
 {
 "id": "20a1f36044",
@@ -19071,8 +22871,16 @@
 "id": "a268335c00",
 "s": "Elf veertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Elf veertien???",
+"81": "Elf veertien?!",
+"82": "Elf veertien???"
+}
 },
 {
 "id": "5ea440b2ba",
@@ -19085,8 +22893,16 @@
 "id": "b9a6523b92",
 "s": "Elf vijftien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Elf vijftien???",
+"81": "Elf vijftien?!",
+"82": "Elf vijftien???"
+}
 },
 {
 "id": "c9f47352ce",
@@ -19113,8 +22929,16 @@
 "id": "556ad2fc0e",
 "s": "Elf zeventien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Elf zeventien???",
+"81": "Elf zeventien?!",
+"82": "Elf zeventien???"
+}
 },
 {
 "id": "e1b78d95e5",
@@ -19127,8 +22951,16 @@
 "id": "8273260471",
 "s": "Elf achttien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Elf achttien???",
+"81": "Elf achttien?!",
+"82": "Elf achttien???"
+}
 },
 {
 "id": "0b464743c5",
@@ -19141,8 +22973,16 @@
 "id": "7a8616362b",
 "s": "Elf negentien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Elf negentien???",
+"81": "Elf negentien?!",
+"82": "Elf negentien???"
+}
 },
 {
 "id": "a44c4d04cc",
@@ -19155,8 +22995,16 @@
 "id": "99df4ba3b0",
 "s": "Elf twintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Elf twintig???",
+"81": "Elf twintig?!",
+"82": "Elf twintig???"
+}
 },
 {
 "id": "516ddc2c1f",
@@ -19169,8 +23017,16 @@
 "id": "6ba538ded6",
 "s": "Elf eenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Elf eenentwintig???",
+"81": "Elf eenentwintig?!",
+"82": "Elf eenentwintig???"
+}
 },
 {
 "id": "f019bcb267",
@@ -19183,8 +23039,16 @@
 "id": "3fa435fd8f",
 "s": "Twaalf nul?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twaalf nul???",
+"81": "Twaalf nul?!",
+"82": "Twaalf nul???"
+}
 },
 {
 "id": "e6f79ccaba",
@@ -19239,8 +23103,16 @@
 "id": "137a809d31",
 "s": "Twaalf vier?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twaalf vier???",
+"81": "Twaalf vier?!",
+"82": "Twaalf vier???"
+}
 },
 {
 "id": "091b6e8ea2",
@@ -19267,8 +23139,16 @@
 "id": "dbf66549b0",
 "s": "Twaalf zes?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twaalf zes???",
+"81": "Twaalf zes?!",
+"82": "Twaalf zes???"
+}
 },
 {
 "id": "8da9455c25",
@@ -19295,8 +23175,16 @@
 "id": "a266a868ad",
 "s": "Twaalf acht?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twaalf acht???",
+"81": "Twaalf acht?!",
+"82": "Twaalf acht???"
+}
 },
 {
 "id": "5f26aefb8b",
@@ -19309,8 +23197,16 @@
 "id": "c9e66169fe",
 "s": "Twaalf negen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twaalf negen???",
+"81": "Twaalf negen?!",
+"82": "Twaalf negen???"
+}
 },
 {
 "id": "8f23e4ce96",
@@ -19351,8 +23247,16 @@
 "id": "22b8e3fc10",
 "s": "Twaalf twaalf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twaalf twaalf???",
+"81": "Twaalf twaalf?!",
+"82": "Twaalf twaalf???"
+}
 },
 {
 "id": "08f6820fca",
@@ -19368,8 +23272,16 @@
 "id": "0bde73ac6f",
 "s": "Twaalf dertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twaalf dertien???",
+"81": "Twaalf dertien?!",
+"82": "Twaalf dertien???"
+}
 },
 {
 "id": "eb6acc302e",
@@ -19410,8 +23322,16 @@
 "id": "88523ce56a",
 "s": "Twaalf zestien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twaalf zestien???",
+"81": "Twaalf zestien?!",
+"82": "Twaalf zestien???"
+}
 },
 {
 "id": "ed362cfd13",
@@ -19438,8 +23358,16 @@
 "id": "fac176922e",
 "s": "Twaalf achttien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twaalf achttien???",
+"81": "Twaalf achttien?!",
+"82": "Twaalf achttien???"
+}
 },
 {
 "id": "b7e3b0529b",
@@ -19494,8 +23422,16 @@
 "id": "48a790858c",
 "s": "Dertien nul?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dertien nul???",
+"81": "Dertien nul?!",
+"82": "Dertien nul???"
+}
 },
 {
 "id": "604658fb7f",
@@ -19511,8 +23447,16 @@
 "id": "3e178fa787",
 "s": "Dertien één?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dertien één???",
+"81": "Dertien één?!",
+"82": "Dertien één???"
+}
 },
 {
 "id": "92854f2ea2",
@@ -19525,8 +23469,16 @@
 "id": "ceb0e75923",
 "s": "Dertien twee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dertien twee???",
+"81": "Dertien twee?!",
+"82": "Dertien twee???"
+}
 },
 {
 "id": "0bf4d182db",
@@ -19542,8 +23494,16 @@
 "id": "76438a9cbf",
 "s": "Dertien drie?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dertien drie???",
+"81": "Dertien drie?!",
+"82": "Dertien drie???"
+}
 },
 {
 "id": "9228e3db4e",
@@ -19559,8 +23519,16 @@
 "id": "b6f8a426dd",
 "s": "Dertien vier?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dertien vier???",
+"81": "Dertien vier?!",
+"82": "Dertien vier???"
+}
 },
 {
 "id": "b6d86a7ee9",
@@ -19573,8 +23541,16 @@
 "id": "ed4b990e0b",
 "s": "Dertien vijf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dertien vijf???",
+"81": "Dertien vijf?!",
+"82": "Dertien vijf???"
+}
 },
 {
 "id": "99368d54dd",
@@ -19587,8 +23563,16 @@
 "id": "6b26baf6dc",
 "s": "Dertien zes?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dertien zes???",
+"81": "Dertien zes?!",
+"82": "Dertien zes???"
+}
 },
 {
 "id": "367d252ed0",
@@ -19601,8 +23585,16 @@
 "id": "06338ce91a",
 "s": "Dertien zeven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dertien zeven???",
+"81": "Dertien zeven?!",
+"82": "Dertien zeven???"
+}
 },
 {
 "id": "dbc06d4b1f",
@@ -19615,8 +23607,16 @@
 "id": "20d6e9225f",
 "s": "Dertien acht?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dertien acht???",
+"81": "Dertien acht?!",
+"82": "Dertien acht???"
+}
 },
 {
 "id": "ab7b29d540",
@@ -19660,8 +23660,16 @@
 "id": "18e89f6911",
 "s": "Dertien tien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dertien tien???",
+"81": "Dertien tien?!",
+"82": "Dertien tien???"
+}
 },
 {
 "id": "b36c29a7c2",
@@ -19674,8 +23682,16 @@
 "id": "44f943477f",
 "s": "Dertien elf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dertien elf???",
+"81": "Dertien elf?!",
+"82": "Dertien elf???"
+}
 },
 {
 "id": "835074da19",
@@ -19688,8 +23704,16 @@
 "id": "60166de92a",
 "s": "Dertien twaalf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dertien twaalf???",
+"81": "Dertien twaalf?!",
+"82": "Dertien twaalf???"
+}
 },
 {
 "id": "4aef6d0837",
@@ -19702,8 +23726,16 @@
 "id": "437bd1a3ce",
 "s": "Dertien dertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dertien dertien???",
+"81": "Dertien dertien?!",
+"82": "Dertien dertien???"
+}
 },
 {
 "id": "6c78755f50",
@@ -19733,8 +23765,16 @@
 "id": "753bc67c8d",
 "s": "Dertien vijftien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dertien vijftien???",
+"81": "Dertien vijftien?!",
+"82": "Dertien vijftien???"
+}
 },
 {
 "id": "71b08e7df3",
@@ -19747,8 +23787,16 @@
 "id": "89d79c0e67",
 "s": "Dertien zestien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dertien zestien???",
+"81": "Dertien zestien?!",
+"82": "Dertien zestien???"
+}
 },
 {
 "id": "c22ed0ef56",
@@ -19761,8 +23809,16 @@
 "id": "771f050ed9",
 "s": "Dertien zeventien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dertien zeventien???",
+"81": "Dertien zeventien?!",
+"82": "Dertien zeventien???"
+}
 },
 {
 "id": "d83800f581",
@@ -19775,8 +23831,16 @@
 "id": "398f918747",
 "s": "Dertien achttien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dertien achttien???",
+"81": "Dertien achttien?!",
+"82": "Dertien achttien???"
+}
 },
 {
 "id": "4b0ce29b33",
@@ -19803,8 +23867,16 @@
 "id": "9b35273e15",
 "s": "Dertien twintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dertien twintig???",
+"81": "Dertien twintig?!",
+"82": "Dertien twintig???"
+}
 },
 {
 "id": "946131e149",
@@ -19831,8 +23903,16 @@
 "id": "93f7ba1b28",
 "s": "Veertien nul?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Veertien nul???",
+"81": "Veertien nul?!",
+"82": "Veertien nul???"
+}
 },
 {
 "id": "d53752e60c",
@@ -19848,8 +23928,16 @@
 "id": "9ac90982d0",
 "s": "Veertien één?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Veertien één???",
+"81": "Veertien één?!",
+"82": "Veertien één???"
+}
 },
 {
 "id": "8b4bd840c4",
@@ -19862,8 +23950,16 @@
 "id": "465c6b54f6",
 "s": "Veertien twee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Veertien twee???",
+"81": "Veertien twee?!",
+"82": "Veertien twee???"
+}
 },
 {
 "id": "54fdffc2e1",
@@ -19876,8 +23972,16 @@
 "id": "21b66ef2f0",
 "s": "Veertien drie?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Veertien drie???",
+"81": "Veertien drie?!",
+"82": "Veertien drie???"
+}
 },
 {
 "id": "6ff3d1e326",
@@ -19907,8 +24011,16 @@
 "id": "6683b6c2ae",
 "s": "Veertien vier?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Veertien vier???",
+"81": "Veertien vier?!",
+"82": "Veertien vier???"
+}
 },
 {
 "id": "258af62243",
@@ -19921,8 +24033,16 @@
 "id": "ce9dfe8ad0",
 "s": "Veertien vijf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Veertien vijf???",
+"81": "Veertien vijf?!",
+"82": "Veertien vijf???"
+}
 },
 {
 "id": "7483c95a54",
@@ -19935,8 +24055,16 @@
 "id": "e515fbca2e",
 "s": "Veertien zes?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Veertien zes???",
+"81": "Veertien zes?!",
+"82": "Veertien zes???"
+}
 },
 {
 "id": "538b469887",
@@ -19949,8 +24077,16 @@
 "id": "2a0e3d03e3",
 "s": "Veertien zeven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Veertien zeven???",
+"81": "Veertien zeven?!",
+"82": "Veertien zeven???"
+}
 },
 {
 "id": "9ffee193c9",
@@ -19966,8 +24102,16 @@
 "id": "5ed02f2a23",
 "s": "Veertien acht?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Veertien acht???",
+"81": "Veertien acht?!",
+"82": "Veertien acht???"
+}
 },
 {
 "id": "6223f33523",
@@ -19980,8 +24124,16 @@
 "id": "bf36796994",
 "s": "Veertien negen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Veertien negen???",
+"81": "Veertien negen?!",
+"82": "Veertien negen???"
+}
 },
 {
 "id": "719f9ce681",
@@ -20039,8 +24191,16 @@
 "id": "db7288bfd2",
 "s": "Veertien dertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Veertien dertien???",
+"81": "Veertien dertien?!",
+"82": "Veertien dertien???"
+}
 },
 {
 "id": "8e41ac347f",
@@ -20070,8 +24230,16 @@
 "id": "7f8cc1b77f",
 "s": "Veertien veertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Veertien veertien???",
+"81": "Veertien veertien?!",
+"82": "Veertien veertien???"
+}
 },
 {
 "id": "b7400fde53",
@@ -20092,7 +24260,10 @@
 74,
 75,
 76,
-77
+77,
+80,
+81,
+82
 ],
 "v": {
 "70": "Veertien vijftien??",
@@ -20102,7 +24273,10 @@
 "74": "Veertien vijftien?",
 "75": "Veertien vijftien??",
 "76": "Veertien vijftien?",
-"77": "Veertien vijftien… ?"
+"77": "Veertien vijftien… ?",
+"80": "Veertien vijftien???",
+"81": "Veertien vijftien?!",
+"82": "Veertien vijftien???"
 }
 },
 {
@@ -20116,8 +24290,16 @@
 "id": "cd11293457",
 "s": "Veertien zestien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Veertien zestien???",
+"81": "Veertien zestien?!",
+"82": "Veertien zestien???"
+}
 },
 {
 "id": "96fc251318",
@@ -20144,8 +24326,16 @@
 "id": "944a91e02f",
 "s": "Veertien achttien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Veertien achttien???",
+"81": "Veertien achttien?!",
+"82": "Veertien achttien???"
+}
 },
 {
 "id": "e9ae4bc59c",
@@ -20186,8 +24376,16 @@
 "id": "4e90101a8b",
 "s": "Veertien eenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Veertien eenentwintig???",
+"81": "Veertien eenentwintig?!",
+"82": "Veertien eenentwintig???"
+}
 },
 {
 "id": "20d5168a0f",
@@ -20200,8 +24398,16 @@
 "id": "92e852a0ca",
 "s": "Vijftien nul?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijftien nul???",
+"81": "Vijftien nul?!",
+"82": "Vijftien nul???"
+}
 },
 {
 "id": "c429b38085",
@@ -20214,8 +24420,16 @@
 "id": "4469488c20",
 "s": "Vijftien één?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijftien één???",
+"81": "Vijftien één?!",
+"82": "Vijftien één???"
+}
 },
 {
 "id": "2a739eea22",
@@ -20228,8 +24442,16 @@
 "id": "8461780364",
 "s": "Vijftien twee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijftien twee???",
+"81": "Vijftien twee?!",
+"82": "Vijftien twee???"
+}
 },
 {
 "id": "25293975c7",
@@ -20256,8 +24478,16 @@
 "id": "693092222e",
 "s": "Vijftien vier?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijftien vier???",
+"81": "Vijftien vier?!",
+"82": "Vijftien vier???"
+}
 },
 {
 "id": "18878807d3",
@@ -20270,8 +24500,16 @@
 "id": "4a4cb1b244",
 "s": "Vijftien vijf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijftien vijf???",
+"81": "Vijftien vijf?!",
+"82": "Vijftien vijf???"
+}
 },
 {
 "id": "c8e7fcb613",
@@ -20298,8 +24536,16 @@
 "id": "f0251fc112",
 "s": "Vijftien zeven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijftien zeven???",
+"81": "Vijftien zeven?!",
+"82": "Vijftien zeven???"
+}
 },
 {
 "id": "f8de92faa3",
@@ -20312,8 +24558,16 @@
 "id": "920d6dc2e8",
 "s": "Vijftien acht?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijftien acht???",
+"81": "Vijftien acht?!",
+"82": "Vijftien acht???"
+}
 },
 {
 "id": "9952bfaa49",
@@ -20343,8 +24597,16 @@
 "id": "01c9ca9d18",
 "s": "Vijftien tien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijftien tien???",
+"81": "Vijftien tien?!",
+"82": "Vijftien tien???"
+}
 },
 {
 "id": "9ede787bd7",
@@ -20357,8 +24619,16 @@
 "id": "cd7a1b1f48",
 "s": "Vijftien elf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijftien elf???",
+"81": "Vijftien elf?!",
+"82": "Vijftien elf???"
+}
 },
 {
 "id": "ffe011b5b4",
@@ -20371,8 +24641,16 @@
 "id": "0461697747",
 "s": "Vijftien twaalf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijftien twaalf???",
+"81": "Vijftien twaalf?!",
+"82": "Vijftien twaalf???"
+}
 },
 {
 "id": "fac9dd3f59",
@@ -20385,8 +24663,16 @@
 "id": "ab28883608",
 "s": "Vijftien dertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijftien dertien???",
+"81": "Vijftien dertien?!",
+"82": "Vijftien dertien???"
+}
 },
 {
 "id": "51f305a93c",
@@ -20416,8 +24702,16 @@
 "id": "4ab0084743",
 "s": "Vijftien vijftien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijftien vijftien???",
+"81": "Vijftien vijftien?!",
+"82": "Vijftien vijftien???"
+}
 },
 {
 "id": "ecb39e382b",
@@ -20430,8 +24724,16 @@
 "id": "d8c81e5a62",
 "s": "Vijftien zestien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijftien zestien???",
+"81": "Vijftien zestien?!",
+"82": "Vijftien zestien???"
+}
 },
 {
 "id": "eec169f395",
@@ -20444,8 +24746,16 @@
 "id": "733aaa8648",
 "s": "Vijftien zeventien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijftien zeventien???",
+"81": "Vijftien zeventien?!",
+"82": "Vijftien zeventien???"
+}
 },
 {
 "id": "f8fdb7da78",
@@ -20458,8 +24768,16 @@
 "id": "2d9eafeab8",
 "s": "Vijftien achttien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijftien achttien???",
+"81": "Vijftien achttien?!",
+"82": "Vijftien achttien???"
+}
 },
 {
 "id": "1ddb294f15",
@@ -20472,8 +24790,16 @@
 "id": "7d0e3cdefd",
 "s": "Vijftien negentien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijftien negentien???",
+"81": "Vijftien negentien?!",
+"82": "Vijftien negentien???"
+}
 },
 {
 "id": "e662ea71c9",
@@ -20500,8 +24826,16 @@
 "id": "e733254492",
 "s": "Vijftien eenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijftien eenentwintig???",
+"81": "Vijftien eenentwintig?!",
+"82": "Vijftien eenentwintig???"
+}
 },
 {
 "id": "558f91c5f5",
@@ -20514,8 +24848,16 @@
 "id": "6659e1c040",
 "s": "Zestien nul?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zestien nul???",
+"81": "Zestien nul?!",
+"82": "Zestien nul???"
+}
 },
 {
 "id": "9797a49a15",
@@ -20528,8 +24870,16 @@
 "id": "141036f552",
 "s": "Zestien één?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zestien één???",
+"81": "Zestien één?!",
+"82": "Zestien één???"
+}
 },
 {
 "id": "b0d3a280d4",
@@ -20542,8 +24892,16 @@
 "id": "bab87940eb",
 "s": "Zestien twee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zestien twee???",
+"81": "Zestien twee?!",
+"82": "Zestien twee???"
+}
 },
 {
 "id": "2d70262b50",
@@ -20570,8 +24928,16 @@
 "id": "1d55a3260d",
 "s": "Zestien vier?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zestien vier???",
+"81": "Zestien vier?!",
+"82": "Zestien vier???"
+}
 },
 {
 "id": "d41f270d5c",
@@ -20640,8 +25006,16 @@
 "id": "148022f239",
 "s": "Zestien negen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zestien negen???",
+"81": "Zestien negen?!",
+"82": "Zestien negen???"
+}
 },
 {
 "id": "d8dbcb43b8",
@@ -20654,8 +25028,16 @@
 "id": "00332f2494",
 "s": "Zestien tien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zestien tien???",
+"81": "Zestien tien?!",
+"82": "Zestien tien???"
+}
 },
 {
 "id": "e6d85f0876",
@@ -20696,8 +25078,16 @@
 "id": "1da0c7b971",
 "s": "Zestien dertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zestien dertien???",
+"81": "Zestien dertien?!",
+"82": "Zestien dertien???"
+}
 },
 {
 "id": "ff0fb6dbe0",
@@ -20710,8 +25100,16 @@
 "id": "8e809701a7",
 "s": "Zestien veertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zestien veertien???",
+"81": "Zestien veertien?!",
+"82": "Zestien veertien???"
+}
 },
 {
 "id": "0c05be4e52",
@@ -20724,8 +25122,16 @@
 "id": "42c7303a5f",
 "s": "Zestien vijftien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zestien vijftien???",
+"81": "Zestien vijftien?!",
+"82": "Zestien vijftien???"
+}
 },
 {
 "id": "246b6b3d0a",
@@ -20738,8 +25144,16 @@
 "id": "496c3870a4",
 "s": "Zestien zestien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zestien zestien???",
+"81": "Zestien zestien?!",
+"82": "Zestien zestien???"
+}
 },
 {
 "id": "df9fb7e908",
@@ -20752,8 +25166,16 @@
 "id": "9b7795b4c1",
 "s": "Zestien zeventien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zestien zeventien???",
+"81": "Zestien zeventien?!",
+"82": "Zestien zeventien???"
+}
 },
 {
 "id": "ceb3cf7f0f",
@@ -20780,8 +25202,16 @@
 "id": "fe9b53307c",
 "s": "Zestien negentien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zestien negentien???",
+"81": "Zestien negentien?!",
+"82": "Zestien negentien???"
+}
 },
 {
 "id": "1366c9f237",
@@ -20822,8 +25252,16 @@
 "id": "2d1184b739",
 "s": "Zeventien nul?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeventien nul???",
+"81": "Zeventien nul?!",
+"82": "Zeventien nul???"
+}
 },
 {
 "id": "b790ae20ef",
@@ -20836,8 +25274,16 @@
 "id": "ef689bff0b",
 "s": "Zeventien één?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeventien één???",
+"81": "Zeventien één?!",
+"82": "Zeventien één???"
+}
 },
 {
 "id": "8b795581d4",
@@ -20850,8 +25296,16 @@
 "id": "35dfa2c7c4",
 "s": "Zeventien twee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeventien twee???",
+"81": "Zeventien twee?!",
+"82": "Zeventien twee???"
+}
 },
 {
 "id": "ec08f4ceb4",
@@ -20864,8 +25318,16 @@
 "id": "84910f61ff",
 "s": "Zeventien drie?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeventien drie???",
+"81": "Zeventien drie?!",
+"82": "Zeventien drie???"
+}
 },
 {
 "id": "5501c2bb85",
@@ -20878,8 +25340,16 @@
 "id": "f1f2742054",
 "s": "Zeventien vier?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeventien vier???",
+"81": "Zeventien vier?!",
+"82": "Zeventien vier???"
+}
 },
 {
 "id": "c5e4be6a7a",
@@ -20892,8 +25362,16 @@
 "id": "6b85f8ebac",
 "s": "Zeventien vijf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeventien vijf???",
+"81": "Zeventien vijf?!",
+"82": "Zeventien vijf???"
+}
 },
 {
 "id": "943f59b821",
@@ -20906,8 +25384,16 @@
 "id": "87d12e726c",
 "s": "Zeventien zes?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeventien zes???",
+"81": "Zeventien zes?!",
+"82": "Zeventien zes???"
+}
 },
 {
 "id": "f6b66f5e02",
@@ -20934,8 +25420,16 @@
 "id": "2392795c63",
 "s": "Zeventien acht?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeventien acht???",
+"81": "Zeventien acht?!",
+"82": "Zeventien acht???"
+}
 },
 {
 "id": "7bdd363619",
@@ -20948,8 +25442,16 @@
 "id": "378698e9de",
 "s": "Zeventien negen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeventien negen???",
+"81": "Zeventien negen?!",
+"82": "Zeventien negen???"
+}
 },
 {
 "id": "20769145e8",
@@ -20962,8 +25464,16 @@
 "id": "fd8a73dcff",
 "s": "Zeventien tien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeventien tien???",
+"81": "Zeventien tien?!",
+"82": "Zeventien tien???"
+}
 },
 {
 "id": "d6f7743b08",
@@ -20976,8 +25486,16 @@
 "id": "0cbc51ff33",
 "s": "Zeventien elf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeventien elf???",
+"81": "Zeventien elf?!",
+"82": "Zeventien elf???"
+}
 },
 {
 "id": "f4be23e6f9",
@@ -20990,8 +25508,16 @@
 "id": "a3ca042fc7",
 "s": "Zeventien twaalf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeventien twaalf???",
+"81": "Zeventien twaalf?!",
+"82": "Zeventien twaalf???"
+}
 },
 {
 "id": "bb4a1e878d",
@@ -21004,8 +25530,16 @@
 "id": "b9527024a7",
 "s": "Zeventien dertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeventien dertien???",
+"81": "Zeventien dertien?!",
+"82": "Zeventien dertien???"
+}
 },
 {
 "id": "db35213ee7",
@@ -21018,8 +25552,16 @@
 "id": "3748120320",
 "s": "Zeventien veertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeventien veertien???",
+"81": "Zeventien veertien?!",
+"82": "Zeventien veertien???"
+}
 },
 {
 "id": "8b6448de25",
@@ -21035,8 +25577,16 @@
 "id": "b63839c4d3",
 "s": "Zeventien vijftien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeventien vijftien???",
+"81": "Zeventien vijftien?!",
+"82": "Zeventien vijftien???"
+}
 },
 {
 "id": "482574d05c",
@@ -21049,8 +25599,16 @@
 "id": "ebd3594d8f",
 "s": "Zeventien zestien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeventien zestien???",
+"81": "Zeventien zestien?!",
+"82": "Zeventien zestien???"
+}
 },
 {
 "id": "4e4248a41f",
@@ -21063,8 +25621,16 @@
 "id": "bbae1c7770",
 "s": "Zeventien zeventien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeventien zeventien???",
+"81": "Zeventien zeventien?!",
+"82": "Zeventien zeventien???"
+}
 },
 {
 "id": "4ad2e7d9d6",
@@ -21080,8 +25646,16 @@
 "id": "3a5ea1f3af",
 "s": "Zeventien achttien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeventien achttien???",
+"81": "Zeventien achttien?!",
+"82": "Zeventien achttien???"
+}
 },
 {
 "id": "37fa84b8d9",
@@ -21094,8 +25668,16 @@
 "id": "301dfb7917",
 "s": "Zeventien negentien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeventien negentien???",
+"81": "Zeventien negentien?!",
+"82": "Zeventien negentien???"
+}
 },
 {
 "id": "075be5f7db",
@@ -21108,8 +25690,16 @@
 "id": "b7d3f03534",
 "s": "Zeventien twintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zeventien twintig???",
+"81": "Zeventien twintig?!",
+"82": "Zeventien twintig???"
+}
 },
 {
 "id": "3e7274f6d8",
@@ -21181,8 +25771,16 @@
 "id": "00be3ffa60",
 "s": "Achttien drie?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Achttien drie???",
+"81": "Achttien drie?!",
+"82": "Achttien drie???"
+}
 },
 {
 "id": "f9623d76e2",
@@ -21209,8 +25807,16 @@
 "id": "7bb8feda86",
 "s": "Achttien vijf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Achttien vijf???",
+"81": "Achttien vijf?!",
+"82": "Achttien vijf???"
+}
 },
 {
 "id": "e71ade953c",
@@ -21237,8 +25843,16 @@
 "id": "9314de4663",
 "s": "Achttien zeven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Achttien zeven???",
+"81": "Achttien zeven?!",
+"82": "Achttien zeven???"
+}
 },
 {
 "id": "d7e9643190",
@@ -21251,8 +25865,16 @@
 "id": "bcae1bb4c6",
 "s": "Achttien acht?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Achttien acht???",
+"81": "Achttien acht?!",
+"82": "Achttien acht???"
+}
 },
 {
 "id": "1dc9756366",
@@ -21265,8 +25887,16 @@
 "id": "26c7a0420e",
 "s": "Achttien negen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Achttien negen???",
+"81": "Achttien negen?!",
+"82": "Achttien negen???"
+}
 },
 {
 "id": "4bcd424889",
@@ -21282,8 +25912,16 @@
 "id": "c3fff018de",
 "s": "Achttien tien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Achttien tien???",
+"81": "Achttien tien?!",
+"82": "Achttien tien???"
+}
 },
 {
 "id": "2bc71777d6",
@@ -21299,8 +25937,16 @@
 "id": "0d7b203556",
 "s": "Achttien elf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Achttien elf???",
+"81": "Achttien elf?!",
+"82": "Achttien elf???"
+}
 },
 {
 "id": "f46146fd9f",
@@ -21383,8 +26029,16 @@
 "id": "4c3f642571",
 "s": "Achttien zeventien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Achttien zeventien???",
+"81": "Achttien zeventien?!",
+"82": "Achttien zeventien???"
+}
 },
 {
 "id": "e15499007b",
@@ -21400,8 +26054,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Achttien achttien???",
+"81": "Achttien achttien?!",
+"82": "Achttien achttien???"
+}
 },
 {
 "id": "92033496ec",
@@ -21417,8 +26079,16 @@
 "id": "f998db394b",
 "s": "Achttien negentien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Achttien negentien???",
+"81": "Achttien negentien?!",
+"82": "Achttien negentien???"
+}
 },
 {
 "id": "10dc9a7757",
@@ -21431,8 +26101,16 @@
 "id": "77376187f7",
 "s": "Achttien twintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Achttien twintig???",
+"81": "Achttien twintig?!",
+"82": "Achttien twintig???"
+}
 },
 {
 "id": "cf7103ab9e",
@@ -21445,8 +26123,16 @@
 "id": "f355b33d2a",
 "s": "Achttien eenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Achttien eenentwintig???",
+"81": "Achttien eenentwintig?!",
+"82": "Achttien eenentwintig???"
+}
 },
 {
 "id": "9643af7cc6",
@@ -21515,8 +26201,16 @@
 "id": "8789863886",
 "s": "Negentien vier?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negentien vier???",
+"81": "Negentien vier?!",
+"82": "Negentien vier???"
+}
 },
 {
 "id": "6448f95dd7",
@@ -21557,8 +26251,16 @@
 "id": "4cf5ed87af",
 "s": "Negentien zeven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negentien zeven???",
+"81": "Negentien zeven?!",
+"82": "Negentien zeven???"
+}
 },
 {
 "id": "95b2e9ddbc",
@@ -21571,8 +26273,16 @@
 "id": "35f78e3d9b",
 "s": "Negentien acht?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negentien acht???",
+"81": "Negentien acht?!",
+"82": "Negentien acht???"
+}
 },
 {
 "id": "0a0a788370",
@@ -21599,8 +26309,16 @@
 "id": "c38a3b4852",
 "s": "Negentien tien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negentien tien???",
+"81": "Negentien tien?!",
+"82": "Negentien tien???"
+}
 },
 {
 "id": "478ef8bdc4",
@@ -21613,8 +26331,16 @@
 "id": "10de2152d6",
 "s": "Negentien elf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negentien elf???",
+"81": "Negentien elf?!",
+"82": "Negentien elf???"
+}
 },
 {
 "id": "b3eb61eb8b",
@@ -21627,8 +26353,16 @@
 "id": "22a297c571",
 "s": "Negentien twaalf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negentien twaalf???",
+"81": "Negentien twaalf?!",
+"82": "Negentien twaalf???"
+}
 },
 {
 "id": "b46e8c59ff",
@@ -21641,8 +26375,16 @@
 "id": "793b2f3e19",
 "s": "Negentien dertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negentien dertien???",
+"81": "Negentien dertien?!",
+"82": "Negentien dertien???"
+}
 },
 {
 "id": "aaf1c82547",
@@ -21658,8 +26400,16 @@
 "id": "4d50b96421",
 "s": "Negentien veertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negentien veertien???",
+"81": "Negentien veertien?!",
+"82": "Negentien veertien???"
+}
 },
 {
 "id": "f4f2499a1b",
@@ -21672,8 +26422,16 @@
 "id": "a05a7a1bd0",
 "s": "Negentien vijftien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negentien vijftien???",
+"81": "Negentien vijftien?!",
+"82": "Negentien vijftien???"
+}
 },
 {
 "id": "87b443d087",
@@ -21714,8 +26472,16 @@
 "id": "ced45c5532",
 "s": "Negentien achttien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negentien achttien???",
+"81": "Negentien achttien?!",
+"82": "Negentien achttien???"
+}
 },
 {
 "id": "ac62331cc2",
@@ -21728,8 +26494,16 @@
 "id": "29bf67f487",
 "s": "Negentien negentien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negentien negentien???",
+"81": "Negentien negentien?!",
+"82": "Negentien negentien???"
+}
 },
 {
 "id": "a1d9c67f10",
@@ -21756,8 +26530,16 @@
 "id": "5db2381c98",
 "s": "Negentien eenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negentien eenentwintig???",
+"81": "Negentien eenentwintig?!",
+"82": "Negentien eenentwintig???"
+}
 },
 {
 "id": "c22f16902b",
@@ -21784,8 +26566,16 @@
 "id": "2e85e130cc",
 "s": "Twintig nul?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twintig nul???",
+"81": "Twintig nul?!",
+"82": "Twintig nul???"
+}
 },
 {
 "id": "0f1811c918",
@@ -21798,8 +26588,16 @@
 "id": "72346aeb73",
 "s": "Twintig één?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twintig één???",
+"81": "Twintig één?!",
+"82": "Twintig één???"
+}
 },
 {
 "id": "710939f3ba",
@@ -21812,8 +26610,16 @@
 "id": "452c73ca2d",
 "s": "Twintig twee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twintig twee???",
+"81": "Twintig twee?!",
+"82": "Twintig twee???"
+}
 },
 {
 "id": "55bd8f17fe",
@@ -21829,8 +26635,16 @@
 "id": "1b8599dfe5",
 "s": "Twintig drie?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twintig drie???",
+"81": "Twintig drie?!",
+"82": "Twintig drie???"
+}
 },
 {
 "id": "3390932b28",
@@ -21843,8 +26657,16 @@
 "id": "f67103e19e",
 "s": "Twintig vier?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twintig vier???",
+"81": "Twintig vier?!",
+"82": "Twintig vier???"
+}
 },
 {
 "id": "8d112663d7",
@@ -21857,8 +26679,16 @@
 "id": "251973a6ae",
 "s": "Twintig vijf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twintig vijf???",
+"81": "Twintig vijf?!",
+"82": "Twintig vijf???"
+}
 },
 {
 "id": "9be1385bdf",
@@ -21871,8 +26701,16 @@
 "id": "4a8f617534",
 "s": "Twintig zes?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twintig zes???",
+"81": "Twintig zes?!",
+"82": "Twintig zes???"
+}
 },
 {
 "id": "0168e5088c",
@@ -21913,8 +26751,16 @@
 "id": "25b04fbd11",
 "s": "Twintig negen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twintig negen???",
+"81": "Twintig negen?!",
+"82": "Twintig negen???"
+}
 },
 {
 "id": "127e17727d",
@@ -21944,8 +26790,16 @@
 "id": "04cdaa26d4",
 "s": "Twintig elf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twintig elf???",
+"81": "Twintig elf?!",
+"82": "Twintig elf???"
+}
 },
 {
 "id": "b4e6e32d27",
@@ -21986,8 +26840,16 @@
 "id": "82c1f77ea5",
 "s": "Twintig veertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twintig veertien???",
+"81": "Twintig veertien?!",
+"82": "Twintig veertien???"
+}
 },
 {
 "id": "3bf109fe31",
@@ -22000,8 +26862,16 @@
 "id": "6df45b8d78",
 "s": "Twintig vijftien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twintig vijftien???",
+"81": "Twintig vijftien?!",
+"82": "Twintig vijftien???"
+}
 },
 {
 "id": "5026e2c9f3",
@@ -22017,8 +26887,16 @@
 "id": "436ffec039",
 "s": "Twintig zestien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twintig zestien???",
+"81": "Twintig zestien?!",
+"82": "Twintig zestien???"
+}
 },
 {
 "id": "d1471835fe",
@@ -22031,8 +26909,16 @@
 "id": "25b043b157",
 "s": "Twintig zeventien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twintig zeventien???",
+"81": "Twintig zeventien?!",
+"82": "Twintig zeventien???"
+}
 },
 {
 "id": "88f2b775b0",
@@ -22045,8 +26931,16 @@
 "id": "c609417339",
 "s": "Twintig achttien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twintig achttien???",
+"81": "Twintig achttien?!",
+"82": "Twintig achttien???"
+}
 },
 {
 "id": "ea82551a63",
@@ -22059,8 +26953,16 @@
 "id": "06055ff718",
 "s": "Twintig negentien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twintig negentien???",
+"81": "Twintig negentien?!",
+"82": "Twintig negentien???"
+}
 },
 {
 "id": "99e319715f",
@@ -22073,8 +26975,16 @@
 "id": "62810e2461",
 "s": "Twintig twintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twintig twintig???",
+"81": "Twintig twintig?!",
+"82": "Twintig twintig???"
+}
 },
 {
 "id": "a9d26a240c",
@@ -22087,8 +26997,16 @@
 "id": "9bb588f344",
 "s": "Twintig eenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Twintig eenentwintig???",
+"81": "Twintig eenentwintig?!",
+"82": "Twintig eenentwintig???"
+}
 },
 {
 "id": "390e6adb7d",
@@ -22146,8 +27064,16 @@
 "id": "9f21d272af",
 "s": "Eenentwintig één?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eenentwintig één???",
+"81": "Eenentwintig één?!",
+"82": "Eenentwintig één???"
+}
 },
 {
 "id": "f143e2b751",
@@ -22160,8 +27086,16 @@
 "id": "c0b41ac9aa",
 "s": "Eenentwintig twee?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eenentwintig twee???",
+"81": "Eenentwintig twee?!",
+"82": "Eenentwintig twee???"
+}
 },
 {
 "id": "74e0316ea5",
@@ -22188,8 +27122,16 @@
 "id": "0bcdf029d9",
 "s": "Eenentwintig vier?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eenentwintig vier???",
+"81": "Eenentwintig vier?!",
+"82": "Eenentwintig vier???"
+}
 },
 {
 "id": "bac24c4bb4",
@@ -22202,8 +27144,16 @@
 "id": "c626f3a50f",
 "s": "Eenentwintig vijf?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eenentwintig vijf???",
+"81": "Eenentwintig vijf?!",
+"82": "Eenentwintig vijf???"
+}
 },
 {
 "id": "01ca0f0344",
@@ -22216,8 +27166,16 @@
 "id": "f3e88b6c78",
 "s": "Eenentwintig zes?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eenentwintig zes???",
+"81": "Eenentwintig zes?!",
+"82": "Eenentwintig zes???"
+}
 },
 {
 "id": "ee4a4cb7cc",
@@ -22230,8 +27188,16 @@
 "id": "1ec4c1c052",
 "s": "Eenentwintig zeven?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eenentwintig zeven???",
+"81": "Eenentwintig zeven?!",
+"82": "Eenentwintig zeven???"
+}
 },
 {
 "id": "6c1e9c9751",
@@ -22244,8 +27210,16 @@
 "id": "21b063bbe5",
 "s": "Eenentwintig acht?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eenentwintig acht???",
+"81": "Eenentwintig acht?!",
+"82": "Eenentwintig acht???"
+}
 },
 {
 "id": "141bce690d",
@@ -22258,8 +27232,16 @@
 "id": "ca3636f499",
 "s": "Eenentwintig negen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eenentwintig negen???",
+"81": "Eenentwintig negen?!",
+"82": "Eenentwintig negen???"
+}
 },
 {
 "id": "48de51ea86",
@@ -22272,8 +27254,16 @@
 "id": "1045a7063d",
 "s": "Eenentwintig tien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eenentwintig tien???",
+"81": "Eenentwintig tien?!",
+"82": "Eenentwintig tien???"
+}
 },
 {
 "id": "f3c6e49461",
@@ -22314,8 +27304,16 @@
 "id": "76fbf5dbc4",
 "s": "Eenentwintig dertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eenentwintig dertien???",
+"81": "Eenentwintig dertien?!",
+"82": "Eenentwintig dertien???"
+}
 },
 {
 "id": "e23d3e9dab",
@@ -22328,8 +27326,16 @@
 "id": "377fac9455",
 "s": "Eenentwintig veertien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eenentwintig veertien???",
+"81": "Eenentwintig veertien?!",
+"82": "Eenentwintig veertien???"
+}
 },
 {
 "id": "62a031c966",
@@ -22342,8 +27348,16 @@
 "id": "16c2129f17",
 "s": "Eenentwintig vijftien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eenentwintig vijftien???",
+"81": "Eenentwintig vijftien?!",
+"82": "Eenentwintig vijftien???"
+}
 },
 {
 "id": "46ab8d9d8a",
@@ -22356,8 +27370,16 @@
 "id": "83a78f89c7",
 "s": "Eenentwintig zestien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eenentwintig zestien???",
+"81": "Eenentwintig zestien?!",
+"82": "Eenentwintig zestien???"
+}
 },
 {
 "id": "7fe54c2259",
@@ -22370,8 +27392,16 @@
 "id": "e3fe25ba97",
 "s": "Eenentwintig zeventien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eenentwintig zeventien???",
+"81": "Eenentwintig zeventien?!",
+"82": "Eenentwintig zeventien???"
+}
 },
 {
 "id": "493b12d5de",
@@ -22384,8 +27414,16 @@
 "id": "b428275dc2",
 "s": "Eenentwintig achttien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eenentwintig achttien???",
+"81": "Eenentwintig achttien?!",
+"82": "Eenentwintig achttien???"
+}
 },
 {
 "id": "65fbcce557",
@@ -22398,8 +27436,16 @@
 "id": "1da1f04fb1",
 "s": "Eenentwintig negentien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eenentwintig negentien???",
+"81": "Eenentwintig negentien?!",
+"82": "Eenentwintig negentien???"
+}
 },
 {
 "id": "b001f1decf",
@@ -22412,8 +27458,16 @@
 "id": "c11ad000c2",
 "s": "Eenentwintig twintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eenentwintig twintig???",
+"81": "Eenentwintig twintig?!",
+"82": "Eenentwintig twintig???"
+}
 },
 {
 "id": "35e822db78",
@@ -22440,8 +27494,16 @@
 "id": "fe33970f7a",
 "s": "Eenentwintig tweeëntwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eenentwintig tweeëntwintig???",
+"81": "Eenentwintig tweeëntwintig?!",
+"82": "Eenentwintig tweeëntwintig???"
+}
 },
 {
 "id": "c8279af469",
@@ -22454,8 +27516,16 @@
 "id": "1b2f474989",
 "s": "Eenentwintig drieëntwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Eenentwintig drieëntwintig???",
+"81": "Eenentwintig drieëntwintig?!",
+"82": "Eenentwintig drieëntwintig???"
+}
 },
 {
 "id": "5232f43b51",
@@ -22485,8 +27555,16 @@
 "id": "bbc4d016b1",
 "s": "Tweeëntwintig negentien?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Tweeëntwintig negentien???",
+"81": "Tweeëntwintig negentien?!",
+"82": "Tweeëntwintig negentien???"
+}
 },
 {
 "id": "123b10fa4d",
@@ -22499,8 +27577,16 @@
 "id": "b275786d6a",
 "s": "Tweeëntwintig twintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Tweeëntwintig twintig???",
+"81": "Tweeëntwintig twintig?!",
+"82": "Tweeëntwintig twintig???"
+}
 },
 {
 "id": "ecf4a548be",
@@ -22541,8 +27627,16 @@
 "id": "f946a2f25a",
 "s": "Tweeëntwintig drieëntwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Tweeëntwintig drieëntwintig???",
+"81": "Tweeëntwintig drieëntwintig?!",
+"82": "Tweeëntwintig drieëntwintig???"
+}
 },
 {
 "id": "b2d5c1f70c",
@@ -22555,8 +27649,16 @@
 "id": "b63f9829c6",
 "s": "Tweeëntwintig vierentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Tweeëntwintig vierentwintig???",
+"81": "Tweeëntwintig vierentwintig?!",
+"82": "Tweeëntwintig vierentwintig???"
+}
 },
 {
 "id": "d930549b80",
@@ -22583,8 +27685,16 @@
 "id": "50bd85ec24",
 "s": "Drieëntwintig twintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Drieëntwintig twintig???",
+"81": "Drieëntwintig twintig?!",
+"82": "Drieëntwintig twintig???"
+}
 },
 {
 "id": "989c58f8a7",
@@ -22597,8 +27707,16 @@
 "id": "327ecab198",
 "s": "Drieëntwintig eenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Drieëntwintig eenentwintig???",
+"81": "Drieëntwintig eenentwintig?!",
+"82": "Drieëntwintig eenentwintig???"
+}
 },
 {
 "id": "c656a9dfb4",
@@ -22611,8 +27729,16 @@
 "id": "c1521c0a91",
 "s": "Drieëntwintig tweeëntwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Drieëntwintig tweeëntwintig???",
+"81": "Drieëntwintig tweeëntwintig?!",
+"82": "Drieëntwintig tweeëntwintig???"
+}
 },
 {
 "id": "a42b8f08a8",
@@ -22625,8 +27751,16 @@
 "id": "8b6f6952f6",
 "s": "Drieëntwintig drieëntwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Drieëntwintig drieëntwintig???",
+"81": "Drieëntwintig drieëntwintig?!",
+"82": "Drieëntwintig drieëntwintig???"
+}
 },
 {
 "id": "719ab9ed18",
@@ -22653,8 +27787,16 @@
 "id": "59437789b3",
 "s": "Drieëntwintig vijfentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Drieëntwintig vijfentwintig???",
+"81": "Drieëntwintig vijfentwintig?!",
+"82": "Drieëntwintig vijfentwintig???"
+}
 },
 {
 "id": "9e2e263a40",
@@ -22667,8 +27809,16 @@
 "id": "72b7aaeb0e",
 "s": "Drieëntwintig zesentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Drieëntwintig zesentwintig???",
+"81": "Drieëntwintig zesentwintig?!",
+"82": "Drieëntwintig zesentwintig???"
+}
 },
 {
 "id": "2844fcc9b5",
@@ -22695,8 +27845,16 @@
 "id": "b283c83968",
 "s": "Vierentwintig tweeëntwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vierentwintig tweeëntwintig???",
+"81": "Vierentwintig tweeëntwintig?!",
+"82": "Vierentwintig tweeëntwintig???"
+}
 },
 {
 "id": "b72a3f733d",
@@ -22751,8 +27909,16 @@
 "id": "1f346691f4",
 "s": "Vierentwintig zesentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vierentwintig zesentwintig???",
+"81": "Vierentwintig zesentwintig?!",
+"82": "Vierentwintig zesentwintig???"
+}
 },
 {
 "id": "e4947a7bac",
@@ -22835,8 +28001,16 @@
 "id": "60b0de4863",
 "s": "Vijfentwintig zesentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijfentwintig zesentwintig???",
+"81": "Vijfentwintig zesentwintig?!",
+"82": "Vijfentwintig zesentwintig???"
+}
 },
 {
 "id": "0549128d6f",
@@ -22849,8 +28023,16 @@
 "id": "5fa1d1304f",
 "s": "Vijfentwintig zevenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Vijfentwintig zevenentwintig???",
+"81": "Vijfentwintig zevenentwintig?!",
+"82": "Vijfentwintig zevenentwintig???"
+}
 },
 {
 "id": "5695921d5d",
@@ -22891,8 +28073,16 @@
 "id": "bf372e04e9",
 "s": "Zesentwintig vierentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zesentwintig vierentwintig???",
+"81": "Zesentwintig vierentwintig?!",
+"82": "Zesentwintig vierentwintig???"
+}
 },
 {
 "id": "e7697f0ebc",
@@ -22950,8 +28140,16 @@
 "id": "8db712ef8f",
 "s": "Zesentwintig achtentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zesentwintig achtentwintig???",
+"81": "Zesentwintig achtentwintig?!",
+"82": "Zesentwintig achtentwintig???"
+}
 },
 {
 "id": "d827efba0c",
@@ -22992,8 +28190,16 @@
 "id": "160e0f6168",
 "s": "Zevenentwintig vijfentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zevenentwintig vijfentwintig???",
+"81": "Zevenentwintig vijfentwintig?!",
+"82": "Zevenentwintig vijfentwintig???"
+}
 },
 {
 "id": "6907eeb376",
@@ -23006,8 +28212,16 @@
 "id": "180748bd3c",
 "s": "Zevenentwintig zesentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zevenentwintig zesentwintig???",
+"81": "Zevenentwintig zesentwintig?!",
+"82": "Zevenentwintig zesentwintig???"
+}
 },
 {
 "id": "6c922201ee",
@@ -23020,8 +28234,16 @@
 "id": "0d3d89c506",
 "s": "Zevenentwintig zevenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zevenentwintig zevenentwintig???",
+"81": "Zevenentwintig zevenentwintig?!",
+"82": "Zevenentwintig zevenentwintig???"
+}
 },
 {
 "id": "0939b50c0b",
@@ -23034,8 +28256,16 @@
 "id": "e7d97d0698",
 "s": "Zevenentwintig achtentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zevenentwintig achtentwintig???",
+"81": "Zevenentwintig achtentwintig?!",
+"82": "Zevenentwintig achtentwintig???"
+}
 },
 {
 "id": "5f73f6289f",
@@ -23062,15 +28292,31 @@
 "id": "7a96a62c91",
 "s": "Zevenentwintig dertig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zevenentwintig dertig???",
+"81": "Zevenentwintig dertig?!",
+"82": "Zevenentwintig dertig???"
+}
 },
 {
 "id": "f5df5db0c3",
 "s": "Achtentwintig vijfentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Achtentwintig vijfentwintig???",
+"81": "Achtentwintig vijfentwintig?!",
+"82": "Achtentwintig vijfentwintig???"
+}
 },
 {
 "id": "5e26ec19a4",
@@ -23083,8 +28329,16 @@
 "id": "c32f27b531",
 "s": "Achtentwintig zesentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Achtentwintig zesentwintig???",
+"81": "Achtentwintig zesentwintig?!",
+"82": "Achtentwintig zesentwintig???"
+}
 },
 {
 "id": "67b2c12693",
@@ -23097,8 +28351,16 @@
 "id": "83003a98f8",
 "s": "Achtentwintig zevenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Achtentwintig zevenentwintig???",
+"81": "Achtentwintig zevenentwintig?!",
+"82": "Achtentwintig zevenentwintig???"
+}
 },
 {
 "id": "367f616b7b",
@@ -23111,8 +28373,16 @@
 "id": "18fd67a1d1",
 "s": "Achtentwintig achtentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Achtentwintig achtentwintig???",
+"81": "Achtentwintig achtentwintig?!",
+"82": "Achtentwintig achtentwintig???"
+}
 },
 {
 "id": "a14d5d8e16",
@@ -23125,8 +28395,16 @@
 "id": "221343186e",
 "s": "Achtentwintig negenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Achtentwintig negenentwintig???",
+"81": "Achtentwintig negenentwintig?!",
+"82": "Achtentwintig negenentwintig???"
+}
 },
 {
 "id": "b3822386fd",
@@ -23139,8 +28417,16 @@
 "id": "2598a10fb2",
 "s": "Achtentwintig dertig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Achtentwintig dertig???",
+"81": "Achtentwintig dertig?!",
+"82": "Achtentwintig dertig???"
+}
 },
 {
 "id": "669d3e0beb",
@@ -23160,8 +28446,16 @@
 "id": "5d696f0a95",
 "s": "Negenentwintig zevenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negenentwintig zevenentwintig???",
+"81": "Negenentwintig zevenentwintig?!",
+"82": "Negenentwintig zevenentwintig???"
+}
 },
 {
 "id": "a7938c7138",
@@ -23188,8 +28482,16 @@
 "id": "753ea04b7b",
 "s": "Negenentwintig negenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negenentwintig negenentwintig???",
+"81": "Negenentwintig negenentwintig?!",
+"82": "Negenentwintig negenentwintig???"
+}
 },
 {
 "id": "40e9d15143",
@@ -23202,8 +28504,16 @@
 "id": "91a96b26fb",
 "s": "Negenentwintig dertig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Negenentwintig dertig???",
+"81": "Negenentwintig dertig?!",
+"82": "Negenentwintig dertig???"
+}
 },
 {
 "id": "3aaf93b014",
@@ -23223,15 +28533,31 @@
 "id": "746a75be12",
 "s": "Dertig negenentwintig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dertig negenentwintig???",
+"81": "Dertig negenentwintig?!",
+"82": "Dertig negenentwintig???"
+}
 },
 {
 "id": "73dc5dbbea",
 "s": "Dertig dertig?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Dertig dertig???",
+"81": "Dertig dertig?!",
+"82": "Dertig dertig???"
+}
 },
 {
 "id": "2313d9d74d",
@@ -23308,8 +28634,16 @@
 "id": "806ded2d91",
 "s": "Wie het vijftiende punt maakt, wint?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie het vijftiende punt maakt, wint???",
+"81": "Wie het vijftiende punt maakt, wint?!",
+"82": "Wie het vijftiende punt maakt, wint???"
+}
 },
 {
 "id": "6bffd4bbfd",
@@ -23728,15 +29062,31 @@
 "id": "8b2e784223",
 "s": "Wie het eerst vijftien heeft?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie het eerst vijftien heeft???",
+"81": "Wie het eerst vijftien heeft?!",
+"82": "Wie het eerst vijftien heeft???"
+}
 },
 {
 "id": "2ee4085a95",
 "s": "Wie het eenentwintigste punt maakt, wint?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie het eenentwintigste punt maakt, wint???",
+"81": "Wie het eenentwintigste punt maakt, wint?!",
+"82": "Wie het eenentwintigste punt maakt, wint???"
+}
 },
 {
 "id": "0cb49f6847",
@@ -24214,15 +29564,31 @@
 "id": "1697d6efed",
 "s": "Wie het eerst eenentwintig heeft?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie het eerst eenentwintig heeft???",
+"81": "Wie het eerst eenentwintig heeft?!",
+"82": "Wie het eerst eenentwintig heeft???"
+}
 },
 {
 "id": "0c0715035e",
 "s": "Wie het dertigste punt maakt, wint?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wie het dertigste punt maakt, wint???",
+"81": "Wie het dertigste punt maakt, wint?!",
+"82": "Wie het dertigste punt maakt, wint???"
+}
 },
 {
 "id": "ff3eb7402c",
@@ -24979,8 +30345,16 @@
 "id": "9a0f1b6e2b",
 "s": "Wanneer is de set nu uit?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wanneer is de set nu uit???",
+"81": "Wanneer is de set nu uit?!",
+"82": "Wanneer is de set nu uit???"
+}
 },
 {
 "id": "5795f0c6c0",
@@ -25000,8 +30374,16 @@
 "id": "844eed5e9d",
 "s": "Wat roep je als scheidsrechter?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wat roep je als scheidsrechter???",
+"81": "Wat roep je als scheidsrechter?!",
+"82": "Wat roep je als scheidsrechter???"
+}
 },
 {
 "id": "416aab2b14",
@@ -25021,64 +30403,136 @@
 "id": "025075cb31",
 "s": "Na het volgende punt?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Na het volgende punt???",
+"81": "Na het volgende punt?!",
+"82": "Na het volgende punt???"
+}
 },
 {
 "id": "06369b3651",
 "s": "Hooguit zestig seconden pauze?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Hooguit zestig seconden pauze???",
+"81": "Hooguit zestig seconden pauze?!",
+"82": "Hooguit zestig seconden pauze???"
+}
 },
 {
 "id": "4dda069fb6",
 "s": "Hooguit twee minuten pauze?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Hooguit twee minuten pauze???",
+"81": "Hooguit twee minuten pauze?!",
+"82": "Hooguit twee minuten pauze???"
+}
 },
 {
 "id": "83d5fc75ef",
 "s": "Geen pauze, doorspelen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Geen pauze, doorspelen???",
+"81": "Geen pauze, doorspelen?!",
+"82": "Geen pauze, doorspelen???"
+}
 },
 {
 "id": "785870c2a3",
 "s": "Wat mag er nu?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wat mag er nu???",
+"81": "Wat mag er nu?!",
+"82": "Wat mag er nu???"
+}
 },
 {
 "id": "1b8a8ede04",
 "s": "Je mag even pauzeren. Hoe lang mag dat?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Je mag even pauzeren. Hoe lang mag dat???",
+"81": "Je mag even pauzeren. Hoe lang mag dat?!",
+"82": "Je mag even pauzeren. Hoe lang mag dat???"
+}
 },
 {
 "id": "683abe8c43",
 "s": "Hooguit zestig seconden?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Hooguit zestig seconden???",
+"81": "Hooguit zestig seconden?!",
+"82": "Hooguit zestig seconden???"
+}
 },
 {
 "id": "4b09a6696f",
 "s": "Hooguit twee minuten?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Hooguit twee minuten???",
+"81": "Hooguit twee minuten?!",
+"82": "Hooguit twee minuten???"
+}
 },
 {
 "id": "46a7affe9b",
 "s": "Zo lang als je wilt?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Zo lang als je wilt???",
+"81": "Zo lang als je wilt?!",
+"82": "Zo lang als je wilt???"
+}
 },
 {
 "id": "41fa5452f4",
@@ -25091,29 +30545,61 @@
 "id": "a1f4c13e78",
 "s": "Doorspelen tot twee punten verschil?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Doorspelen tot twee punten verschil???",
+"81": "Doorspelen tot twee punten verschil?!",
+"82": "Doorspelen tot twee punten verschil???"
+}
 },
 {
 "id": "360a118986",
 "s": "De set wordt opnieuw gespeeld?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "De set wordt opnieuw gespeeld???",
+"81": "De set wordt opnieuw gespeeld?!",
+"82": "De set wordt opnieuw gespeeld???"
+}
 },
 {
 "id": "9241f39219",
 "s": "Wat gebeurt er nu?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wat gebeurt er nu???",
+"81": "Wat gebeurt er nu?!",
+"82": "Wat gebeurt er nu???"
+}
 },
 {
 "id": "3c0fb5efae",
 "s": "Wanneer win je de set nu?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Wanneer win je de set nu???",
+"81": "Wanneer win je de set nu?!",
+"82": "Wanneer win je de set nu???"
+}
 },
 {
 "id": "f6d6912acb",
@@ -25121,8 +30607,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+80,
+81,
+82
+],
+"v": {
+"80": "Ik serveer???",
+"81": "Ik serveer?!",
+"82": "Ik serveer???"
+}
 },
 {
 "id": "64607775c0",
@@ -25137,22 +30631,46 @@
 "id": "9d71360361",
 "s": "Ik kies een kant?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Ik kies een kant???",
+"81": "Ik kies een kant?!",
+"82": "Ik kies een kant???"
+}
 },
 {
 "id": "dab7f1229e",
 "s": "Serveren of ontvangen?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Serveren of ontvangen???",
+"81": "Serveren of ontvangen?!",
+"82": "Serveren of ontvangen???"
+}
 },
 {
 "id": "32a85f36b5",
 "s": "Ook een kant?",
 "n": [
-1
-]
+1,
+80,
+81,
+82
+],
+"v": {
+"80": "Ook een kant???",
+"81": "Ook een kant?!",
+"82": "Ook een kant???"
+}
 },
 {
 "id": "3bc22a75c7",
@@ -25161,8 +30679,16 @@
 1,
 2,
 3,
-4
-]
+4,
+80,
+81,
+82
+],
+"v": {
+"80": "Niets???",
+"81": "Niets?!",
+"82": "Niets???"
+}
 },
 {
 "id": "389932be0b",

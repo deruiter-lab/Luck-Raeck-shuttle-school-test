@@ -18,8 +18,8 @@ R = json.load(open(uit, encoding='utf-8')) if os.path.exists(uit) else {}
 ids = json.load(open('stemmen/luister.json', encoding='utf-8'))[deel::delen]
 model = WhisperModel('large-v3-turbo', device='cpu', compute_type='int8', cpu_threads=4)
 begin = time.time()
-for i in ids:
-    for pad in sorted(glob.glob(f'bree/{i}-*.mp3')):
+for i in ids:  # een id (alle pogingen) of een losse poging id-nummer
+    for pad in sorted(glob.glob(f'bree/{i}.mp3' if '-' in i else f'bree/{i}-*.mp3')):
         naam = os.path.basename(pad)[:-4]
         if naam in R:
             continue

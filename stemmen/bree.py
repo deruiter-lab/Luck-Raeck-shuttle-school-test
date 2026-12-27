@@ -17,7 +17,7 @@ UIT, BEGIN, MAXTIJD = 'bree', time.time(), 330 * 60
 os.makedirs(UIT, exist_ok=True)
 TF = f'{UIT}/tekst.json'
 tekst = json.load(open(TF, encoding='utf-8')) if os.path.exists(TF) else {}
-slot, stop, fouten = threading.Lock(), threading.Event(), {}
+slot, stop, stt_op, fouten = threading.Lock(), threading.Event(), threading.Event(), {}
 
 
 class Tempo:
@@ -104,7 +104,7 @@ def neem(o, i):
             with open(pad + '.deel', 'wb') as f:
                 f.write(mp3)
             os.replace(pad + '.deel', pad)
-        if naam not in tekst:
+        if naam not in tekst and not stt_op.is_set():
             wav = ff(['-i', pad, '-af', 'adelay=400,apad=pad_dur=0.6', '-ar', '16000', '-ac', '1', '-c:a', 'pcm_s16le', '-f', 'wav', '-'], None)
             r = haal(stt, STT, wav, {'Accept': 'application/json',
                                      'Content-Type': 'audio/wav; codecs=audio/pcm; samplerate=16000'})
@@ -115,6 +115,8 @@ def neem(o, i):
                 tekst[naam] = {'t': b.get('Lexical', ''), 'z': b.get('Confidence'),
                                'w': [[w['Word'], round(w['Offset'] / 1e7 - .4, 2), round(w['Duration'] / 1e7, 2)] for w in b.get('Words', [])]}
     except Exception as e:
+        if 'Quota exceeded' in str(e):  # gratis uitschrijven van Azure is op: alleen nog inspreken, controle met luister.py
+            stt_op.set()
         fouten[naam] = str(e)[:200]
 
 
