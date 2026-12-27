@@ -561,8 +561,16 @@
 "id": "4f640f4f16",
 "s": "Op de lijn is in! De shuttle valt bij Oranje, dus Blauw wint.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Op de lijn is \"in\"! De shuttle valt bij Oranje, dus Blauw wint.",
+"102": "Op de lijn is IN! De shuttle valt bij Oranje, dus Blauw wint.",
+"103": "Op de lijn is ín! De shuttle valt bij Oranje, dus Blauw wint."
+}
 },
 {
 "id": "bed5c21a52",
@@ -612,8 +620,16 @@
 "id": "8339bdda29",
 "s": "De lijn hoort erbij, dus op de lijn is in!",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "De lijn hoort erbij, dus op de lijn is \"in\"!",
+"102": "De lijn hoort erbij, dus op de lijn is IN!",
+"103": "De lijn hoort erbij, dus op de lijn is ín!"
+}
 },
 {
 "id": "27dee0eace",
@@ -626,8 +642,16 @@
 "id": "ba8af38477",
 "s": "Een shuttle heeft een ronde dop en kan echte veertjes hebben. Onze shuttles zijn niet van echte veren maar van plastic gemaakt. Het plastic deel wordt ook wel de rok genoemd. Herken jij er géén rok in? Nou, tik er dan maar eens op!",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Een shuttle heeft een ronde dop en kan echte veertjes hebben. Onze shuttles zijn niet van echte veeren maar van plastic gemaakt. Het plastic deel wordt ook wel de rok genoemd. Herken jij er géén rok in? Nou, tik er dan maar eens op!",
+"102": "Een shuttle heeft een ronde dop en kan echte veertjes hebben. Onze shuttles zijn niet van echte veren maar van plastic gemaakt. Het plastic deel wordt ook wel de rok genoemd. Herken jij er géén rok in? Nou, tik er dan maar eens op!",
+"103": "Een shuttle heeft een ronde dop en kan echte veertjes hebben. Onze shuttles zijn niet van echte veerun maar van plastic gemaakt. Het plastic deel wordt ook wel de rok genoemd. Herken jij er géén rok in? Nou, tik er dan maar eens op!"
+}
 },
 {
 "id": "4dccb0b1a5",
@@ -1291,12 +1315,20 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103,
+104
 ],
 "v": {
 "80": "Kon iemand er iets aan doen? Of gebeurde er iets geks, van buitenaf???",
 "81": "Kon iemand er iets aan doen? Of gebeurde er iets geks, van buitenaf?!",
-"82": "Kon iemand er iets aan doen? Of gebeurde er iets geks, van buitenaf???"
+"82": "Kon iemand er iets aan doen? Of gebeurde er iets geks, van buitenaf???",
+"101": "Kon iemand er iets aan doen? Of gebeurde er iets geks, van buitenaf?",
+"102": "Kon iemand er iets aan doen? Of gebeurde er iets geks, van buitenaf?",
+"103": "Kon iemand er iets aan doen? Of gebeurde er iets geks, van buitenaf???",
+"104": "Kon iemand er iets aan doen? Of gebeurde er iets geks, van buitenaf?!"
 }
 },
 {
@@ -1715,8 +1747,16 @@
 "id": "e0af559c72",
 "s": "Sla je met je handpalm naar de shuttle, zoals bij een high five? Dat heet forehand, de binnenkant van je hand beweegt naar voren. Sla je met de rug van je hand naar de shuttle? Dat heet backhand, de binnenkant van je hand beweegt naar achteren.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Sla je met je handpalm naar de shuttle, zoals bij een high five? Dat heet foorhend, de binnenkant van je hand beweegt naar voren. Sla je met de rug van je hand naar de shuttle? Dat heet bekhend, de binnenkant van je hand beweegt naar achteren.",
+"102": "Sla je met je handpalm naar de shuttle, zoals bij een high five? Dat heet foor-hend, de binnenkant van je hand beweegt naar voren. Sla je met de rug van je hand naar de shuttle? Dat heet bek-hend, de binnenkant van je hand beweegt naar achteren.",
+"103": "Sla je met je handpalm naar de shuttle, zoals bij een high five? Dat heet forehend, de binnenkant van je hand beweegt naar voren. Sla je met de rug van je hand naar de shuttle? Dat heet backhend, de binnenkant van je hand beweegt naar achteren."
+}
 },
 {
 "id": "4bd6d67765",
@@ -1810,8 +1850,18 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Je slaat met je handpalm naar de shuttle. Dat is een foorhend. Is dat \"waar\" of \"niet\" waar?",
+"102": "Je slaat met je handpalm naar de shuttle. Dat is een foor-hend. Is dat WAAR, of NIET waar?",
+"103": "Je slaat met je handpalm naar de shuttle. Dat is een forehend. Is dat \"waar\"... of \"niet\" waar???",
+"104": "Je slaat met je handpalm naar de shuttle. Dat is een foorhent. Is dat WAAR of NIET waar??"
+}
 },
 {
 "id": "183bc172fc",
@@ -1820,8 +1870,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Klopt! Handpalm naar de shuttle is foorhend. Met de rug van je hand naar de shuttle is bekhend.",
+"102": "Klopt! Handpalm naar de shuttle is foor-hend. Met de rug van je hand naar de shuttle is bek-hend.",
+"103": "Klopt! Handpalm naar de shuttle is forehend. Met de rug van je hand naar de shuttle is backhend."
+}
 },
 {
 "id": "eeb2a32af7",
@@ -1922,8 +1980,18 @@
 "id": "85d3c83753",
 "s": "In niveau twee leer je hoe je echt samen een rally speelt.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "In niveau twee leer je hoe je echt samen 'n rally speelt.",
+"102": "In niveau twee leer je hoe je echt samen un rally speelt.",
+"103": "In niveau twee leer je hoe je echt samen n rally speelt.",
+"104": "In niveau twee leer je hoe je echt samen een  rally speelt."
+}
 },
 {
 "id": "84478fc232",
@@ -2233,15 +2301,31 @@
 "id": "e9f1621a1d",
 "s": "De shuttle valt binnen het oranje vak, dus hij is in!",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "De shuttle valt binnen het oranje vak, dus hij is \"in\"!",
+"102": "De shuttle valt binnen het oranje vak, dus hij is IN!",
+"103": "De shuttle valt binnen het oranje vak, dus hij is ín!"
+}
 },
 {
 "id": "c81c4a01e7",
 "s": "Het dopje landt precies op de lijn. De lijn hoort bij het vak, dus hij is in!",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Het dopje landt precies op de lijn. De lijn hoort bij het vak, dus hij is \"in\"!",
+"102": "Het dopje landt precies op de lijn. De lijn hoort bij het vak, dus hij is IN!",
+"103": "Het dopje landt precies op de lijn. De lijn hoort bij het vak, dus hij is ín!"
+}
 },
 {
 "id": "79df13c40f",
@@ -2300,8 +2384,16 @@
 "id": "3f40b6cadf",
 "s": "Na de service telt de hele dubbelspelbaan mee, dus helemaal tot de buitenste lijnen, aan de zijkant én achteraan.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Na de service telt de hele dubbelspelbaan mee, dus helemaal tot de buitenste lijnen, aan de zijkant \"en\" achteraan.",
+"102": "Na de service telt de hele dubbelspelbaan mee, dus helemaal tot de buitenste lijnen, aan de zijkant èn achteraan.",
+"103": "Na de service telt de hele dubbelspelbaan mee, dus helemaal tot de buitenste lijnen, aan de zijkant EN achteraan."
+}
 },
 {
 "id": "dcdb957fb4",
@@ -2415,12 +2507,20 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103,
+104
 ],
 "v": {
 "80": "Bij de service in enkel???",
 "81": "Bij de service in enkel?!",
-"82": "Bij de service in enkel???"
+"82": "Bij de service in enkel???",
+"101": "Bij de service in enkel?",
+"102": "Bij de service in enkel?",
+"103": "Bij de service in enkel???",
+"104": "Bij de service in enkel?!"
 }
 },
 {
@@ -2450,8 +2550,18 @@
 "id": "0d58070847",
 "s": "Je staat in het vak, en niet op de lijnen. Dat geldt voor jou én voor de ontvanger.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Je staat in het vak, en niet op de lijnen. Dat geldt voor jou \"en\" voor de ontvanger.",
+"102": "Je staat in het vak, en niet op de lijnen. Dat geldt voor jou èn voor de ontvanger.",
+"103": "Je staat in het vak, en niet op de lijnen. Dat geldt voor jou EN voor de ontvanger.",
+"104": "Je staat in het vak, en niet op de lijnen. Dat geldt voor jou \"en\" voor de ontvanger."
+}
 },
 {
 "id": "4b1e0f59d6",
@@ -2528,12 +2638,20 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103,
+104
 ],
 "v": {
 "80": "Denk aan het woord schuin. En wat doe je met de lijnen van je vak???",
 "81": "Denk aan het woord schuin. En wat doe je met de lijnen van je vak?!",
-"82": "Denk aan het woord schuin. En wat doe je met de lijnen van je vak???"
+"82": "Denk aan het woord schuin. En wat doe je met de lijnen van je vak???",
+"101": "Denk aan het woord schuin. En wat doe je met de lijnen van je vak?",
+"102": "Denk aan het woord schuin. En wat doe je met de lijnen van je vak?",
+"103": "Denk aan het woord schuin. En wat doe je met de lijnen van je vak???",
+"104": "Denk aan het woord schuin. En wat doe je met de lijnen van je vak?!"
 }
 },
 {
@@ -2620,8 +2738,16 @@
 "id": "2e967f4e06",
 "s": "Wij spelen tot eenentwintig. Een set is pas voorbij als iemand eenentwintig punten haalt én minstens twee punten meer heeft dan de ander.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Wij spelen tot eenentwintig. Een set is pas voorbij als iemand eenentwintig punten haalt \"en\" minstens twee punten meer heeft dan de ander.",
+"102": "Wij spelen tot eenentwintig. Een set is pas voorbij als iemand eenentwintig punten haalt èn minstens twee punten meer heeft dan de ander.",
+"103": "Wij spelen tot eenentwintig. Een set is pas voorbij als iemand eenentwintig punten haalt EN minstens twee punten meer heeft dan de ander."
+}
 },
 {
 "id": "6fd6b3e9e4",
@@ -2835,8 +2961,18 @@
 "id": "c01c88cb58",
 "s": "Bij negenentwintig negenentwintig wint wie als eerste dertig punten haalt. Verder dan dertig ga je nooit.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Bij negenentwintig negenentwintig wint wie als eerste dertig punten haalt. Verder dan dertig ga je nooit.",
+"102": "Bij negenentwintig negenentwintig wint wie als eerste dertig punten haalt. Verder dan dertig ga je nooit.",
+"103": "Bij negenentwintig negenentwintig wint wie als eerste dertig punten haalt. Verder dan dertig ga je nooit.",
+"104": "Bij negenentwintig negenentwintig wint wie als eerste dertig punten haalt. Verder dan dertig ga je nooit."
+}
 },
 {
 "id": "82e4238ecc",
@@ -2849,8 +2985,18 @@
 "id": "6fe500bca7",
 "s": "Sla je de shuttle uit, dus buiten de lijnen? Dan is dat jouw fout en krijgt de ander het punt.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Sla je de shuttle uit, dus buiten de lijnen? Dan is dat \"jouw\" fout en krijgt de ander het punt.",
+"102": "Sla je de shuttle uit, dus buiten de lijnen? Dan is dat 'jouw' fout en krijgt de ander het punt.",
+"103": "Sla je de shuttle uit, dus buiten de lijnen? Dan is dat \"jouw\" fout en krijgt de ander het punt.",
+"104": "Sla je de shuttle uit, dus buiten de lijnen? Dan is dat “jouw” fout en krijgt de ander het punt."
+}
 },
 {
 "id": "e95ac6caa8",
@@ -2937,12 +3083,20 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103,
+104
 ],
 "v": {
 "80": "Hoe vaak mag één speler de shuttle raken? En waar moet de shuttle landen???",
 "81": "Hoe vaak mag één speler de shuttle raken? En waar moet de shuttle landen?!",
-"82": "Hoe vaak mag één speler de shuttle raken? En waar moet de shuttle landen???"
+"82": "Hoe vaak mag één speler de shuttle raken? En waar moet de shuttle landen???",
+"101": "Hoe vaak mag één speler de shuttle raken? En waar moet de shuttle landen?",
+"102": "Hoe vaak mag één speler de shuttle raken? En waar moet de shuttle landen?",
+"103": "Hoe vaak mag één speler de shuttle raken? En waar moet de shuttle landen???",
+"104": "Hoe vaak mag één speler de shuttle raken? En waar moet de shuttle landen?!"
 }
 },
 {
@@ -3032,8 +3186,18 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Wie probeert terug te slaan, was dus klaar. Het is \"geen\" let en de rally telt gewoon.",
+"102": "Wie probeert terug te slaan, was dus klaar. Het is GEEN let en de rally telt gewoon.",
+"103": "Wie probeert terug te slaan, was dus klaar. Het is \"geen\" let en de rally telt gewoon.",
+"104": "Wie probeert terug te slaan, was dus klaar. Het is \"GEEN\" let en de rally telt gewoon."
+}
 },
 {
 "id": "b1553ea733",
@@ -3073,12 +3237,20 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103,
+104
 ],
 "v": {
 "80": "Sam serveert schuin naar Mo. Wie mag de service terugslaan???",
 "81": "Sam serveert schuin naar Mo. Wie mag de service terugslaan?!",
-"82": "Sam serveert schuin naar Mo. Wie mag de service terugslaan???"
+"82": "Sam serveert schuin naar Mo. Wie mag de service terugslaan???",
+"101": "Samm serveert schuin naar Mo. Wie mag de service terugslaan?",
+"102": "Sàm serveert schuin naar Mo. Wie mag de service terugslaan?",
+"103": "Sahm serveert schuin naar Mo. Wie mag de service terugslaan???",
+"104": "Sam serveert schuin naar Mo. Wie mag de service terugslaan?!"
 }
 },
 {
@@ -3177,15 +3349,35 @@
 "id": "351b36a51e",
 "s": "Klopt! Per keer slaat één speler van het team.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Klopt! \"Per\" keer slaat één speler van het team.",
+"102": "Klopt! PER keer slaat één speler van het team.",
+"103": "Klopt! \"Per\" keer slaat één speler van het team.",
+"104": "Klopt! \"PER\" keer slaat één speler van het team."
+}
 },
 {
 "id": "d25e82e61a",
 "s": "De ander afleiden is fout. Dus niet roepen, niet zwaaien en geen gekke gebaren maken als de ander slaat.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De ander \"afleiden\" is fout. Dus niet roepen, niet zwaaien en geen gekke gebaren maken als de ander slaat.",
+"102": "De ander AFLEIDEN is fout. Dus niet roepen, niet zwaaien en geen gekke gebaren maken als de ander slaat.",
+"103": "De ander \"afleiden\" is fout. Dus niet roepen, niet zwaaien en geen gekke gebaren maken als de ander slaat.",
+"104": "De ander \"AFLEIDEN\" is fout. Dus niet roepen, niet zwaaien en geen gekke gebaren maken als de ander slaat."
+}
 },
 {
 "id": "4a7d9fd7e8",
@@ -3198,8 +3390,18 @@
 "id": "131e21ac21",
 "s": "Verlies je? Geef de ander dan toch een boks of een high-five. Win je? Dan lach je de ander natuurlijk niet uit.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Verlies je? Geef de ander dan toch een boks of een high-five. Win je? Dan lach je de ander natuurlijk niet uit.",
+"102": "Verlies je? Geef de ander dan toch een boks of een high-five. Win je? Dan lach je de ander natuurlijk niet uit.",
+"103": "Verlies je? Geef de ander dan toch een boks of een high-five. Win je? Dan lach je de ander natuurlijk niet uit.",
+"104": "Verlies je? Geef de ander dan toch een boks of een high-five. Win je? Dan lach je de ander natuurlijk niet uit."
+}
 },
 {
 "id": "c3d202c97a",
@@ -3212,8 +3414,18 @@
 "id": "543d563a36",
 "s": "De tegenstander opzettelijk afleiden mag niet, dus dit is een fout van Blauw.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De tegenstander opzettelijk afleiden \"mag\" niet, dus dit is een fout van Blauw.",
+"102": "De tegenstander opzettelijk afleiden MAG niet, dus dit is een fout van Blauw.",
+"103": "De tegenstander opzettelijk afleiden \"mag\" niet, dus dit is een fout van Blauw.",
+"104": "De tegenstander opzettelijk afleiden \"MAG\" niet, dus dit is een fout van Blauw."
+}
 },
 {
 "id": "a36878e802",
@@ -3270,15 +3482,35 @@
 "id": "4dd5c59210",
 "s": "Een lob sla je van onderaf hoog en ver naar achteren. Zo krijg jij tijd om terug te lopen.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Een lob sla je van onderaf hoog en ver naar achteren. Zo krijg \"jij\" tijd om terug te lopen.",
+"102": "Een lob sla je van onderaf hoog en ver naar achteren. Zo krijg 'jij' tijd om terug te lopen.",
+"103": "Een lob sla je van onderaf hoog en ver naar achteren. Zo krijg \"jij\" tijd om terug te lopen.",
+"104": "Een lob sla je van onderaf hoog en ver naar achteren. Zo krijg “jij” tijd om terug te lopen."
+}
 },
 {
 "id": "f70be8149b",
 "s": "Een drop sla je zacht, zodat de shuttle net over het net naar beneden valt. Dat is handig als de ander achterin staat.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Een drop sla je zacht, zodat de shuttle \"net\" over het net naar beneden valt. Dat is handig als de ander achterin staat.",
+"102": "Een drop sla je zacht, zodat de shuttle NET over het net naar beneden valt. Dat is handig als de ander achterin staat.",
+"103": "Een drop sla je zacht, zodat de shuttle \"net\" over het net naar beneden valt. Dat is handig als de ander achterin staat.",
+"104": "Een drop sla je zacht, zodat de shuttle \"NET\" over het net naar beneden valt. Dat is handig als de ander achterin staat."
+}
 },
 {
 "id": "6297227a27",
@@ -3287,12 +3519,20 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103,
+104
 ],
 "v": {
 "80": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob of drop???",
 "81": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob of drop?!",
-"82": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob of drop???"
+"82": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob of drop???",
+"101": "Kijk \"goed\" naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob of drop?",
+"102": "Kijk GOED naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob of drop?",
+"103": "Kijk \"goed\" naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob of drop???",
+"104": "Kijk \"GOED\" naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob of drop?!"
 }
 },
 {
@@ -3434,8 +3674,18 @@
 "id": "1de46cd95b",
 "s": "In niveau drie leer je zelf een partij enkelspel te spelen en te tellen.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "In niveau drie leer je zelf een partij enkelspel te spelen en te tellen.",
+"102": "In niveau drie leer je zelf een partij enkelspel te spelen en te tellen.",
+"103": "In niveau drie leer je zelf een partij enkelspel te spelen en te tellen.",
+"104": "In niveau drie leer je zelf een partij enkelspel te spelen en te tellen."
+}
 },
 {
 "id": "e376221401",
@@ -3472,8 +3722,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Drie nieuwe slagen, namelijk de clear, de smesh en de drive.",
+"102": "Drie nieuwe slagen, namelijk de clear, de smesj en de drive.",
+"103": "Drie nieuwe slagen, namelijk de clear, de smèsh en de drive."
+}
 },
 {
 "id": "1fc0ad8e35",
@@ -3738,8 +3996,16 @@
 "id": "d184e8c4af",
 "s": "Na de service telt de hele enkelspelbaan mee, dus ook het stuk vlak achter het net, en links én rechts van de middenlijn.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Na de service telt de hele enkelspelbaan mee, dus ook het stuk vlak achter het net, en links \"en\" rechts van de middenlijn.",
+"102": "Na de service telt de hele enkelspelbaan mee, dus ook het stuk vlak achter het net, en links èn rechts van de middenlijn.",
+"103": "Na de service telt de hele enkelspelbaan mee, dus ook het stuk vlak achter het net, en links EN rechts van de middenlijn."
+}
 },
 {
 "id": "4d6446c47b",
@@ -3766,15 +4032,35 @@
 "id": "15d1cfcb47",
 "s": "Heb jij een even score, zoals nul, twee, vier of zes? Dan serveer je vanuit je rechter vak. Nul telt ook als even.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Heb jij een \"even\" score, zoals nul, twee, vier of zes? Dan serveer je vanuit je rechter vak. Nul telt ook als even.",
+"102": "Heb jij een EVEN score, zoals nul, twee, vier of zes? Dan serveer je vanuit je rechter vak. Nul telt ook als even.",
+"103": "Heb jij een \"even\" score, zoals nul, twee, vier of zes? Dan serveer je vanuit je rechter vak. Nul telt ook als even.",
+"104": "Heb jij een \"EVEN\" score, zoals nul, twee, vier of zes? Dan serveer je vanuit je rechter vak. Nul telt ook als even."
+}
 },
 {
 "id": "d7c7007bff",
 "s": "Heb jij een oneven score, zoals één, drie, vijf of zeven? Dan serveer je vanuit je linker vak. Een tip: je kunt in tweetjes springen, net als op school.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Heb jij een oneven score, zoals \"één\", drie, vijf of zeven? Dan serveer je vanuit je linker vak. Een tip: je kunt in tweetjes springen, net als op school.",
+"102": "Heb jij een oneven score, zoals één, drie, vijf of zeven? Dan serveer je vanuit je linker vak. Een tip: je kunt in tweetjes springen, net als op school.",
+"103": "Heb jij een oneven score, zoals eén, drie, vijf of zeven? Dan serveer je vanuit je linker vak. Een tip: je kunt in tweetjes springen, net als op school.",
+"104": "Heb jij een oneven score, zoals ÉÉN, drie, vijf of zeven? Dan serveer je vanuit je linker vak. Een tip: je kunt in tweetjes springen, net als op school."
+}
 },
 {
 "id": "84b474f154",
@@ -3823,8 +4109,16 @@
 "id": "a610e67d25",
 "s": "Zeven is oneven, dus je serveert van links.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Zeven is \"oneven\", dus je serveert van links.",
+"102": "Zeven is ONEVEN, dus je serveert van links.",
+"103": "Zeven is \"oneven\", dus je serveert van links."
+}
 },
 {
 "id": "e2c1e7126c",
@@ -3837,8 +4131,16 @@
 "id": "f2579220f0",
 "s": "Vier is even, dus je serveert van rechts.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Vier is \"even\", dus je serveert van rechts.",
+"102": "Vier is EVEN, dus je serveert van rechts.",
+"103": "Vier is \"even\", dus je serveert van rechts."
+}
 },
 {
 "id": "a0d33ab603",
@@ -3886,8 +4188,18 @@
 "id": "f320546571",
 "s": "Even getallen krijg je als je in tweetjes springt vanaf nul. Hoorde even bij rechts of bij links?",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Even getallen krijg je als je in tweetjes springt vanaf nul. Hoorde \"even\" bij rechts of bij links?",
+"102": "Even getallen krijg je als je in tweetjes springt vanaf nul. Hoorde EVEN bij rechts of bij links?",
+"103": "Even getallen krijg je als je in tweetjes springt vanaf nul. Hoorde \"even\" bij rechts of bij links???",
+"104": "Even getallen krijg je als je in tweetjes springt vanaf nul. Hoorde \"EVEN\" bij rechts of bij links?!"
+}
 },
 {
 "id": "a7276c26c2",
@@ -3931,8 +4243,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "De service landt tussen het net en de voorste serveerlijn. Dat is goed. Is dat \"waar\" of \"niet\" waar?",
+"102": "De service landt tussen het net en de voorste serveerlijn. Dat is goed. Is dat WAAR, of NIET waar?",
+"103": "De service landt tussen het net en de voorste serveerlijn. Dat is goed. Is dat \"waar\"... of \"niet\" waar???"
+}
 },
 {
 "id": "be59f5de16",
@@ -3962,8 +4282,16 @@
 "id": "5ec42118ae",
 "s": "Wie de rally wint, krijgt het punt én serveert. Bij een even score is dat van rechts en bij oneven van links. De serveerder noemt eerst zijn eigen punten. Bij een let verandert er niets. De set is klaar bij eenentwintig met twee punten verschil, en uiterlijk bij dertig.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Wie de rally wint, krijgt het punt \"en\" serveert. Bij een even score is dat van rechts en bij oneven van links. De serveerder noemt eerst zijn eigen punten. Bij een let verandert er niets. De set is klaar bij eenentwintig met twee punten verschil, en uiterlijk bij dertig.",
+"102": "Wie de rally wint, krijgt het punt èn serveert. Bij een even score is dat van rechts en bij oneven van links. De serveerder noemt eerst zijn eigen punten. Bij een let verandert er niets. De set is klaar bij eenentwintig met twee punten verschil, en uiterlijk bij dertig.",
+"103": "Wie de rally wint, krijgt het punt EN serveert. Bij een even score is dat van rechts en bij oneven van links. De serveerder noemt eerst zijn eigen punten. Bij een let verandert er niets. De set is klaar bij eenentwintig met twee punten verschil, en uiterlijk bij dertig."
+}
 },
 {
 "id": "2808415d4f",
@@ -4024,8 +4352,18 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Wie won de rally? Die krijgt het punt, mag serveren en noemt zijn eigen punten eerst.",
+"102": "Wie won de rally? Die krijgt het punt, mag serveren en noemt zijn eigen punten eerst.",
+"103": "Wie won de rally? Die krijgt het punt, mag serveren en noemt zijn eigen punten eerst.",
+"104": "Wie won de rally? Die krijgt het punt, mag serveren en noemt zijn eigen punten eerst."
+}
 },
 {
 "id": "33b172de47",
@@ -4113,22 +4451,52 @@
 "id": "4a09c365b4",
 "s": "Het is fout als de shuttle buiten de lijnen valt, niet over het net gaat, of het plafond of de muur raakt.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Het is fout als de shuttle buiten de lijnen valt, niet over het net gaat, of het plafon of de muur raakt.",
+"102": "Het is fout als de shuttle buiten de lijnen valt, niet over het net gaat, of het plafón of de muur raakt.",
+"103": "Het is fout als de shuttle buiten de lijnen valt, niet over het net gaat, of het plaffon of de muur raakt.",
+"104": "Het is fout als de shuttle buiten de lijnen valt, niet over het net gaat, of het plafon of de muur raakt."
+}
 },
 {
 "id": "0868aa92ad",
 "s": "Het is ook fout als de shuttle een lichaam of kleren raakt, of als iemand het net raakt.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Het is \"ook\" fout als de shuttle een lichaam of kleren raakt, of als iemand het net raakt.",
+"102": "Het is OOK fout als de shuttle een lichaam of kleren raakt, of als iemand het net raakt.",
+"103": "Het is \"ook\" fout als de shuttle een lichaam of kleren raakt, of als iemand het net raakt.",
+"104": "Het is \"OOK\" fout als de shuttle een lichaam of kleren raakt, of als iemand het net raakt."
+}
 },
 {
 "id": "8222e03674",
 "s": "Oranje slaat de shuttle en hij raakt de arm van Blauw. Wat beslis jij? Fout, géén fout, of let?",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Oranje slaat de shuttle en hij raakt de arm van Blauw. Wat beslis \"jij\"? Fout, géén fout, of let?",
+"102": "Oranje slaat de shuttle en hij raakt de arm van Blauw. Wat beslis 'jij'? Fout, géén fout, of let?",
+"103": "Oranje slaat de shuttle en hij raakt de arm van Blauw. Wat beslis \"jij\"? Fout, géén fout, of let???",
+"104": "Oranje slaat de shuttle en hij raakt de arm van Blauw. Wat beslis “jij”? Fout, géén fout, of let?!"
+}
 },
 {
 "id": "ab9ee3d56d",
@@ -4141,15 +4509,35 @@
 "id": "54de84685e",
 "s": "Blauw slaat de shuttle zo hoog dat hij het plafond raakt. Wat beslis jij? Fout, géén fout, of let?",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Blauw slaat de shuttle zo hoog dat hij het plafon raakt. Wat beslis jij? Fout, géén fout, of let?",
+"102": "Blauw slaat de shuttle zo hoog dat hij het plafón raakt. Wat beslis jij? Fout, géén fout, of let?",
+"103": "Blauw slaat de shuttle zo hoog dat hij het plaffon raakt. Wat beslis jij? Fout, géén fout, of let???",
+"104": "Blauw slaat de shuttle zo hoog dat hij het plafon raakt. Wat beslis jij? Fout, géén fout, of let?!"
+}
 },
 {
 "id": "9e65368acd",
 "s": "Het plafond of de muur raken is fout. Het punt gaat nu naar Oranje.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Het plafon of de muur raken is fout. Het punt gaat nu naar Oranje.",
+"102": "Het plafón of de muur raken is fout. Het punt gaat nu naar Oranje.",
+"103": "Het plaffon of de muur raken is fout. Het punt gaat nu naar Oranje.",
+"104": "Het plafon of de muur raken is fout. Het punt gaat nu naar Oranje."
+}
 },
 {
 "id": "83bc7a2760",
@@ -4176,8 +4564,18 @@
 "id": "ed4abb2c43",
 "s": "Op de lijn is in. Blauw deed dus niets fout en er is geen let. Het punt gaat nu naar Blauw.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Op de lijn is \"in\". Blauw deed dus niets fout en er is geen let. Het punt gaat nu naar Blauw.",
+"102": "Op de lijn is IN. Blauw deed dus niets fout en er is geen let. Het punt gaat nu naar Blauw.",
+"103": "Op de lijn is ín. Blauw deed dus niets fout en er is geen let. Het punt gaat nu naar Blauw.",
+"104": "Op de lijn is \"in\". Blauw deed dus niets fout en er is geen let. Het punt gaat nu naar Blauw."
+}
 },
 {
 "id": "610453c2f7",
@@ -4428,8 +4826,16 @@
 "id": "5cc2efb23c",
 "s": "Negen is oneven, dus je serveert van links.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Negen is \"oneven\", dus je serveert van links.",
+"102": "Negen is ONEVEN, dus je serveert van links.",
+"103": "Negen is \"oneven\", dus je serveert van links."
+}
 },
 {
 "id": "289de0809b",
@@ -4442,15 +4848,33 @@
 "id": "566f0ac241",
 "s": "Twee is even, dus je serveert van rechts.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Twee is \"even\", dus je serveert van rechts.",
+"102": "Twee is EVEN, dus je serveert van rechts.",
+"103": "Twee is \"even\", dus je serveert van rechts."
+}
 },
 {
 "id": "4f7391bea8",
 "s": "De service landt in het oranje vak, schuin tegenover je, dus hij is in!",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De service landt in het oranje vak, schuin tegenover je, dus hij is \"in\"!",
+"102": "De service landt in het oranje vak, schuin tegenover je, dus hij is IN!",
+"103": "De service landt in het oranje vak, schuin tegenover je, dus hij is ín!",
+"104": "De service landt in het oranje vak, schuin tegenover je, dus hij is \"in\"!"
+}
 },
 {
 "id": "93dd683e45",
@@ -4594,8 +5018,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Een smesh sla je bovenhands, hard en steil naar beneden. Dat is de snelste slag.",
+"102": "Een smesj sla je bovenhands, hard en steil naar beneden. Dat is de snelste slag.",
+"103": "Een smèsh sla je bovenhands, hard en steil naar beneden. Dat is de snelste slag."
+}
 },
 {
 "id": "38e456735c",
@@ -4633,12 +5065,18 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103
 ],
 "v": {
 "80": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Drive, clear of smash???",
 "81": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Drive, clear of smash?!",
-"82": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Drive, clear of smash???"
+"82": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Drive, clear of smash???",
+"101": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Drive, clear of smesh?",
+"102": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Drive, clear of smesj?",
+"103": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Drive, clear of smèsh???"
 }
 },
 {
@@ -4648,8 +5086,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Dit is een smesh. Die sla je bovenhands, hard en steil naar beneden.",
+"102": "Dit is een smesj. Die sla je bovenhands, hard en steil naar beneden.",
+"103": "Dit is een smèsh. Die sla je bovenhands, hard en steil naar beneden."
+}
 },
 {
 "id": "c7a26af3ae",
@@ -4658,12 +5104,18 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103
 ],
 "v": {
 "80": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob, drive of smash???",
 "81": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob, drive of smash?!",
-"82": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob, drive of smash???"
+"82": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob, drive of smash???",
+"101": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob, drive of smesh?",
+"102": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob, drive of smesj?",
+"103": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Lob, drive of smèsh???"
 }
 },
 {
@@ -4700,12 +5152,20 @@
 3,
 80,
 81,
-82
+82,
+101,
+102,
+103,
+104
 ],
 "v": {
 "80": "De smash???",
 "81": "De smash?!",
-"82": "De smash???"
+"82": "De smash???",
+"101": "De smesh?",
+"102": "De smesj?",
+"103": "De smèsh???",
+"104": "De smesh?!"
 }
 },
 {
@@ -4734,8 +5194,18 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De smesh is hard en steil.",
+"102": "De smesj is hard en steil.",
+"103": "De smèsh is hard en steil.",
+"104": "De smesh is hard en steil."
+}
 },
 {
 "id": "9c05f78a7f",
@@ -4810,15 +5280,35 @@
 "id": "2a46cc3a42",
 "s": "In niveau vijf komen de lastigste gevallen, en wie waar staat bij dubbelspel.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "In niveau vijf komen de lastigste gevallen, en wie \"waar\" staat bij dubbelspel.",
+"102": "In niveau vijf komen de lastigste gevallen, en wie WAAR staat bij dubbelspel.",
+"103": "In niveau vijf komen de lastigste gevallen, en wie \"waar\" staat bij dubbelspel.",
+"104": "In niveau vijf komen de lastigste gevallen, en wie \"WAAR\" staat bij dubbelspel."
+}
 },
 {
 "id": "1f26fb26dd",
 "s": "Om te bepalen wie er mag beginnen, doe je voor de partij de toss. Je gooit een shuttle omhoog boven het net. Naar wie de dop wijst, is de winnaar.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Om te bepalen wie er mag beginnen, doe je \"voor\" de partij de toss. Je gooit een shuttle omhoog boven het net. Naar wie de dop wijst, is de winnaar.",
+"102": "Om te bepalen wie er mag beginnen, doe je VOOR de partij de toss. Je gooit een shuttle omhoog boven het net. Naar wie de dop wijst, is de winnaar.",
+"103": "Om te bepalen wie er mag beginnen, doe je \"voor\" de partij de toss. Je gooit een shuttle omhoog boven het net. Naar wie de dop wijst, is de winnaar.",
+"104": "Om te bepalen wie er mag beginnen, doe je \"VOOR\" de partij de toss. Je gooit een shuttle omhoog boven het net. Naar wie de dop wijst, is de winnaar."
+}
 },
 {
 "id": "5be5fe76d2",
@@ -5047,8 +5537,18 @@
 "id": "44f192b1d8",
 "s": "Bij allebei moet de service schuin over het net en voorbij de voorste serveerlijn. En ook hier is op de lijn gewoon in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Bij allebei moet de service schuin over het net en voorbij de voorste serveerlijn. En ook hier is \"op\" de lijn gewoon in.",
+"102": "Bij allebei moet de service schuin over het net en voorbij de voorste serveerlijn. En ook hier is OP de lijn gewoon in.",
+"103": "Bij allebei moet de service schuin over het net en voorbij de voorste serveerlijn. En ook hier is \"op\" de lijn gewoon in.",
+"104": "Bij allebei moet de service schuin over het net en voorbij de voorste serveerlijn. En ook hier is \"OP\" de lijn gewoon in."
+}
 },
 {
 "id": "14fe8d1524",
@@ -5071,15 +5571,33 @@
 "id": "0f13429ce1",
 "s": "Na de service telt bij dubbelspel de hele dubbelspelbaan mee, dus ook de buitenste zijlijn én de achterste lijn.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Na de service telt bij dubbelspel de hele dubbelspelbaan mee, dus ook de buitenste zijlijn \"en\" de achterste lijn.",
+"102": "Na de service telt bij dubbelspel de hele dubbelspelbaan mee, dus ook de buitenste zijlijn èn de achterste lijn.",
+"103": "Na de service telt bij dubbelspel de hele dubbelspelbaan mee, dus ook de buitenste zijlijn EN de achterste lijn."
+}
 },
 {
 "id": "5359b756c7",
 "s": "Let op het verschil! Bij de service in het dubbelspel is een shuttle achter de achterste serveerlijn uit. Tijdens de rally is hij daar gewoon in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Let op het verschil! Bij de service in het dubbelspel is een shuttle achter de achterste serveerlijn \"uit\". Tijdens de rally is hij daar gewoon in.",
+"102": "Let op het verschil! Bij de service in het dubbelspel is een shuttle achter de achterste serveerlijn UIT. Tijdens de rally is hij daar gewoon in.",
+"103": "Let op het verschil! Bij de service in het dubbelspel is een shuttle achter de achterste serveerlijn \"uit\". Tijdens de rally is hij daar gewoon in.",
+"104": "Let op het verschil! Bij de service in het dubbelspel is een shuttle achter de achterste serveerlijn \"UIT\". Tijdens de rally is hij daar gewoon in."
+}
 },
 {
 "id": "7263983f35",
@@ -5311,15 +5829,35 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Blauw serveert. De shuttle raakt de net-rand en valt toch in het goede vak van Oranje. Wat beslis jij? Fout, géén fout, of let?",
+"102": "Blauw serveert. De shuttle raakt de nettrand en valt toch in het goede vak van Oranje. Wat beslis jij? Fout, géén fout, of let?",
+"103": "Blauw serveert. De shuttle raakt de net rand en valt toch in het goede vak van Oranje. Wat beslis jij? Fout, géén fout, of let???",
+"104": "Blauw serveert. De shuttle raakt de nètrand en valt toch in het goede vak van Oranje. Wat beslis jij? Fout, géén fout, of let?!"
+}
 },
 {
 "id": "c87bd29c7d",
 "s": "Over is over. Valt hij in het goede vak? Dan is de service gewoon goed, dus het is géén fout.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "\"Over\" is over. Valt hij in het goede vak? Dan is de service gewoon goed, dus het is géén fout.",
+"102": "OVER is over. Valt hij in het goede vak? Dan is de service gewoon goed, dus het is géén fout.",
+"103": "\"Over\" is over. Valt hij in het goede vak? Dan is de service gewoon goed, dus het is géén fout.",
+"104": "\"OVER\" is over. Valt hij in het goede vak? Dan is de service gewoon goed, dus het is géén fout."
+}
 },
 {
 "id": "a471a1ddab",
@@ -5328,15 +5866,33 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Serveerder \"en\" ontvanger staan in hun vak, en raken de lijnen niet aan.",
+"102": "Serveerder èn ontvanger staan in hun vak, en raken de lijnen niet aan.",
+"103": "Serveerder EN ontvanger staan in hun vak, en raken de lijnen niet aan."
+}
 },
 {
 "id": "790c35d1c0",
 "s": "Van allebei je voeten blijft een deel stil op de vloer, tot de service geslagen is. Dus geen stapje en geen sprongetje. Dat geldt voor de serveerder én de ontvanger.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Van allebei je voeten blijft een deel stil op de vloer, tot de service geslagen is. Dus geen stapje en geen sprongetje. Dat geldt voor de serveerder \"en\" de ontvanger.",
+"102": "Van allebei je voeten blijft een deel stil op de vloer, tot de service geslagen is. Dus geen stapje en geen sprongetje. Dat geldt voor de serveerder èn de ontvanger.",
+"103": "Van allebei je voeten blijft een deel stil op de vloer, tot de service geslagen is. Dus geen stapje en geen sprongetje. Dat geldt voor de serveerder EN de ontvanger.",
+"104": "Van allebei je voeten blijft een deel stil op de vloer, tot de service geslagen is. Dus geen stapje en geen sprongetje. Dat geldt voor de serveerder \"en\" de ontvanger."
+}
 },
 {
 "id": "d3341723e3",
@@ -5430,8 +5986,18 @@
 "id": "7677db01b2",
 "s": "Is een set voorbij? Dan roep je wie de set wint en met welke stand. Bijvoorbeeld: Set, Fleur, eenentwintig achttien.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Is een set voorbij? Dan roep je wie de set wint en met welke stand. \"Bijvoorbeeld\": Set, Fleur, eenentwintig achttien.",
+"102": "Is een set voorbij? Dan roep je wie de set wint en met welke stand. BIJVOORBEELD: Set, Fleur, eenentwintig achttien.",
+"103": "Is een set voorbij? Dan roep je wie de set wint en met welke stand. \"Bijvoorbeeld\": Set, Fleur, eenentwintig achttien.",
+"104": "Is een set voorbij? Dan roep je wie de set wint en met welke stand. \"BIJVOORBEELD\": Set, Fleur, eenentwintig achttien."
+}
 },
 {
 "id": "a356a130b8",
@@ -5476,22 +6042,50 @@
 "id": "f543ceeb0b",
 "s": "Raak het net en de palen niet aan. Dus niet met je racket, niet met je lichaam en niet met je kleren. Doorzwaaien over het net mag wel, als je de shuttle maar aan je eigen kant raakte.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Raak het net en de palen niet aan. Dus niet met je racket, niet met je lichaam en niet met je kleren. \"Doorzwaaien\" over het net mag wel, als je de shuttle maar aan je eigen kant raakte.",
+"102": "Raak het net en de palen niet aan. Dus niet met je racket, niet met je lichaam en niet met je kleren. DOORZWAAIEN over het net mag wel, als je de shuttle maar aan je eigen kant raakte.",
+"103": "Raak het net en de palen niet aan. Dus niet met je racket, niet met je lichaam en niet met je kleren. \"Doorzwaaien\" over het net mag wel, als je de shuttle maar aan je eigen kant raakte."
+}
 },
 {
 "id": "a29d4aaaf1",
 "s": "Je mag de shuttle niet twee keer raken. Raakt hij in één slag tegelijk de rand en de snaren? Dan mag dat wél. De shuttle vasthouden en wegslingeren mag niet.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Je mag de shuttle niet twee keer raken. Raakt hij in één slag tegelijk de rant en de snaren? Dan mag dat wél. De shuttle vasthouden en wegslingeren mag niet.",
+"102": "Je mag de shuttle niet twee keer raken. Raakt hij in één slag tegelijk de randt en de snaren? Dan mag dat wél. De shuttle vasthouden en wegslingeren mag niet.",
+"103": "Je mag de shuttle niet twee keer raken. Raakt hij in één slag tegelijk de ránd en de snaren? Dan mag dat wél. De shuttle vasthouden en wegslingeren mag niet.",
+"104": "Je mag de shuttle niet twee keer raken. Raakt hij in één slag tegelijk de rand en de snaren? Dan mag dat wél. De shuttle vasthouden en wegslingeren mag niet."
+}
 },
 {
 "id": "b496245ade",
 "s": "Je mag de ander niet hinderen of afleiden. Dus niet roepen, geen gekke gebaren maken en niet onder het net door storen.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Je mag de ander niet hinderen of afleiden. Dus niet roepen, \"geen\" gekke gebaren maken en niet onder het net door \"storen\".",
+"102": "Je mag de ander niet hinderen of afleiden. Dus niet roepen, GEEN gekke gebaren maken en niet onder het net door STOREN.",
+"103": "Je mag de ander niet hinderen of afleiden. Dus niet roepen, \"geen\" gekke gebaren maken en niet onder het net door \"storen\".",
+"104": "Je mag de ander niet hinderen of afleiden. Dus niet roepen, \"GEEN\" gekke gebaren maken en niet onder het net door \"STOREN\"."
+}
 },
 {
 "id": "5e2d0fa8e5",
@@ -5532,8 +6126,18 @@
 "id": "35f4ef525e",
 "s": "De shuttle raakt in één slag de rand en de snaren van het racket van Blauw, en gaat over het net. Wat beslis jij? Fout, géén fout, of let?",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De shuttle raakt in één slag de rant en de snaren van het racket van Blauw, en gaat over het net. Wat beslis jij? Fout, \"geen\" fout, of let?",
+"102": "De shuttle raakt in één slag de randt en de snaren van het racket van Blauw, en gaat over het net. Wat beslis jij? Fout, GEEN fout, of let?",
+"103": "De shuttle raakt in één slag de ránd en de snaren van het racket van Blauw, en gaat over het net. Wat beslis jij? Fout, \"geen\" fout, of let???",
+"104": "De shuttle raakt in één slag de rand en de snaren van het racket van Blauw, en gaat over het net. Wat beslis jij? Fout, geen fout, of let?!"
+}
 },
 {
 "id": "1179b62bf9",
@@ -5560,8 +6164,18 @@
 "id": "0417ee5a84",
 "s": "Raakt de shuttle tijdens de rally de netrand en valt hij toch over het net? Dan is dat géén fout en speel je gewoon door!",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Raakt de shuttle tijdens de rally de net-rand en valt hij toch over het net? Dan is dat géén fout en speel je gewoon door!",
+"102": "Raakt de shuttle tijdens de rally de nettrand en valt hij toch over het net? Dan is dat géén fout en speel je gewoon door!",
+"103": "Raakt de shuttle tijdens de rally de net rand en valt hij toch over het net? Dan is dat géén fout en speel je gewoon door!",
+"104": "Raakt de shuttle tijdens de rally de nètrand en valt hij toch over het net? Dan is dat géén fout en speel je gewoon door!"
+}
 },
 {
 "id": "752ea79708",
@@ -5574,8 +6188,18 @@
 "id": "7b088a184b",
 "s": "En raakt de shuttle het plafond? Dat is geen let, maar een fout.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "En raakt de shuttle het plafon? Dat is geen let, maar een fout.",
+"102": "En raakt de shuttle het plafón? Dat is geen let, maar een fout.",
+"103": "En raakt de shuttle het plaffon? Dat is geen let, maar een fout.",
+"104": "En raakt de shuttle het plafon? Dat is geen let, maar een fout."
+}
 },
 {
 "id": "40a9fb4a03",
@@ -5635,20 +6259,38 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103,
+104
 ],
 "v": {
 "80": "Tijdens de rally slaat Blauw de shuttle tegen de netrand. De shuttle valt toch over het net, naar de kant van Oranje. Wat beslis jij? Fout, géén fout, of let???",
 "81": "Tijdens de rally slaat Blauw de shuttle tegen de netrand. De shuttle valt toch over het net, naar de kant van Oranje. Wat beslis jij? Fout, géén fout, of let?!",
-"82": "Tijdens de rally slaat Blauw de shuttle tegen de netrand. De shuttle valt toch over het net, naar de kant van Oranje. Wat beslis jij? Fout, géén fout, of let???"
+"82": "Tijdens de rally slaat Blauw de shuttle tegen de netrand. De shuttle valt toch over het net, naar de kant van Oranje. Wat beslis jij? Fout, géén fout, of let???",
+"101": "Tijdens de rally slaat Blauw de shuttle tegen de net-rand. De shuttle valt toch over het net, naar de kant van Oranje. Wat beslis jij? Fout, géén fout, of let?",
+"102": "Tijdens de rally slaat Blauw de shuttle tegen de nettrand. De shuttle valt toch over het net, naar de kant van Oranje. Wat beslis jij? Fout, géén fout, of let?",
+"103": "Tijdens de rally slaat Blauw de shuttle tegen de net rand. De shuttle valt toch over het net, naar de kant van Oranje. Wat beslis jij? Fout, géén fout, of let???",
+"104": "Tijdens de rally slaat Blauw de shuttle tegen de nètrand. De shuttle valt toch over het net, naar de kant van Oranje. Wat beslis jij? Fout, géén fout, of let?!"
 }
 },
 {
 "id": "9c6b7082bd",
 "s": "Over is over, dus het is géén fout. Het spel gaat gewoon door.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "\"Over\" is \"over\", dus het is géén fout. Het spel gaat gewoon door.",
+"102": "OVER is OVER, dus het is géén fout. Het spel gaat gewoon door.",
+"103": "\"Over\" is \"over\", dus het is géén fout. Het spel gaat gewoon door.",
+"104": "\"OVER\" is \"OVER\", dus het is géén fout. Het spel gaat gewoon door."
+}
 },
 {
 "id": "e697021570",
@@ -5657,20 +6299,36 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103,
+104
 ],
 "v": {
 "80": "Oranje slaat de shuttle tegen het plafond. Wat beslis jij? Fout, géén fout, of let???",
 "81": "Oranje slaat de shuttle tegen het plafond. Wat beslis jij? Fout, géén fout, of let?!",
-"82": "Oranje slaat de shuttle tegen het plafond. Wat beslis jij? Fout, géén fout, of let???"
+"82": "Oranje slaat de shuttle tegen het plafond. Wat beslis jij? Fout, géén fout, of let???",
+"101": "Oranje slaat de shuttle tegen het plafon. Wat beslis jij? Fout, géén fout, of let?",
+"102": "Oranje slaat de shuttle tegen het plafón. Wat beslis jij? Fout, géén fout, of let?",
+"103": "Oranje slaat de shuttle tegen het plaffon. Wat beslis jij? Fout, géén fout, of let???",
+"104": "Oranje slaat de shuttle tegen het plafon. Wat beslis jij? Fout, géén fout, of let?!"
 }
 },
 {
 "id": "112680e6fd",
 "s": "Het plafond raken is geen let, maar een fout. Het punt gaat nu naar Blauw.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Het plafon raken is geen let, maar een fout. Het punt gaat nu naar Blauw.",
+"102": "Het plafón raken is geen let, maar een fout. Het punt gaat nu naar Blauw.",
+"103": "Het plaffon raken is geen let, maar een fout. Het punt gaat nu naar Blauw."
+}
 },
 {
 "id": "357feef5ce",
@@ -5690,8 +6348,18 @@
 "id": "c65afdbc8b",
 "s": "Na de service gaat het om en om, dus één slag per team. Jij en je partner raken de shuttle niet allebei voordat hij over het net gaat.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Na de service gaat het om en om, dus één slag per team. Jij en je partner raken de shuttle \"niet\" allebei voordat hij over het net gaat.",
+"102": "Na de service gaat het om en om, dus één slag per team. Jij en je partner raken de shuttle NIET allebei voordat hij over het net gaat.",
+"103": "Na de service gaat het om en om, dus één slag per team. Jij en je partner raken de shuttle \"niet\" allebei voordat hij over het net gaat.",
+"104": "Na de service gaat het om en om, dus één slag per team. Jij en je partner raken de shuttle \"NIET\" allebei voordat hij over het net gaat."
+}
 },
 {
 "id": "d2bc1d5449",
@@ -5743,12 +6411,18 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103
 ],
 "v": {
 "80": "Bij dubbelspel raakt Sam de shuttle eerst, en meteen daarna slaat zijn partner Noor hem over het net. Wat beslis jij? Fout, géén fout, of let???",
 "81": "Bij dubbelspel raakt Sam de shuttle eerst, en meteen daarna slaat zijn partner Noor hem over het net. Wat beslis jij? Fout, géén fout, of let?!",
-"82": "Bij dubbelspel raakt Sam de shuttle eerst, en meteen daarna slaat zijn partner Noor hem over het net. Wat beslis jij? Fout, géén fout, of let???"
+"82": "Bij dubbelspel raakt Sam de shuttle eerst, en meteen daarna slaat zijn partner Noor hem over het net. Wat beslis jij? Fout, géén fout, of let???",
+"101": "Bij dubbelspel raakt Samm de shuttle eerst, en meteen daarna slaat zijn partner Noor hem over het net. Wat beslis jij? Fout, géén fout, of let?",
+"102": "Bij dubbelspel raakt Sàm de shuttle eerst, en meteen daarna slaat zijn partner Noor hem over het net. Wat beslis jij? Fout, géén fout, of let?",
+"103": "Bij dubbelspel raakt Sahm de shuttle eerst, en meteen daarna slaat zijn partner Noor hem over het net. Wat beslis jij? Fout, géén fout, of let???"
 }
 },
 {
@@ -5762,8 +6436,18 @@
 "id": "3b4ffc9e27",
 "s": "Bij dubbelspel slaat Noor de shuttle over het net. Mo slaat hem terug, en nu slaat Noors partner Sam hem. Wat beslis jij? Fout, géén fout, of let?",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Bij dubbelspel slaat Noor de shuttle over het net. Mo slaat hem terug, en nu slaat Noors partner Samm hem. Wat beslis jij? Fout, géén fout, of let?",
+"102": "Bij dubbelspel slaat Noor de shuttle over het net. Mo slaat hem terug, en nu slaat Noors partner Sàm hem. Wat beslis jij? Fout, géén fout, of let?",
+"103": "Bij dubbelspel slaat Noor de shuttle over het net. Mo slaat hem terug, en nu slaat Noors partner Sahm hem. Wat beslis jij? Fout, géén fout, of let???",
+"104": "Bij dubbelspel slaat Noor de shuttle over het net. Mo slaat hem terug, en nu slaat Noors partner Sam hem. Wat beslis jij? Fout, géén fout, of let?!"
+}
 },
 {
 "id": "cb2f138b42",
@@ -5772,8 +6456,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Het gaat om en om per team. Na Mo mag Samm dus slaan, en het is géén fout.",
+"102": "Het gaat om en om per team. Na Mo mag Sàm dus slaan, en het is géén fout.",
+"103": "Het gaat om en om per team. Na Mo mag Sahm dus slaan, en het is géén fout."
+}
 },
 {
 "id": "330d9f0127",
@@ -5945,8 +6637,16 @@
 "id": "c34f5031f2",
 "s": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Netdrop, smash of lob?",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Netdrop, smesh of lob?",
+"102": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Netdrop, smesj of lob?",
+"103": "Kijk goed naar de slag van Blauw met de rode cirkel. Welke slag is dit? Netdrop, smèsh of lob???"
+}
 },
 {
 "id": "a37e5482ec",
@@ -6085,8 +6785,18 @@
 "id": "2e56157d96",
 "s": "Je kent alle gewone regels al. Nu komen de uitzonderingen.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Je kent alle gewone regels al. \"Nu\" komen de uitzonderingen.",
+"102": "Je kent alle gewone regels al. NU komen de uitzonderingen.",
+"103": "Je kent alle gewone regels al. \"Nu\" komen de uitzonderingen.",
+"104": "Je kent alle gewone regels al. \"NU\" komen de uitzonderingen."
+}
 },
 {
 "id": "cf07b5fdac",
@@ -6489,15 +7199,33 @@
 "id": "17764028e6",
 "s": "Blijft de shuttle bij de service in het net hangen, of op de netrand liggen? Dan is dat een fout van de serveerder.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Blijft de shuttle bij de service in het net hangen, of op de net-rand liggen? Dan is dat een fout van de serveerder.",
+"102": "Blijft de shuttle bij de service in het net hangen, of op de nettrand liggen? Dan is dat een fout van de serveerder.",
+"103": "Blijft de shuttle bij de service in het net hangen, of op de net rand liggen? Dan is dat een fout van de serveerder.",
+"104": "Blijft de shuttle bij de service in het net hangen, of op de nètrand liggen? Dan is dat een fout van de serveerder."
+}
 },
 {
 "id": "c0eef5f0b5",
 "s": "Maken serveerder én ontvanger tegelijk een fout bij de service? Dan is het een let.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Maken serveerder \"en\" ontvanger tegelijk een fout bij de service? Dan is het een let.",
+"102": "Maken serveerder èn ontvanger tegelijk een fout bij de service? Dan is het een let.",
+"103": "Maken serveerder EN ontvanger tegelijk een fout bij de service? Dan is het een let."
+}
 },
 {
 "id": "36d958875d",
@@ -6516,12 +7244,20 @@
 4,
 80,
 81,
-82
+82,
+101,
+102,
+103,
+104
 ],
 "v": {
 "80": "Blauw serveert. De shuttle blijft boven op de netrand liggen. Wat beslis jij? Fout, géén fout, of let???",
 "81": "Blauw serveert. De shuttle blijft boven op de netrand liggen. Wat beslis jij? Fout, géén fout, of let?!",
-"82": "Blauw serveert. De shuttle blijft boven op de netrand liggen. Wat beslis jij? Fout, géén fout, of let???"
+"82": "Blauw serveert. De shuttle blijft boven op de netrand liggen. Wat beslis jij? Fout, géén fout, of let???",
+"101": "Blauw serveert. De shuttle blijft boven op de net-rand liggen. Wat beslis jij? Fout, géén fout, of let?",
+"102": "Blauw serveert. De shuttle blijft boven op de nettrand liggen. Wat beslis jij? Fout, géén fout, of let?",
+"103": "Blauw serveert. De shuttle blijft boven op de net rand liggen. Wat beslis jij? Fout, géén fout, of let???",
+"104": "Blauw serveert. De shuttle blijft boven op de nètrand liggen. Wat beslis jij? Fout, géén fout, of let?!"
 }
 },
 {
@@ -6783,8 +7519,16 @@
 "id": "075a157aec",
 "s": "Wie de rally wint, krijgt het punt én serveert. Bij een even score is dat van rechts en bij oneven van links. De serveerder noemt eerst zijn eigen punten. Bij een let verandert er niets. Bij de telling tot vijftien is de set klaar bij vijftien met twee punten verschil, en uiterlijk bij eenentwintig.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Wie de rally wint, krijgt het punt \"en\" serveert. Bij een even score is dat van rechts en bij oneven van links. De serveerder noemt eerst zijn eigen punten. Bij een let verandert er niets. Bij de telling tot vijftien is de set klaar bij vijftien met twee punten verschil, en uiterlijk bij eenentwintig.",
+"102": "Wie de rally wint, krijgt het punt èn serveert. Bij een even score is dat van rechts en bij oneven van links. De serveerder noemt eerst zijn eigen punten. Bij een let verandert er niets. Bij de telling tot vijftien is de set klaar bij vijftien met twee punten verschil, en uiterlijk bij eenentwintig.",
+"103": "Wie de rally wint, krijgt het punt EN serveert. Bij een even score is dat van rechts en bij oneven van links. De serveerder noemt eerst zijn eigen punten. Bij een let verandert er niets. Bij de telling tot vijftien is de set klaar bij vijftien met twee punten verschil, en uiterlijk bij eenentwintig."
+}
 },
 {
 "id": "4de66f55d6",
@@ -6889,8 +7633,18 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Midden in de rally blijft de shuttle boven op de net-rand liggen. Wat beslis jij? Fout, géén fout, of let?",
+"102": "Midden in de rally blijft de shuttle boven op de nettrand liggen. Wat beslis jij? Fout, géén fout, of let?",
+"103": "Midden in de rally blijft de shuttle boven op de net rand liggen. Wat beslis jij? Fout, géén fout, of let???",
+"104": "Midden in de rally blijft de shuttle boven op de nètrand liggen. Wat beslis jij? Fout, géén fout, of let?!"
+}
 },
 {
 "id": "efd2fc4d8f",
@@ -7365,12 +8119,18 @@
 3,
 80,
 81,
-82
+82,
+101,
+102,
+103
 ],
 "v": {
 "80": "Een smash???",
 "81": "Een smash?!",
-"82": "Een smash???"
+"82": "Een smash???",
+"101": "Een smesh?",
+"102": "Een smesj?",
+"103": "Een smèsh???"
 }
 },
 {
@@ -7409,8 +8169,16 @@
 "id": "564524d1a1",
 "s": "De shuttle komt hoog en dichtbij, dus dit is je kans voor een smash.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "De shuttle komt hoog en dichtbij, dus dit is je kans voor een smesh.",
+"102": "De shuttle komt hoog en dichtbij, dus dit is je kans voor een smesj.",
+"103": "De shuttle komt hoog en dichtbij, dus dit is je kans voor een smèsh."
+}
 },
 {
 "id": "901aa47782",
@@ -7632,8 +8400,18 @@
 "id": "efda0a7284",
 "s": "Vul eerst je voornaam in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Vul eerst je \"voornaam\" in.",
+"102": "Vul eerst je VOORNAAM in.",
+"103": "Vul eerst je \"voornaam\" in.",
+"104": "Vul eerst je \"VOORNAAM\" in."
+}
 },
 {
 "id": "dbb0a0364c",
@@ -7646,8 +8424,18 @@
 "id": "df608b6151",
 "s": "Oefen nu alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Oefen \"nu\" alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
+"102": "Oefen NU alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
+"103": "Oefen \"nu\" alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
+"104": "Oefen \"NU\" alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!"
+}
 },
 {
 "id": "59b8b3b8b8",
@@ -7660,8 +8448,18 @@
 "id": "a1bbb218d5",
 "s": "Oefen nu alleen de vragen die fout gingen. Heb je die goed, dan ben je klaar.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Oefen nu alleen de vragen die \"fout\" gingen. Heb je die goed, dan ben je klaar.",
+"102": "Oefen nu alleen de vragen die FOUT gingen. Heb je die goed, dan ben je klaar.",
+"103": "Oefen nu alleen de vragen die \"fout\" gingen. Heb je die goed, dan ben je klaar.",
+"104": "Oefen nu alleen de vragen die \"FOUT\" gingen. Heb je die goed, dan ben je klaar."
+}
 },
 {
 "id": "60dc9db986",
@@ -8694,8 +9492,18 @@
 "id": "367e4603ca",
 "s": "Dit is het verkeerde vak! De service moet schuin over het net, naar het vak tegenover je, dus deze is uit.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Dit is het \"verkeerde\" vak! De service moet schuin over het net, naar het vak tegenover je, dus deze is uit.",
+"102": "Dit is het VERKEERDE vak! De service moet schuin over het net, naar het vak tegenover je, dus deze is uit.",
+"103": "Dit is het \"verkeerde\" vak! De service moet schuin over het net, naar het vak tegenover je, dus deze is uit.",
+"104": "Dit is het \"VERKEERDE\" vak! De service moet schuin over het net, naar het vak tegenover je, dus deze is uit."
+}
 },
 {
 "id": "af58f0af78",
@@ -9065,29 +9873,61 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Nul is \"even\", dus je serveert van rechts.",
+"102": "Nul is EVEN, dus je serveert van rechts.",
+"103": "Nul is \"even\", dus je serveert van rechts."
+}
 },
 {
 "id": "3add5786b3",
 "s": "Eén is oneven, dus je serveert van links.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Eén is \"oneven\", dus je serveert van links.",
+"102": "Eén is ONEVEN, dus je serveert van links.",
+"103": "Eén is \"oneven\", dus je serveert van links."
+}
 },
 {
 "id": "d4341c8e0e",
 "s": "Drie is oneven, dus je serveert van links.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Drie is \"oneven\", dus je serveert van links.",
+"102": "Drie is ONEVEN, dus je serveert van links.",
+"103": "Drie is \"oneven\", dus je serveert van links."
+}
 },
 {
 "id": "8108b29c9a",
 "s": "Vijf is oneven, dus je serveert van links.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Vijf is \"oneven\", dus je serveert van links.",
+"102": "Vijf is ONEVEN, dus je serveert van links.",
+"103": "Vijf is \"oneven\", dus je serveert van links."
+}
 },
 {
 "id": "8d0e10dac2",
@@ -9096,155 +9936,333 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Zes is \"even\", dus je serveert van rechts.",
+"102": "Zes is EVEN, dus je serveert van rechts.",
+"103": "Zes is \"even\", dus je serveert van rechts."
+}
 },
 {
 "id": "1c3d51a9d1",
 "s": "Acht is even, dus je serveert van rechts.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Acht is \"even\", dus je serveert van rechts.",
+"102": "Acht is EVEN, dus je serveert van rechts.",
+"103": "Acht is \"even\", dus je serveert van rechts."
+}
 },
 {
 "id": "fbfae3e064",
 "s": "Tien is even, dus je serveert van rechts.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Tien is \"even\", dus je serveert van rechts.",
+"102": "Tien is EVEN, dus je serveert van rechts.",
+"103": "Tien is \"even\", dus je serveert van rechts."
+}
 },
 {
 "id": "015cc24299",
 "s": "Elf is oneven, dus je serveert van links.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Elf is \"oneven\", dus je serveert van links.",
+"102": "Elf is ONEVEN, dus je serveert van links.",
+"103": "Elf is \"oneven\", dus je serveert van links."
+}
 },
 {
 "id": "cf442e7245",
 "s": "Twaalf is even, dus je serveert van rechts.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Twaalf is \"even\", dus je serveert van rechts.",
+"102": "Twaalf is EVEN, dus je serveert van rechts.",
+"103": "Twaalf is \"even\", dus je serveert van rechts."
+}
 },
 {
 "id": "f1f36ed5f5",
 "s": "Dertien is oneven, dus je serveert van links.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Dertien is \"oneven\", dus je serveert van links.",
+"102": "Dertien is ONEVEN, dus je serveert van links.",
+"103": "Dertien is \"oneven\", dus je serveert van links."
+}
 },
 {
 "id": "826a940d9f",
 "s": "Veertien is even, dus je serveert van rechts.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Veertien is \"even\", dus je serveert van rechts.",
+"102": "Veertien is EVEN, dus je serveert van rechts.",
+"103": "Veertien is \"even\", dus je serveert van rechts."
+}
 },
 {
 "id": "85a71db84f",
 "s": "Vijftien is oneven, dus je serveert van links.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Vijftien is \"oneven\", dus je serveert van links.",
+"102": "Vijftien is ONEVEN, dus je serveert van links.",
+"103": "Vijftien is \"oneven\", dus je serveert van links."
+}
 },
 {
 "id": "963e099e07",
 "s": "Zestien is even, dus je serveert van rechts.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Zestien is \"even\", dus je serveert van rechts.",
+"102": "Zestien is EVEN, dus je serveert van rechts.",
+"103": "Zestien is \"even\", dus je serveert van rechts."
+}
 },
 {
 "id": "0115ca6190",
 "s": "Zeventien is oneven, dus je serveert van links.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Zeventien is \"oneven\", dus je serveert van links.",
+"102": "Zeventien is ONEVEN, dus je serveert van links.",
+"103": "Zeventien is \"oneven\", dus je serveert van links."
+}
 },
 {
 "id": "0e2d84467b",
 "s": "Achttien is even, dus je serveert van rechts.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Achttien is \"even\", dus je serveert van rechts.",
+"102": "Achttien is EVEN, dus je serveert van rechts.",
+"103": "Achttien is \"even\", dus je serveert van rechts."
+}
 },
 {
 "id": "386d145124",
 "s": "Negentien is oneven, dus je serveert van links.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Negentien is \"oneven\", dus je serveert van links.",
+"102": "Negentien is ONEVEN, dus je serveert van links.",
+"103": "Negentien is \"oneven\", dus je serveert van links."
+}
 },
 {
 "id": "79cfe83e5d",
 "s": "Twintig is even, dus je serveert van rechts.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Twintig is \"even\", dus je serveert van rechts.",
+"102": "Twintig is EVEN, dus je serveert van rechts.",
+"103": "Twintig is \"even\", dus je serveert van rechts.",
+"104": "Twintig is \"EVEN\", dus je serveert van rechts."
+}
 },
 {
 "id": "bf5a2033cd",
 "s": "Eenentwintig is oneven, dus je serveert van links.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Eenentwintig is \"oneven\", dus je serveert van links.",
+"102": "Eenentwintig is ONEVEN, dus je serveert van links.",
+"103": "Eenentwintig is \"oneven\", dus je serveert van links."
+}
 },
 {
 "id": "7a2432ae0f",
 "s": "Tweeëntwintig is even, dus je serveert van rechts.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Tweeëntwintig is \"even\", dus je serveert van rechts.",
+"102": "Tweeëntwintig is EVEN, dus je serveert van rechts.",
+"103": "Tweeëntwintig is \"even\", dus je serveert van rechts."
+}
 },
 {
 "id": "12e88bca32",
 "s": "Drieëntwintig is oneven, dus je serveert van links.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Drieëntwintig is \"oneven\", dus je serveert van links.",
+"102": "Drieëntwintig is ONEVEN, dus je serveert van links.",
+"103": "Drieëntwintig is \"oneven\", dus je serveert van links."
+}
 },
 {
 "id": "a8c2793815",
 "s": "Vierentwintig is even, dus je serveert van rechts.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Vierentwintig is \"even\", dus je serveert van rechts.",
+"102": "Vierentwintig is EVEN, dus je serveert van rechts.",
+"103": "Vierentwintig is \"even\", dus je serveert van rechts."
+}
 },
 {
 "id": "44c1a2050a",
 "s": "Vijfentwintig is oneven, dus je serveert van links.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Vijfentwintig is \"oneven\", dus je serveert van links.",
+"102": "Vijfentwintig is ONEVEN, dus je serveert van links.",
+"103": "Vijfentwintig is \"oneven\", dus je serveert van links."
+}
 },
 {
 "id": "006d661f4a",
 "s": "Zesentwintig is even, dus je serveert van rechts.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Zesentwintig is \"even\", dus je serveert van rechts.",
+"102": "Zesentwintig is EVEN, dus je serveert van rechts.",
+"103": "Zesentwintig is \"even\", dus je serveert van rechts."
+}
 },
 {
 "id": "c644e2f7c8",
 "s": "Zevenentwintig is oneven, dus je serveert van links.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Zevenentwintig is \"oneven\", dus je serveert van links.",
+"102": "Zevenentwintig is ONEVEN, dus je serveert van links.",
+"103": "Zevenentwintig is \"oneven\", dus je serveert van links."
+}
 },
 {
 "id": "0f7912f4d5",
 "s": "Achtentwintig is even, dus je serveert van rechts.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Achtentwintig is \"even\", dus je serveert van rechts.",
+"102": "Achtentwintig is EVEN, dus je serveert van rechts.",
+"103": "Achtentwintig is \"even\", dus je serveert van rechts."
+}
 },
 {
 "id": "ce1916bfd5",
 "s": "Negenentwintig is oneven, dus je serveert van links.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Negenentwintig is \"oneven\", dus je serveert van links.",
+"102": "Negenentwintig is ONEVEN, dus je serveert van links.",
+"103": "Negenentwintig is \"oneven\", dus je serveert van links."
+}
 },
 {
 "id": "c51a6f7e70",
@@ -10448,8 +11466,16 @@
 "n": [
 1,
 2,
-3
-]
+3,
+101,
+102,
+103
+],
+"v": {
+"101": "Samm serveert.",
+"102": "Sàm serveert.",
+"103": "Sahm serveert."
+}
 },
 {
 "id": "a1295ee311",
@@ -10458,8 +11484,18 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Dan wisselt Samm van vak met de partner en serveert opnieuw.",
+"102": "Dan wisselt Sàm van vak met de partner en serveert opnieuw.",
+"103": "Dan wisselt Sahm van vak met de partner en serveert opnieuw.",
+"104": "Dan wisselt Sam van vak met de partner en serveert opnieuw."
+}
 },
 {
 "id": "33c2466581",
@@ -10468,34 +11504,66 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103,
+104
 ],
 "v": {
 "80": "Sam, van links???",
 "81": "Sam, van links?!",
-"82": "Sam, van links???"
+"82": "Sam, van links???",
+"101": "Samm, van links?",
+"102": "Sàm, van links?",
+"103": "Sahm, van links???",
+"104": "Sam, van links?!"
 }
 },
 {
 "id": "a59bbefbdd",
 "s": "Wie links staat, serveert nu, en dat is Sam.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Wie links staat, serveert nu, en dat is Samm.",
+"102": "Wie links staat, serveert nu, en dat is Sàm.",
+"103": "Wie links staat, serveert nu, en dat is Sahm."
+}
 },
 {
 "id": "a12e1ecc51",
 "s": "Sam, van rechts?",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Samm, van rechts?",
+"102": "Sàm, van rechts?",
+"103": "Sahm, van rechts???"
+}
 },
 {
 "id": "3fa6fd3274",
 "s": "Wie rechts staat, serveert nu, en dat is Sam.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Wie rechts staat, serveert nu, en dat is Samm.",
+"102": "Wie rechts staat, serveert nu, en dat is Sàm.",
+"103": "Wie rechts staat, serveert nu, en dat is Sahm."
+}
 },
 {
 "id": "a97807ccb2",
@@ -10504,8 +11572,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Eén is oneven, dus Samm serveert nu van links.",
+"102": "Eén is oneven, dus Sàm serveert nu van links.",
+"103": "Eén is oneven, dus Sahm serveert nu van links."
+}
 },
 {
 "id": "a7dcd8e376",
@@ -10514,8 +11590,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Twee is even, dus Samm serveert nu van rechts.",
+"102": "Twee is even, dus Sàm serveert nu van rechts.",
+"103": "Twee is even, dus Sahm serveert nu van rechts."
+}
 },
 {
 "id": "be80e19100",
@@ -10524,8 +11608,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Drie is oneven, dus Samm serveert nu van links.",
+"102": "Drie is oneven, dus Sàm serveert nu van links.",
+"103": "Drie is oneven, dus Sahm serveert nu van links."
+}
 },
 {
 "id": "637cd9ea99",
@@ -10534,8 +11626,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Vier is even, dus Samm serveert nu van rechts.",
+"102": "Vier is even, dus Sàm serveert nu van rechts.",
+"103": "Vier is even, dus Sahm serveert nu van rechts."
+}
 },
 {
 "id": "d794dfe7cb",
@@ -10544,8 +11644,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Vijf is oneven, dus Samm serveert nu van links.",
+"102": "Vijf is oneven, dus Sàm serveert nu van links.",
+"103": "Vijf is oneven, dus Sahm serveert nu van links."
+}
 },
 {
 "id": "b6ea92b44a",
@@ -10554,8 +11662,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Zes is even, dus Samm serveert nu van rechts.",
+"102": "Zes is even, dus Sàm serveert nu van rechts.",
+"103": "Zes is even, dus Sahm serveert nu van rechts."
+}
 },
 {
 "id": "15d8387e9a",
@@ -10564,8 +11680,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Zeven is oneven, dus Samm serveert nu van links.",
+"102": "Zeven is oneven, dus Sàm serveert nu van links.",
+"103": "Zeven is oneven, dus Sahm serveert nu van links."
+}
 },
 {
 "id": "609436ee7a",
@@ -10574,8 +11698,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Acht is even, dus Samm serveert nu van rechts.",
+"102": "Acht is even, dus Sàm serveert nu van rechts.",
+"103": "Acht is even, dus Sahm serveert nu van rechts."
+}
 },
 {
 "id": "4d37b8adc3",
@@ -10584,8 +11716,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Negen is oneven, dus Samm serveert nu van links.",
+"102": "Negen is oneven, dus Sàm serveert nu van links.",
+"103": "Negen is oneven, dus Sahm serveert nu van links."
+}
 },
 {
 "id": "939d252bd1",
@@ -10594,15 +11734,31 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Tien is even, dus Samm serveert nu van rechts.",
+"102": "Tien is even, dus Sàm serveert nu van rechts.",
+"103": "Tien is even, dus Sahm serveert nu van rechts."
+}
 },
 {
 "id": "aef715eea4",
 "s": "Elf is oneven, dus Sam serveert nu van links.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Elf is oneven, dus Samm serveert nu van links.",
+"102": "Elf is oneven, dus Sàm serveert nu van links.",
+"103": "Elf is oneven, dus Sahm serveert nu van links."
+}
 },
 {
 "id": "917eb4d258",
@@ -10611,8 +11767,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Twaalf is even, dus Samm serveert nu van rechts.",
+"102": "Twaalf is even, dus Sàm serveert nu van rechts.",
+"103": "Twaalf is even, dus Sahm serveert nu van rechts."
+}
 },
 {
 "id": "5612c28bfb",
@@ -11434,8 +12598,18 @@
 "n": [
 1,
 2,
-3
-]
+3,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Oranje smesht.",
+"102": "Oranje smesjt.",
+"103": "Oranje smèsht.",
+"104": "Oranje smesht."
+}
 },
 {
 "id": "d4357c404a",
@@ -11450,8 +12624,18 @@
 "n": [
 1,
 2,
-3
-]
+3,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Blauw smesht.",
+"102": "Blauw smesjt.",
+"103": "Blauw smèsht.",
+"104": "Blauw smesht."
+}
 },
 {
 "id": "cebe4ec469",
@@ -11541,8 +12725,18 @@
 "id": "b45bfb5dc1",
 "s": "Blauw raakt de shuttle twee keer achter elkaar. Je mag hem per kant maar één keer raken, dus dit is een fout.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Blauw raakt de shuttle twee keer achter elkaar. Je mag hem \"per\" kant maar één keer raken, dus dit is een fout.",
+"102": "Blauw raakt de shuttle twee keer achter elkaar. Je mag hem PER kant maar één keer raken, dus dit is een fout.",
+"103": "Blauw raakt de shuttle twee keer achter elkaar. Je mag hem \"per\" kant maar één keer raken, dus dit is een fout.",
+"104": "Blauw raakt de shuttle twee keer achter elkaar. Je mag hem \"PER\" kant maar één keer raken, dus dit is een fout."
+}
 },
 {
 "id": "f255a6e565",
@@ -11634,15 +12828,35 @@
 "id": "ccbd139e5e",
 "s": "De shuttle raakt het plafond van de sporthal.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De shuttle raakt het plafon van de sporthal.",
+"102": "De shuttle raakt het plafón van de sporthal.",
+"103": "De shuttle raakt het plaffon van de sporthal.",
+"104": "De shuttle raakt het plafon van de sporthal."
+}
 },
 {
 "id": "ef81cd9222",
 "s": "Raakt de shuttle het plafond of een muur, dan is dat een fout van wie hem sloeg.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Raakt de shuttle het plafon of een muur, dan is dat een fout van wie hem sloeg.",
+"102": "Raakt de shuttle het plafón of een muur, dan is dat een fout van wie hem sloeg.",
+"103": "Raakt de shuttle het plaffon of een muur, dan is dat een fout van wie hem sloeg.",
+"104": "Raakt de shuttle het plafon of een muur, dan is dat een fout van wie hem sloeg."
+}
 },
 {
 "id": "f3ee443152",
@@ -11665,8 +12879,18 @@
 "id": "b6b403dd3b",
 "s": "De shuttle raakt tijdens de rally de netrand en valt toch over het net.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De shuttle raakt tijdens de rally de net-rand en valt toch over het net.",
+"102": "De shuttle raakt tijdens de rally de nettrand en valt toch over het net.",
+"103": "De shuttle raakt tijdens de rally de net rand en valt toch over het net.",
+"104": "De shuttle raakt tijdens de rally de nètrand en valt toch over het net."
+}
 },
 {
 "id": "9e11e6260b",
@@ -11821,8 +13045,18 @@
 "id": "67094cafdd",
 "s": "Bij de service raakt het racket eerst de dop van de shuttle.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Bij de service raakt het rekket eerst de dop van de shuttle.",
+"102": "Bij de service raakt het racket eerst de dop van de shuttle.",
+"103": "Bij de service raakt het rakket eerst de dop van de shuttle.",
+"104": "Bij de service raakt het rekkut eerst de dop van de shuttle."
+}
 },
 {
 "id": "a1d798b955",
@@ -11897,15 +13131,35 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De service raakt de net-rand en valt daarna in het goede vak.",
+"102": "De service raakt de nettrand en valt daarna in het goede vak.",
+"103": "De service raakt de net rand en valt daarna in het goede vak.",
+"104": "De service raakt de nètrand en valt daarna in het goede vak."
+}
 },
 {
 "id": "ffe63a06d7",
 "s": "Over is over. Valt de shuttle in het goede vak, dan is de service goed.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "\"Over\" is \"over\". Valt de shuttle in het goede vak, dan is de service goed.",
+"102": "OVER is OVER. Valt de shuttle in het goede vak, dan is de service goed.",
+"103": "\"Over\" is \"over\". Valt de shuttle in het goede vak, dan is de service goed.",
+"104": "\"OVER\" is \"OVER\". Valt de shuttle in het goede vak, dan is de service goed."
+}
 },
 {
 "id": "48908948f5",
@@ -11921,8 +13175,18 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De shuttle komt niet voorbij de voorste serveerlijn, dus hij is uit.",
+"102": "De shuttle komt niet voorbij de voorste serveerlijn, dus hij is uit.",
+"103": "De shuttle komt niet voorbij de voorste serveerlijn, dus hij is uit.",
+"104": "De shuttle komt niet voorbij de voorste serveerlijn, dus hij is uit."
+}
 },
 {
 "id": "3cf3d49805",
@@ -11963,15 +13227,35 @@
 "id": "634043c3cf",
 "s": "Nul telt als even.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Nul telt als \"even\".",
+"102": "Nul telt als EVEN.",
+"103": "Nul telt als \"even\".",
+"104": "Nul telt als \"EVEN\"."
+}
 },
 {
 "id": "7d2b6fb0e2",
 "s": "Met één kun je geen tweetje maken, dus één is oneven.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Met één kun je geen tweetje maken, dus één is oneven.",
+"102": "Met \"één\" kun je geen tweetje maken, dus \"één\" is oneven.",
+"103": "Met één kun je geen tweetje maken, dus één is oneven.",
+"104": "Met ÉÉN kun je geen tweetje maken, dus ÉÉN is oneven."
+}
 },
 {
 "id": "e5e04c5bd4",
@@ -12019,8 +13303,16 @@
 "id": "c78a869935",
 "s": "Op de lijn is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Op de lijn is \"in\".",
+"102": "Op de lijn is IN.",
+"103": "Op de lijn is ín."
+}
 },
 {
 "id": "b069489af3",
@@ -12091,15 +13383,35 @@
 "id": "c39f991863",
 "s": "Je wisselt alleen van vak als jouw team serveerde én de rally wint.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Je wisselt alleen van vak als jouw team serveerde \"en\" de rally wint.",
+"102": "Je wisselt alleen van vak als jouw team serveerde èn de rally wint.",
+"103": "Je wisselt alleen van vak als jouw team serveerde EN de rally wint.",
+"104": "Je wisselt alleen van vak als jouw team serveerde \"en\" de rally wint."
+}
 },
 {
 "id": "3df95b82b3",
 "s": "Kijk naar de punten van het team dat serveert. Bij oneven is het links, en bij even rechts. Oranje kijkt naar jou toe, dus daar zijn links en rechts andersom.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Kijk naar de punten van het team dat serveert. Bij oneven is het links, en bij even rechts. Oranje kijkt naar \"jou\" toe, dus daar zijn links en rechts andersom.",
+"102": "Kijk naar de punten van het team dat serveert. Bij oneven is het links, en bij even rechts. Oranje kijkt naar 'jou' toe, dus daar zijn links en rechts andersom.",
+"103": "Kijk naar de punten van het team dat serveert. Bij oneven is het links, en bij even rechts. Oranje kijkt naar \"jou\" toe, dus daar zijn links en rechts andersom.",
+"104": "Kijk naar de punten van het team dat serveert. Bij oneven is het links, en bij even rechts. Oranje kijkt naar “jou” toe, dus daar zijn links en rechts andersom."
+}
 },
 {
 "id": "93f810be49",
@@ -12126,8 +13438,16 @@
 "id": "5d80ffffbb",
 "s": "Komt de shuttle hoog? Dan sla je bovenhands. Een clear gaat ver, een drop blijft kort en een smash gaat hard. Komt hij laag? Dan sla je van onderaf. Een lob gaat ver en een netdrop blijft kort. Wil je hard en vlak slaan? Dan speel je een drive.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Komt de shuttle hoog? Dan sla je bovenhands. Een clear gaat ver, een drop blijft kort en een smesh gaat hard. Komt hij laag? Dan sla je van onderaf. Een lob gaat ver en een netdrop blijft kort. Wil je hard en vlak slaan? Dan speel je een drive.",
+"102": "Komt de shuttle hoog? Dan sla je bovenhands. Een clear gaat ver, een drop blijft kort en een smesj gaat hard. Komt hij laag? Dan sla je van onderaf. Een lob gaat ver en een netdrop blijft kort. Wil je hard en vlak slaan? Dan speel je een drive.",
+"103": "Komt de shuttle hoog? Dan sla je bovenhands. Een clear gaat ver, een drop blijft kort en een smèsh gaat hard. Komt hij laag? Dan sla je van onderaf. Een lob gaat ver en een netdrop blijft kort. Wil je hard en vlak slaan? Dan speel je een drive."
+}
 },
 {
 "id": "a316d56831",
@@ -12224,15 +13544,33 @@
 "id": "bef3c56caf",
 "s": "Foutloos én snel! Alle drie de sterren.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Foutloos \"en\" snel! Alle drie de sterren.",
+"102": "Foutloos èn snel! Alle drie de sterren.",
+"103": "Foutloos EN snel! Alle drie de sterren."
+}
 },
 {
 "id": "f72a363db0",
 "s": "Bijna! Probeer het nog eens.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Bijna! Probeer het \"nog\" eens.",
+"102": "Bijna! Probeer het NOG eens.",
+"103": "Bijna! Probeer het \"nog\" eens.",
+"104": "Bijna! Probeer het \"NOG\" eens."
+}
 },
 {
 "id": "28ee5a9a00",
@@ -12249,8 +13587,18 @@
 2,
 3,
 4,
-5
-]
+5,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Nieuw rekoor!",
+"102": "Nieuw record!",
+"103": "Nieuw rekor!",
+"104": "Nieuw record!"
+}
 },
 {
 "id": "664757681b",
@@ -12273,8 +13621,18 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Is snel, slim en smesht hard.",
+"102": "Is snel, slim en smesjt hard.",
+"103": "Is snel, slim en smèsht hard.",
+"104": "Is snel, slim en smesht hard."
+}
 },
 {
 "id": "b7347edc82",
@@ -12311,8 +13669,18 @@
 "id": "8453da7ecf",
 "s": "De ander smasht! De shuttle komt snel en laag op je af.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De ander smesht! De shuttle komt snel en laag op je af.",
+"102": "De ander smesjt! De shuttle komt snel en laag op je af.",
+"103": "De ander smèsht! De shuttle komt snel en laag op je af.",
+"104": "De ander smesht! De shuttle komt snel en laag op je af."
+}
 },
 {
 "id": "f50ba7f58f",
@@ -12453,8 +13821,18 @@
 "id": "8a08e7df36",
 "s": "Je korte service ging in het net.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Je korte service ging in het \"net\".",
+"102": "Je korte service ging in het NET.",
+"103": "Je korte service ging in het \"net\".",
+"104": "Je korte service ging in het \"NET\"."
+}
 },
 {
 "id": "42fd12c5bb",
@@ -12518,12 +13896,18 @@
 4,
 80,
 81,
-82
+82,
+101,
+102,
+103
 ],
 "v": {
 "80": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear, een drop of een smash. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander???",
 "81": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear, een drop of een smash. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander?!",
-"82": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear, een drop of een smash. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander???"
+"82": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear, een drop of een smash. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander???",
+"101": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear, een drop of een smesh. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander?",
+"102": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear, een drop of een smesj. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander?",
+"103": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear, een drop of een smèsh. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander???"
 }
 },
 {
@@ -12628,15 +14012,33 @@
 "id": "32be0a7e82",
 "s": "De shuttle ligt precies op de lijn. De lijn hoort bij het vak, dus hij is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De shuttle ligt precies op de lijn. De lijn hoort bij het vak, dus hij is \"in\".",
+"102": "De shuttle ligt precies op de lijn. De lijn hoort bij het vak, dus hij is IN.",
+"103": "De shuttle ligt precies op de lijn. De lijn hoort bij het vak, dus hij is ín.",
+"104": "De shuttle ligt precies op de lijn. De lijn hoort bij het vak, dus hij is \"in\"."
+}
 },
 {
 "id": "39ec944bcf",
 "s": "Tijdens de rally telt de hele baan tot de achterlijn. De lijn daarvoor telt alleen bij de service in dubbelspel. Dus hij is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Tijdens de rally telt de hele baan tot de achterlijn. De lijn daarvoor telt alleen bij de service in dubbelspel. Dus hij is \"in\".",
+"102": "Tijdens de rally telt de hele baan tot de achterlijn. De lijn daarvoor telt alleen bij de service in dubbelspel. Dus hij is IN.",
+"103": "Tijdens de rally telt de hele baan tot de achterlijn. De lijn daarvoor telt alleen bij de service in dubbelspel. Dus hij is ín."
+}
 },
 {
 "id": "90f6a2c6ba",
@@ -12670,8 +14072,16 @@
 "id": "9c931695be",
 "s": "Op de lijn is in. Bij enkelspel is de baan lang en smal. De binnenste zijlijnen en de achterlijn tellen.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Op de lijn is \"in\". Bij enkelspel is de baan lang en smal. De binnenste zijlijnen en de achterlijn tellen.",
+"102": "Op de lijn is IN. Bij enkelspel is de baan lang en smal. De binnenste zijlijnen en de achterlijn tellen.",
+"103": "Op de lijn is ín. Bij enkelspel is de baan lang en smal. De binnenste zijlijnen en de achterlijn tellen."
+}
 },
 {
 "id": "07b060b104",
@@ -12715,8 +14125,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Kijk eerst hoe hoog de shuttle komt. Komt hij hoog? Speel dan een clear, een drop of een smesh. Komt hij laag? Speel dan een lob of een netdrop. Komt hij vlak? Dan sla je een drive.",
+"102": "Kijk eerst hoe hoog de shuttle komt. Komt hij hoog? Speel dan een clear, een drop of een smesj. Komt hij laag? Speel dan een lob of een netdrop. Komt hij vlak? Dan sla je een drive.",
+"103": "Kijk eerst hoe hoog de shuttle komt. Komt hij hoog? Speel dan een clear, een drop of een smèsh. Komt hij laag? Speel dan een lob of een netdrop. Komt hij vlak? Dan sla je een drive."
+}
 },
 {
 "id": "732647e1e8",
@@ -12893,12 +14311,20 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103,
+104
 ],
 "v": {
 "80": "Is nul even of oneven???",
 "81": "Is nul even of oneven?!",
-"82": "Is nul even of oneven???"
+"82": "Is nul even of oneven???",
+"101": "Is nul \"even\" of oneven?",
+"102": "Is nul EVEN of oneven?",
+"103": "Is nul \"even\" of oneven???",
+"104": "Is nul \"EVEN\" of oneven?!"
 }
 },
 {
@@ -12908,8 +14334,18 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Goed! Nul is \"even\".",
+"102": "Goed! Nul is EVEN.",
+"103": "Goed! Nul is \"even\".",
+"104": "Goed! Nul is \"EVEN\"."
+}
 },
 {
 "id": "38ff8d5ee3",
@@ -12946,20 +14382,34 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103
 ],
 "v": {
 "80": "Is één even of oneven???",
 "81": "Is één even of oneven?!",
-"82": "Is één even of oneven???"
+"82": "Is één even of oneven???",
+"101": "Is één \"even\" of oneven?",
+"102": "Is één EVEN of oneven?",
+"103": "Is één \"even\" of oneven???"
 }
 },
 {
 "id": "fa892d9ca8",
 "s": "Goed! Eén is oneven.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Eén is \"oneven\".",
+"102": "Goed! Eén is ONEVEN.",
+"103": "Goed! Eén is \"oneven\"."
+}
 },
 {
 "id": "38d9dd8f9c",
@@ -13002,12 +14452,18 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103
 ],
 "v": {
 "80": "Is twee even of oneven???",
 "81": "Is twee even of oneven?!",
-"82": "Is twee even of oneven???"
+"82": "Is twee even of oneven???",
+"101": "Is twee \"even\" of oneven?",
+"102": "Is twee EVEN of oneven?",
+"103": "Is twee \"even\" of oneven???"
 }
 },
 {
@@ -13017,8 +14473,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Twee is \"even\".",
+"102": "Goed! Twee is EVEN.",
+"103": "Goed! Twee is \"even\"."
+}
 },
 {
 "id": "598e1a03f6",
@@ -13055,20 +14519,34 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103
 ],
 "v": {
 "80": "Is drie even of oneven???",
 "81": "Is drie even of oneven?!",
-"82": "Is drie even of oneven???"
+"82": "Is drie even of oneven???",
+"101": "Is drie \"even\" of oneven?",
+"102": "Is drie EVEN of oneven?",
+"103": "Is drie \"even\" of oneven???"
 }
 },
 {
 "id": "2a740f0ec8",
 "s": "Goed! Drie is oneven.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Drie is \"oneven\".",
+"102": "Goed! Drie is ONEVEN.",
+"103": "Goed! Drie is \"oneven\"."
+}
 },
 {
 "id": "37611a6207",
@@ -13108,8 +14586,16 @@
 "id": "e52ae866b5",
 "s": "Is vier even of oneven?",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Is vier \"even\" of oneven?",
+"102": "Is vier EVEN of oneven?",
+"103": "Is vier \"even\" of oneven???"
+}
 },
 {
 "id": "f8370f23ba",
@@ -13118,8 +14604,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Vier is \"even\".",
+"102": "Goed! Vier is EVEN.",
+"103": "Goed! Vier is \"even\"."
+}
 },
 {
 "id": "d1e4b96b67",
@@ -13156,15 +14650,31 @@
 "id": "0c0d9f7f27",
 "s": "Is vijf even of oneven?",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Is vijf \"even\" of oneven?",
+"102": "Is vijf EVEN of oneven?",
+"103": "Is vijf \"even\" of oneven???"
+}
 },
 {
 "id": "58157fb723",
 "s": "Goed! Vijf is oneven.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Vijf is \"oneven\".",
+"102": "Goed! Vijf is ONEVEN.",
+"103": "Goed! Vijf is \"oneven\"."
+}
 },
 {
 "id": "44d1ee744d",
@@ -13206,12 +14716,18 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103
 ],
 "v": {
 "80": "Is zes even of oneven???",
 "81": "Is zes even of oneven?!",
-"82": "Is zes even of oneven???"
+"82": "Is zes even of oneven???",
+"101": "Is zes \"even\" of oneven?",
+"102": "Is zes EVEN of oneven?",
+"103": "Is zes \"even\" of oneven???"
 }
 },
 {
@@ -13221,8 +14737,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Zes is \"even\".",
+"102": "Goed! Zes is EVEN.",
+"103": "Goed! Zes is \"even\"."
+}
 },
 {
 "id": "af01f7459a",
@@ -13259,20 +14783,34 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103
 ],
 "v": {
 "80": "Is zeven even of oneven???",
 "81": "Is zeven even of oneven?!",
-"82": "Is zeven even of oneven???"
+"82": "Is zeven even of oneven???",
+"101": "Is zeven \"even\" of oneven?",
+"102": "Is zeven EVEN of oneven?",
+"103": "Is zeven \"even\" of oneven???"
 }
 },
 {
 "id": "b3f191c5c8",
 "s": "Goed! Zeven is oneven.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Zeven is \"oneven\".",
+"102": "Goed! Zeven is ONEVEN.",
+"103": "Goed! Zeven is \"oneven\"."
+}
 },
 {
 "id": "8c8e44db14",
@@ -13315,20 +14853,34 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103
 ],
 "v": {
 "80": "Is acht even of oneven???",
 "81": "Is acht even of oneven?!",
-"82": "Is acht even of oneven???"
+"82": "Is acht even of oneven???",
+"101": "Is acht \"even\" of oneven?",
+"102": "Is acht EVEN of oneven?",
+"103": "Is acht \"even\" of oneven???"
 }
 },
 {
 "id": "05233db2e7",
 "s": "Goed! Acht is even.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Acht is \"even\".",
+"102": "Goed! Acht is EVEN.",
+"103": "Goed! Acht is \"even\"."
+}
 },
 {
 "id": "39517fb75a",
@@ -13368,20 +14920,34 @@
 4,
 80,
 81,
-82
+82,
+101,
+102,
+103
 ],
 "v": {
 "80": "Is negen even of oneven???",
 "81": "Is negen even of oneven?!",
-"82": "Is negen even of oneven???"
+"82": "Is negen even of oneven???",
+"101": "Is negen \"even\" of oneven?",
+"102": "Is negen EVEN of oneven?",
+"103": "Is negen \"even\" of oneven???"
 }
 },
 {
 "id": "caaa12729b",
 "s": "Goed! Negen is oneven.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Negen is \"oneven\".",
+"102": "Goed! Negen is ONEVEN.",
+"103": "Goed! Negen is \"oneven\"."
+}
 },
 {
 "id": "9bb769d39c",
@@ -13418,20 +14984,34 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103
 ],
 "v": {
 "80": "Is tien even of oneven???",
 "81": "Is tien even of oneven?!",
-"82": "Is tien even of oneven???"
+"82": "Is tien even of oneven???",
+"101": "Is tien \"even\" of oneven?",
+"102": "Is tien EVEN of oneven?",
+"103": "Is tien \"even\" of oneven???"
 }
 },
 {
 "id": "ad449366d2",
 "s": "Goed! Tien is even.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Tien is \"even\".",
+"102": "Goed! Tien is EVEN.",
+"103": "Goed! Tien is \"even\"."
+}
 },
 {
 "id": "ad626f5796",
@@ -13465,15 +15045,31 @@
 "id": "d685a96ac3",
 "s": "Is elf even of oneven?",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Is elf \"even\" of oneven?",
+"102": "Is elf EVEN of oneven?",
+"103": "Is elf \"even\" of oneven???"
+}
 },
 {
 "id": "30a5d10e52",
 "s": "Goed! Elf is oneven.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Elf is \"oneven\".",
+"102": "Goed! Elf is ONEVEN.",
+"103": "Goed! Elf is \"oneven\"."
+}
 },
 {
 "id": "b6cc7d7d89",
@@ -13510,20 +15106,34 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103
 ],
 "v": {
 "80": "Is twaalf even of oneven???",
 "81": "Is twaalf even of oneven?!",
-"82": "Is twaalf even of oneven???"
+"82": "Is twaalf even of oneven???",
+"101": "Is twaalf \"even\" of oneven?",
+"102": "Is twaalf EVEN of oneven?",
+"103": "Is twaalf \"even\" of oneven???"
 }
 },
 {
 "id": "ad50c48e00",
 "s": "Goed! Twaalf is even.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Twaalf is \"even\".",
+"102": "Goed! Twaalf is EVEN.",
+"103": "Goed! Twaalf is \"even\"."
+}
 },
 {
 "id": "907c80c99a",
@@ -13557,15 +15167,31 @@
 "id": "55a5f112b2",
 "s": "Is dertien even of oneven?",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Is dertien \"even\" of oneven?",
+"102": "Is dertien EVEN of oneven?",
+"103": "Is dertien \"even\" of oneven???"
+}
 },
 {
 "id": "e7cb69c975",
 "s": "Goed! Dertien is oneven.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Dertien is \"oneven\".",
+"102": "Goed! Dertien is ONEVEN.",
+"103": "Goed! Dertien is \"oneven\"."
+}
 },
 {
 "id": "b32acb02ca",
@@ -13602,20 +15228,34 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103
 ],
 "v": {
 "80": "Is veertien even of oneven???",
 "81": "Is veertien even of oneven?!",
-"82": "Is veertien even of oneven???"
+"82": "Is veertien even of oneven???",
+"101": "Is veertien \"even\" of oneven?",
+"102": "Is veertien EVEN of oneven?",
+"103": "Is veertien \"even\" of oneven???"
 }
 },
 {
 "id": "0fa7c56731",
 "s": "Goed! Veertien is even.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Veertien is \"even\".",
+"102": "Goed! Veertien is EVEN.",
+"103": "Goed! Veertien is \"even\"."
+}
 },
 {
 "id": "996c72beb2",
@@ -13652,20 +15292,34 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103
 ],
 "v": {
 "80": "Is vijftien even of oneven???",
 "81": "Is vijftien even of oneven?!",
-"82": "Is vijftien even of oneven???"
+"82": "Is vijftien even of oneven???",
+"101": "Is vijftien \"even\" of oneven?",
+"102": "Is vijftien EVEN of oneven?",
+"103": "Is vijftien \"even\" of oneven???"
 }
 },
 {
 "id": "db4e0fde2d",
 "s": "Goed! Vijftien is oneven.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Vijftien is \"oneven\".",
+"102": "Goed! Vijftien is ONEVEN.",
+"103": "Goed! Vijftien is \"oneven\"."
+}
 },
 {
 "id": "1072fcab6a",
@@ -13702,20 +15356,34 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103
 ],
 "v": {
 "80": "Is zestien even of oneven???",
 "81": "Is zestien even of oneven?!",
-"82": "Is zestien even of oneven???"
+"82": "Is zestien even of oneven???",
+"101": "Is zestien \"even\" of oneven?",
+"102": "Is zestien EVEN of oneven?",
+"103": "Is zestien \"even\" of oneven???"
 }
 },
 {
 "id": "9296efd24e",
 "s": "Goed! Zestien is even.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Zestien is \"even\".",
+"102": "Goed! Zestien is EVEN.",
+"103": "Goed! Zestien is \"even\"."
+}
 },
 {
 "id": "bf7896aa6e",
@@ -13752,20 +15420,34 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103
 ],
 "v": {
 "80": "Is zeventien even of oneven???",
 "81": "Is zeventien even of oneven?!",
-"82": "Is zeventien even of oneven???"
+"82": "Is zeventien even of oneven???",
+"101": "Is zeventien \"even\" of oneven?",
+"102": "Is zeventien EVEN of oneven?",
+"103": "Is zeventien \"even\" of oneven???"
 }
 },
 {
 "id": "4a813ccde9",
 "s": "Goed! Zeventien is oneven.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Zeventien is \"oneven\".",
+"102": "Goed! Zeventien is ONEVEN.",
+"103": "Goed! Zeventien is \"oneven\"."
+}
 },
 {
 "id": "0f266c9ed9",
@@ -13805,20 +15487,34 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103
 ],
 "v": {
 "80": "Is achttien even of oneven???",
 "81": "Is achttien even of oneven?!",
-"82": "Is achttien even of oneven???"
+"82": "Is achttien even of oneven???",
+"101": "Is achttien \"even\" of oneven?",
+"102": "Is achttien EVEN of oneven?",
+"103": "Is achttien \"even\" of oneven???"
 }
 },
 {
 "id": "6876d85d34",
 "s": "Goed! Achttien is even.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Achttien is \"even\".",
+"102": "Goed! Achttien is EVEN.",
+"103": "Goed! Achttien is \"even\"."
+}
 },
 {
 "id": "468839cd2d",
@@ -13858,20 +15554,34 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103
 ],
 "v": {
 "80": "Is negentien even of oneven???",
 "81": "Is negentien even of oneven?!",
-"82": "Is negentien even of oneven???"
+"82": "Is negentien even of oneven???",
+"101": "Is negentien \"even\" of oneven?",
+"102": "Is negentien EVEN of oneven?",
+"103": "Is negentien \"even\" of oneven???"
 }
 },
 {
 "id": "c52a607079",
 "s": "Goed! Negentien is oneven.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Negentien is \"oneven\".",
+"102": "Goed! Negentien is ONEVEN.",
+"103": "Goed! Negentien is \"oneven\"."
+}
 },
 {
 "id": "90635cd5b2",
@@ -13908,15 +15618,31 @@
 "id": "d2acd359b9",
 "s": "Is twintig even of oneven?",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Is twintig \"even\" of oneven?",
+"102": "Is twintig EVEN of oneven?",
+"103": "Is twintig \"even\" of oneven???"
+}
 },
 {
 "id": "88e4b1bd72",
 "s": "Goed! Twintig is even.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Twintig is \"even\".",
+"102": "Goed! Twintig is EVEN.",
+"103": "Goed! Twintig is \"even\"."
+}
 },
 {
 "id": "6660d020c1",
@@ -13950,15 +15676,31 @@
 "id": "e8ba951bfc",
 "s": "Is eenentwintig even of oneven?",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Is eenentwintig \"even\" of oneven?",
+"102": "Is eenentwintig EVEN of oneven?",
+"103": "Is eenentwintig \"even\" of oneven???"
+}
 },
 {
 "id": "fd3a02c89f",
 "s": "Goed! Eenentwintig is oneven.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Goed! Eenentwintig is \"oneven\".",
+"102": "Goed! Eenentwintig is ONEVEN.",
+"103": "Goed! Eenentwintig is \"oneven\"."
+}
 },
 {
 "id": "a8d43a9b0c",
@@ -14215,29 +15957,63 @@
 "id": "da4c1adf2c",
 "s": "Kijk naar het laatste cijfer. Dat is een nul. Dat is even.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Kijk naar het laatste cijfer. Dat is 'n nul. Dat is \"even\".",
+"102": "Kijk naar het laatste cijfer. Dat is un nul. Dat is EVEN.",
+"103": "Kijk naar het laatste cijfer. Dat is n nul. Dat is \"even\".",
+"104": "Kijk naar het laatste cijfer. Dat is 'n nul. Dat is \"EVEN\"."
+}
 },
 {
 "id": "539c1367d0",
 "s": "Kijk naar het laatste cijfer. Dat is een één. Dat is oneven.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Kijk naar het laatste cijfer. Dat is 'n één. Dat is \"oneven\".",
+"102": "Kijk naar het laatste cijfer. Dat is un één. Dat is ONEVEN.",
+"103": "Kijk naar het laatste cijfer. Dat is n één. Dat is \"oneven\"."
+}
 },
 {
 "id": "1bea53cc75",
 "s": "Kijk naar het laatste cijfer. Dat is een twee. Dat is even.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Kijk naar het laatste cijfer. Dat is 'n twee. Dat is \"even\".",
+"102": "Kijk naar het laatste cijfer. Dat is un twee. Dat is EVEN.",
+"103": "Kijk naar het laatste cijfer. Dat is n twee. Dat is \"even\"."
+}
 },
 {
 "id": "e5828980a2",
 "s": "Kijk naar het laatste cijfer. Dat is een drie. Dat is oneven.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Kijk naar het laatste cijfer. Dat is 'n drie. Dat is \"oneven\".",
+"102": "Kijk naar het laatste cijfer. Dat is un drie. Dat is ONEVEN.",
+"103": "Kijk naar het laatste cijfer. Dat is n drie. Dat is \"oneven\"."
+}
 },
 {
 "id": "4f4f12ac83",
@@ -14246,43 +16022,91 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Kijk naar het laatste cijfer. Dat is 'n vier. Dat is \"even\".",
+"102": "Kijk naar het laatste cijfer. Dat is un vier. Dat is EVEN.",
+"103": "Kijk naar het laatste cijfer. Dat is n vier. Dat is \"even\"."
+}
 },
 {
 "id": "bdbe2ae3b3",
 "s": "Kijk naar het laatste cijfer. Dat is een vijf. Dat is oneven.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Kijk naar het laatste cijfer. Dat is 'n vijf. Dat is \"oneven\".",
+"102": "Kijk naar het laatste cijfer. Dat is un vijf. Dat is ONEVEN.",
+"103": "Kijk naar het laatste cijfer. Dat is n vijf. Dat is \"oneven\"."
+}
 },
 {
 "id": "b94ef375d9",
 "s": "Kijk naar het laatste cijfer. Dat is een zes. Dat is even.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Kijk naar het laatste cijfer. Dat is 'n zes. Dat is \"even\".",
+"102": "Kijk naar het laatste cijfer. Dat is un zes. Dat is EVEN.",
+"103": "Kijk naar het laatste cijfer. Dat is n zes. Dat is \"even\"."
+}
 },
 {
 "id": "bd0cb81049",
 "s": "Kijk naar het laatste cijfer. Dat is een zeven. Dat is oneven.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Kijk naar het laatste cijfer. Dat is 'n zeven. Dat is \"oneven\".",
+"102": "Kijk naar het laatste cijfer. Dat is un zeven. Dat is ONEVEN.",
+"103": "Kijk naar het laatste cijfer. Dat is n zeven. Dat is \"oneven\"."
+}
 },
 {
 "id": "ffeb2c6269",
 "s": "Kijk naar het laatste cijfer. Dat is een acht. Dat is even.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Kijk naar het laatste cijfer. Dat is 'n acht. Dat is \"even\".",
+"102": "Kijk naar het laatste cijfer. Dat is un acht. Dat is EVEN.",
+"103": "Kijk naar het laatste cijfer. Dat is n acht. Dat is \"even\"."
+}
 },
 {
 "id": "bc596760ec",
 "s": "Kijk naar het laatste cijfer. Dat is een negen. Dat is oneven.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Kijk naar het laatste cijfer. Dat is 'n negen. Dat is \"oneven\".",
+"102": "Kijk naar het laatste cijfer. Dat is un negen. Dat is ONEVEN.",
+"103": "Kijk naar het laatste cijfer. Dat is n negen. Dat is \"oneven\"."
+}
 },
 {
 "id": "874fd0222c",
@@ -14375,15 +16199,33 @@
 "id": "5369d0a3c4",
 "s": "De shuttle ligt precies op de achterlijn. De lijn hoort erbij, dus hij is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De shuttle ligt precies op de achterlijn. De lijn hoort erbij, dus hij is \"in\".",
+"102": "De shuttle ligt precies op de achterlijn. De lijn hoort erbij, dus hij is IN.",
+"103": "De shuttle ligt precies op de achterlijn. De lijn hoort erbij, dus hij is ín.",
+"104": "De shuttle ligt precies op de achterlijn. De lijn hoort erbij, dus hij is \"in\"."
+}
 },
 {
 "id": "2a68a87ecc",
 "s": "De shuttle ligt net binnen de achterlijn, dus hij is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "De shuttle ligt net binnen de achterlijn, dus hij is \"in\".",
+"102": "De shuttle ligt net binnen de achterlijn, dus hij is IN.",
+"103": "De shuttle ligt net binnen de achterlijn, dus hij is ín."
+}
 },
 {
 "id": "51a7af8412",
@@ -14399,22 +16241,52 @@
 "id": "ac3593cd20",
 "s": "De shuttle ligt vlak bij de achterlijn. Die lijn telt nu niet mee, dus hij is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De shuttle ligt vlak bij de achterlijn. Die lijn telt nu niet mee, dus hij is \"in\".",
+"102": "De shuttle ligt vlak bij de achterlijn. Die lijn telt nu niet mee, dus hij is IN.",
+"103": "De shuttle ligt vlak bij de achterlijn. Die lijn telt nu niet mee, dus hij is ín.",
+"104": "De shuttle ligt vlak bij de achterlijn. Die lijn telt nu niet mee, dus hij is \"in\"."
+}
 },
 {
 "id": "8818ccdea1",
 "s": "De shuttle ligt precies op de achterste serveerlijn voor dubbelspel. De lijn hoort erbij, dus hij is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De shuttle ligt precies op de achterste serveerlijn voor dubbelspel. De lijn hoort erbij, dus hij is \"in\".",
+"102": "De shuttle ligt precies op de achterste serveerlijn voor dubbelspel. De lijn hoort erbij, dus hij is IN.",
+"103": "De shuttle ligt precies op de achterste serveerlijn voor dubbelspel. De lijn hoort erbij, dus hij is ín.",
+"104": "De shuttle ligt precies op de achterste serveerlijn voor dubbelspel. De lijn hoort erbij, dus hij is \"in\"."
+}
 },
 {
 "id": "660c858867",
 "s": "De shuttle ligt net binnen de achterste serveerlijn voor dubbelspel, dus hij is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De shuttle ligt net binnen de achterste serveerlijn voor dubbelspel, dus hij is \"in\".",
+"102": "De shuttle ligt net binnen de achterste serveerlijn voor dubbelspel, dus hij is IN.",
+"103": "De shuttle ligt net binnen de achterste serveerlijn voor dubbelspel, dus hij is ín.",
+"104": "De shuttle ligt net binnen de achterste serveerlijn voor dubbelspel, dus hij is \"in\"."
+}
 },
 {
 "id": "01773c6751",
@@ -14427,22 +16299,50 @@
 "id": "cea70a3d88",
 "s": "De shuttle ligt vlak bij de achterste serveerlijn voor dubbelspel. Die lijn telt nu niet mee, dus hij is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De shuttle ligt vlak bij de achterste serveerlijn voor dubbelspel. Die lijn telt nu niet mee, dus hij is \"in\".",
+"102": "De shuttle ligt vlak bij de achterste serveerlijn voor dubbelspel. Die lijn telt nu niet mee, dus hij is IN.",
+"103": "De shuttle ligt vlak bij de achterste serveerlijn voor dubbelspel. Die lijn telt nu niet mee, dus hij is ín.",
+"104": "De shuttle ligt vlak bij de achterste serveerlijn voor dubbelspel. Die lijn telt nu niet mee, dus hij is \"in\"."
+}
 },
 {
 "id": "c787ca9cd1",
 "s": "De shuttle ligt precies op de binnenste zijlijn. De lijn hoort erbij, dus hij is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De shuttle ligt precies op de binnenste zijlijn. De lijn hoort erbij, dus hij is \"in\".",
+"102": "De shuttle ligt precies op de binnenste zijlijn. De lijn hoort erbij, dus hij is IN.",
+"103": "De shuttle ligt precies op de binnenste zijlijn. De lijn hoort erbij, dus hij is ín.",
+"104": "De shuttle ligt precies op de binnenste zijlijn. De lijn hoort erbij, dus hij is \"in\"."
+}
 },
 {
 "id": "675e429cfb",
 "s": "De shuttle ligt net binnen de binnenste zijlijn, dus hij is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "De shuttle ligt net binnen de binnenste zijlijn, dus hij is \"in\".",
+"102": "De shuttle ligt net binnen de binnenste zijlijn, dus hij is IN.",
+"103": "De shuttle ligt net binnen de binnenste zijlijn, dus hij is ín."
+}
 },
 {
 "id": "c4d398ee7d",
@@ -14455,22 +16355,50 @@
 "id": "826e43f92f",
 "s": "De shuttle ligt vlak bij de binnenste zijlijn. Die lijn telt nu niet mee, dus hij is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De shuttle ligt vlak bij de binnenste zijlijn. Die lijn telt nu niet mee, dus hij is \"in\".",
+"102": "De shuttle ligt vlak bij de binnenste zijlijn. Die lijn telt nu niet mee, dus hij is IN.",
+"103": "De shuttle ligt vlak bij de binnenste zijlijn. Die lijn telt nu niet mee, dus hij is ín.",
+"104": "De shuttle ligt vlak bij de binnenste zijlijn. Die lijn telt nu niet mee, dus hij is \"in\"."
+}
 },
 {
 "id": "ecc9d0e6fd",
 "s": "De shuttle ligt precies op de buitenste zijlijn. De lijn hoort erbij, dus hij is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "De shuttle ligt precies op de buitenste zijlijn. De lijn hoort erbij, dus hij is \"in\".",
+"102": "De shuttle ligt precies op de buitenste zijlijn. De lijn hoort erbij, dus hij is IN.",
+"103": "De shuttle ligt precies op de buitenste zijlijn. De lijn hoort erbij, dus hij is ín."
+}
 },
 {
 "id": "e48f73c49c",
 "s": "De shuttle ligt net binnen de buitenste zijlijn, dus hij is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De shuttle ligt net binnen de buitenste zijlijn, dus hij is \"in\".",
+"102": "De shuttle ligt net binnen de buitenste zijlijn, dus hij is IN.",
+"103": "De shuttle ligt net binnen de buitenste zijlijn, dus hij is ín.",
+"104": "De shuttle ligt net binnen de buitenste zijlijn, dus hij is \"in\"."
+}
 },
 {
 "id": "04b379452e",
@@ -14483,22 +16411,52 @@
 "id": "3f5d636f95",
 "s": "De shuttle ligt vlak bij de buitenste zijlijn. Die lijn telt nu niet mee, dus hij is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De shuttle ligt vlak bij de buitenste zijlijn. Die lijn telt nu niet mee, dus hij is \"in\".",
+"102": "De shuttle ligt vlak bij de buitenste zijlijn. Die lijn telt nu niet mee, dus hij is IN.",
+"103": "De shuttle ligt vlak bij de buitenste zijlijn. Die lijn telt nu niet mee, dus hij is ín.",
+"104": "De shuttle ligt vlak bij de buitenste zijlijn. Die lijn telt nu niet mee, dus hij is \"in\"."
+}
 },
 {
 "id": "39451ec184",
 "s": "De shuttle ligt precies op de middenlijn. De lijn hoort erbij, dus hij is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De shuttle ligt precies op de middenlijn. De lijn hoort erbij, dus hij is \"in\".",
+"102": "De shuttle ligt precies op de middenlijn. De lijn hoort erbij, dus hij is IN.",
+"103": "De shuttle ligt precies op de middenlijn. De lijn hoort erbij, dus hij is ín.",
+"104": "De shuttle ligt precies op de middenlijn. De lijn hoort erbij, dus hij is \"in\"."
+}
 },
 {
 "id": "79dbffa8c8",
 "s": "De shuttle ligt net binnen de middenlijn, dus hij is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De shuttle ligt net binnen de middenlijn, dus hij is \"in\".",
+"102": "De shuttle ligt net binnen de middenlijn, dus hij is IN.",
+"103": "De shuttle ligt net binnen de middenlijn, dus hij is ín.",
+"104": "De shuttle ligt net binnen de middenlijn, dus hij is \"in\"."
+}
 },
 {
 "id": "4b422f5855",
@@ -14511,22 +16469,52 @@
 "id": "12fd9f1318",
 "s": "De shuttle ligt vlak bij de middenlijn. Die lijn telt nu niet mee, dus hij is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De shuttle ligt vlak bij de middenlijn. Die lijn telt nu niet mee, dus hij is \"in\".",
+"102": "De shuttle ligt vlak bij de middenlijn. Die lijn telt nu niet mee, dus hij is IN.",
+"103": "De shuttle ligt vlak bij de middenlijn. Die lijn telt nu niet mee, dus hij is ín.",
+"104": "De shuttle ligt vlak bij de middenlijn. Die lijn telt nu niet mee, dus hij is \"in\"."
+}
 },
 {
 "id": "eb700121e8",
 "s": "De shuttle ligt precies op de voorste serveerlijn. De lijn hoort erbij, dus hij is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De shuttle ligt precies op de voorste serveerlijn. De lijn hoort erbij, dus hij is \"in\".",
+"102": "De shuttle ligt precies op de voorste serveerlijn. De lijn hoort erbij, dus hij is IN.",
+"103": "De shuttle ligt precies op de voorste serveerlijn. De lijn hoort erbij, dus hij is ín.",
+"104": "De shuttle ligt precies op de voorste serveerlijn. De lijn hoort erbij, dus hij is \"in\"."
+}
 },
 {
 "id": "c1f12c5008",
 "s": "De shuttle ligt net binnen de voorste serveerlijn, dus hij is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De shuttle ligt net binnen de voorste serveerlijn, dus hij is \"in\".",
+"102": "De shuttle ligt net binnen de voorste serveerlijn, dus hij is IN.",
+"103": "De shuttle ligt net binnen de voorste serveerlijn, dus hij is ín.",
+"104": "De shuttle ligt net binnen de voorste serveerlijn, dus hij is \"in\"."
+}
 },
 {
 "id": "0993a51ce0",
@@ -14542,8 +16530,16 @@
 "id": "53f030b432",
 "s": "De shuttle ligt vlak bij de voorste serveerlijn. Die lijn telt nu niet mee, dus hij is in.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "De shuttle ligt vlak bij de voorste serveerlijn. Die lijn telt nu niet mee, dus hij is \"in\".",
+"102": "De shuttle ligt vlak bij de voorste serveerlijn. Die lijn telt nu niet mee, dus hij is IN.",
+"103": "De shuttle ligt vlak bij de voorste serveerlijn. Die lijn telt nu niet mee, dus hij is ín."
+}
 },
 {
 "id": "78bd1769d6",
@@ -15021,8 +17017,18 @@
 "id": "e427e2b4af",
 "s": "Sam serveert van rechts.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Samm serveert van rechts.",
+"102": "Sàm serveert van rechts.",
+"103": "Sahm serveert van rechts.",
+"104": "Sam serveert van rechts."
+}
 },
 {
 "id": "b24eda64da",
@@ -15030,8 +17036,18 @@
 "n": [
 1,
 2,
-3
-]
+3,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Samm serveerde.",
+"102": "Sàm serveerde.",
+"103": "Sahm serveerde.",
+"104": "Sam serveerde."
+}
 },
 {
 "id": "d155cdd096",
@@ -15040,15 +17056,33 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Samm?",
+"102": "Sàm?",
+"103": "Sahm???",
+"104": "Sam?!"
+}
 },
 {
 "id": "b57942fcc0",
 "s": "De ontvanger staat schuin tegenover de serveerder, en dat is Sam.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "De ontvanger staat schuin tegenover de serveerder, en dat is Samm.",
+"102": "De ontvanger staat schuin tegenover de serveerder, en dat is Sàm.",
+"103": "De ontvanger staat schuin tegenover de serveerder, en dat is Sahm."
+}
 },
 {
 "id": "c0e4fbb5bb",
@@ -15056,15 +17090,31 @@
 "n": [
 1,
 2,
-3
-]
+3,
+101,
+102,
+103
+],
+"v": {
+"101": "Dat is Samm.",
+"102": "Dat is Sàm.",
+"103": "Dat is Sahm."
+}
 },
 {
 "id": "7834b815a4",
 "s": "De ontvanger staat daar schuin tegenover, en dat is Sam.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "De ontvanger staat daar schuin tegenover, en dat is Samm.",
+"102": "De ontvanger staat daar schuin tegenover, en dat is Sàm.",
+"103": "De ontvanger staat daar schuin tegenover, en dat is Sahm."
+}
 },
 {
 "id": "92341c8e3a",
@@ -15270,15 +17320,33 @@
 "id": "ce930faaf7",
 "s": "Dan wisselen Sam en Noor van vak, en Sam serveert opnieuw.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Dan wisselen Samm en Noor van vak, en Samm serveert opnieuw.",
+"102": "Dan wisselen Sàm en Noor van vak, en Sàm serveert opnieuw.",
+"103": "Dan wisselen Sahm en Noor van vak, en Sahm serveert opnieuw.",
+"104": "Dan wisselen Sam en Noor van vak, en Sam serveert opnieuw."
+}
 },
 {
 "id": "57384d10b3",
 "s": "Dan wisselen Sam en Noor van vak, en Noor serveert opnieuw.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Dan wisselen Samm en Noor van vak, en Noor serveert opnieuw.",
+"102": "Dan wisselen Sàm en Noor van vak, en Noor serveert opnieuw.",
+"103": "Dan wisselen Sahm en Noor van vak, en Noor serveert opnieuw."
+}
 },
 {
 "id": "eca280a763",
@@ -15624,15 +17692,33 @@
 "id": "d8b97ecbd6",
 "s": "Een smash brengt een hoge shuttle in het midden.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Een smesh brengt een hoge shuttle in het midden.",
+"102": "Een smesj brengt een hoge shuttle in het midden.",
+"103": "Een smèsh brengt een hoge shuttle in het midden.",
+"104": "Een smesh brengt een hoge shuttle in het midden."
+}
 },
 {
 "id": "2fa0739a2d",
 "s": "De plek was goed. Maar een hoge shuttle krijg je in het midden met een smash.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "De plek was goed. Maar een hoge shuttle krijg je in het midden met een smesh.",
+"102": "De plek was goed. Maar een hoge shuttle krijg je in het midden met een smesj.",
+"103": "De plek was goed. Maar een hoge shuttle krijg je in het midden met een smèsh."
+}
 },
 {
 "id": "2b8c13f715",
@@ -15871,8 +17957,18 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Noor stopt halverwege de service en slaat dan pas.",
+"102": "Noor stopt halverwege de service en slaat dan pas.",
+"103": "Noor stopt halverwege de service en slaat dan pas.",
+"104": "Noor stopt halverwege de service en slaat dan pas."
+}
 },
 {
 "id": "8a6f0d9c31",
@@ -16298,8 +18394,18 @@
 "id": "2aac19fc69",
 "s": "Mo raakt de shuttle bij de service hoger dan één meter vijftien.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Mo raakt de shuttle bij de service hoger dan één meter vijftien.",
+"102": "Mo ráákt de shuttle bij de service hoger dan één meter vijftien.",
+"103": "Mo raakd de shuttle bij de service hoger dan één meter vijftien.",
+"104": "Mo raakt de shuttle bij de service hoger dan één meter vijftien."
+}
 },
 {
 "id": "3a785bceba",
@@ -16312,8 +18418,18 @@
 "id": "71c2bf4e22",
 "s": "Mo stopt halverwege de service en slaat dan pas.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Mo stopt halverwege de service en slaat dan pas.",
+"102": "Mo stopt halverwege de service en slaat dan pas.",
+"103": "Mo stopt halverwege de service en slaat dan pas.",
+"104": "Mo stopt halverwege de service en slaat dan pas."
+}
 },
 {
 "id": "aed71c73ab",
@@ -16762,8 +18878,18 @@
 "id": "e6b097e3d1",
 "s": "Lisa stopt halverwege de service en slaat dan pas.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Lisa stopt halverwege de service en slaat dan pas.",
+"102": "Lisa stopt halverwege de service en slaat dan pas.",
+"103": "Lisa stopt halverwege de service en slaat dan pas.",
+"104": "Lisa stopt halverwege de service en slaat dan pas."
+}
 },
 {
 "id": "485d8083cc",
@@ -17399,8 +19525,18 @@
 "id": "3ee52d18f6",
 "s": "Waar sla je je smash naartoe?",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Waar sla je je smesh naartoe?",
+"102": "Waar sla je je smesj naartoe?",
+"103": "Waar sla je je smèsh naartoe???",
+"104": "Waar sla je je smesh naartoe?!"
+}
 },
 {
 "id": "d701b5ff93",
@@ -17409,29 +19545,67 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Een smesh sla je bovenhands, maar deze shuttle is te laag.",
+"102": "Een smesj sla je bovenhands, maar deze shuttle is te laag.",
+"103": "Een smèsh sla je bovenhands, maar deze shuttle is te laag."
+}
 },
 {
 "id": "daedabd521",
 "s": "Een smash past niet bij deze shuttle.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Een smesh past niet bij deze shuttle.",
+"102": "Een smesj past niet bij deze shuttle.",
+"103": "Een smèsh past niet bij deze shuttle.",
+"104": "Een smesh past niet bij deze shuttle."
+}
 },
 {
 "id": "7a2df3aa7a",
 "s": "Je smash ging in het net.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Je smesh ging in het net.",
+"102": "Je smesj ging in het net.",
+"103": "Je smèsh ging in het net.",
+"104": "Je smesh ging in het net."
+}
 },
 {
 "id": "2b4d458775",
 "s": "Je smash landde over de achterlijn, dus hij is uit.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Je smesh landde over de achterlijn, dus hij is uit.",
+"102": "Je smesj landde over de achterlijn, dus hij is uit.",
+"103": "Je smèsh landde over de achterlijn, dus hij is uit.",
+"104": "Je smesh landde over de achterlijn, dus hij is uit."
+}
 },
 {
 "id": "140a8a55c9",
@@ -17440,15 +19614,33 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Je smesh landde in de zijstrook. Bij enkelspel tellen de binnenste zijlijnen, dus deze is uit.",
+"102": "Je smesj landde in de zijstrook. Bij enkelspel tellen de binnenste zijlijnen, dus deze is uit.",
+"103": "Je smèsh landde in de zijstrook. Bij enkelspel tellen de binnenste zijlijnen, dus deze is uit.",
+"104": "Je smesh landde in de zijstrook. Bij enkelspel tellen de binnenste zijlijnen, dus deze is uit."
+}
 },
 {
 "id": "50f8c55981",
 "s": "Een tip: je smash was niet de beste keuze.",
 "n": [
-1
-]
+1,
+101,
+102,
+103
+],
+"v": {
+"101": "Een tip: je smesh was niet de beste keuze.",
+"102": "Een tip: je smesj was niet de beste keuze.",
+"103": "Een tip: je smèsh was niet de beste keuze."
+}
 },
 {
 "id": "7408d29f1d",
@@ -17457,8 +19649,16 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103
+],
+"v": {
+"101": "Bij je smesh raakt je racket het net.",
+"102": "Bij je smesj raakt je racket het net.",
+"103": "Bij je smèsh raakt je racket het net."
+}
 },
 {
 "id": "5b5f8afe28",
@@ -17708,15 +19908,35 @@
 1,
 2,
 3,
-4
-]
+4,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Hier kun je beter 'n clear of 'n drop spelen.",
+"102": "Hier kun je beter un clear of un drop spelen.",
+"103": "Hier kun je beter een clear of een drop spelen.",
+"104": "Hier kun je beter 'n clear of 'n drop spelen."
+}
 },
 {
 "id": "412a7ad34e",
 "s": "Hier kun je beter een smash of een drop spelen.",
 "n": [
-1
-]
+1,
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Hier kun je beter 'n smesh of 'n drop spelen.",
+"102": "Hier kun je beter un smesj of un drop spelen.",
+"103": "Hier kun je beter een smèsh of een drop spelen.",
+"104": "Hier kun je beter 'n smesh of 'n drop spelen."
+}
 },
 {
 "id": "1a384af1fc",
@@ -30466,12 +32686,20 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103,
+104
 ],
 "v": {
 "80": "Wat mag er nu???",
 "81": "Wat mag er nu?!",
-"82": "Wat mag er nu???"
+"82": "Wat mag er nu???",
+"101": "Wat mag er nu?",
+"102": "Wat mag er nu?",
+"103": "Wat mag er nu???",
+"104": "Wat mag er nu?!"
 }
 },
 {
@@ -30593,12 +32821,20 @@
 1,
 80,
 81,
-82
+82,
+101,
+102,
+103,
+104
 ],
 "v": {
 "80": "Wanneer win je de set nu???",
 "81": "Wanneer win je de set nu?!",
-"82": "Wanneer win je de set nu???"
+"82": "Wanneer win je de set nu???",
+"101": "Wanneer win je de set nu?",
+"102": "Wanneer win je de set nu?",
+"103": "Wanneer win je de set nu???",
+"104": "Wanneer win je de set nu?!"
 }
 },
 {
@@ -32677,6 +34913,758 @@
 "57": "Óf als de ander de shuttle \"uit\" slaat. Hij kan dan wel aan \"jouw\" kant op de grond komen, maar buiten de lijnen. Ook dan krijg \"jij\" het punt.",
 "58": "\"Of\" als de ander de shuttle UIT slaat. Hij kan dan wel aan \"jouw\" kant op de grond komen, maar buiten de lijnen. Ook dan krijg \"jij\" het punt.",
 "59": "OF als de ander de shuttle \"uit\" slaat. Hij kan dan wel aan \"jouw\" kant op de grond komen, maar buiten de lijnen. Ook dan krijg \"jij\" het punt!"
+}
+},
+{
+"id": "4aa8cb270c",
+"s": "Je kunt alleen een punt krijgen als de shuttle bij de ander op de grond valt. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Je kunt alleen een punt krijgen als de shuttle bij de ander op de grond valt. Is dat \"waar\" of \"niet\" waar?",
+"102": "Je kunt alleen een punt krijgen als de shuttle bij de ander op de grond valt. Is dat WAAR, of NIET waar?",
+"103": "Je kunt alleen een punt krijgen als de shuttle bij de ander op de grond valt. Is dat \"waar\"... of \"niet\" waar???"
+}
+},
+{
+"id": "ffb98206f0",
+"s": "Een shuttle die buiten de lijnen valt, is uit. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Een shuttle die buiten de lijnen valt, is uit. Is dat \"waar\" of \"niet\" waar?",
+"102": "Een shuttle die buiten de lijnen valt, is uit. Is dat WAAR, of NIET waar?",
+"103": "Een shuttle die buiten de lijnen valt, is uit. Is dat \"waar\"... of \"niet\" waar???"
+}
+},
+{
+"id": "1d274d828c",
+"s": "Een shuttle op de lijn is uit. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Een shuttle op de lijn is uit. Is dat \"waar\" of \"niet\" waar?",
+"102": "Een shuttle op de lijn is uit. Is dat WAAR, of NIET waar?",
+"103": "Een shuttle op de lijn is uit. Is dat \"waar\"... of \"niet\" waar???"
+}
+},
+{
+"id": "a559b33752",
+"s": "Je serveert pas als de ander klaar is. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Je serveert pas als de ander klaar is. Is dat \"waar\" of \"niet\" waar?",
+"102": "Je serveert pas als de ander klaar is. Is dat WAAR, of NIET waar?",
+"103": "Je serveert pas als de ander klaar is. Is dat \"waar\"... of \"niet\" waar???"
+}
+},
+{
+"id": "852102ce29",
+"s": "Wie de rally wint, krijgt een punt. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Wie de rally wint, krijgt een punt. Is dat \"waar\" of \"niet\" waar?",
+"102": "Wie de rally wint, krijgt een punt. Is dat WAAR, of NIET waar?",
+"103": "Wie de rally wint, krijgt een punt. Is dat \"waar\"... of \"niet\" waar???"
+}
+},
+{
+"id": "165033dda3",
+"s": "Je mag onder het net door kruipen om de shuttle te pakken. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Je mag onder het net door kruipen om de shuttle te pakken. Is dat \"waar\" of \"niet\" waar?",
+"102": "Je mag onder het net door kruipen om de shuttle te pakken. Is dat WAAR, of NIET waar?",
+"103": "Je mag onder het net door kruipen om de shuttle te pakken. Is dat \"waar\"... of \"niet\" waar???"
+}
+},
+{
+"id": "ffd4edc63e",
+"s": "Bij een let krijgt niemand een punt. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Bij een let krijgt niemand een punt. Is dat \"waar\" of \"niet\" waar?",
+"102": "Bij een let krijgt niemand een punt. Is dat WAAR, of NIET waar?",
+"103": "Bij een let krijgt niemand een punt. Is dat \"waar\"... of \"niet\" waar???"
+}
+},
+{
+"id": "ab5bf74e28",
+"s": "Bij dubbelspel mogen jij en je maatje de shuttle allebei raken voordat hij teruggaat. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Bij dubbelspel mogen jij en je maatje de shuttle allebei raken voordat hij teruggaat. Is dat \"waar\" of \"niet\" waar?",
+"102": "Bij dubbelspel mogen jij en je maatje de shuttle allebei raken voordat hij teruggaat. Is dat WAAR, of NIET waar?",
+"103": "Bij dubbelspel mogen jij en je maatje de shuttle allebei raken voordat hij teruggaat. Is dat \"waar\"... of \"niet\" waar???"
+}
+},
+{
+"id": "4f76d029e2",
+"s": "Je mag hard roepen als de ander gaat slaan. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Je mag hard roepen als de ander gaat slaan. Is dat \"waar\" of \"niet\" waar?",
+"102": "Je mag hard roepen als de ander gaat slaan. Is dat WAAR, of NIET waar?",
+"103": "Je mag hard roepen als de ander gaat slaan. Is dat \"waar\"... of \"niet\" waar???"
+}
+},
+{
+"id": "90db346b04",
+"s": "Na het spelen geef je elkaar een high-five of een boks. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Na het spelen geef je elkaar een high-five of een boks. Is dat \"waar\" of \"niet\" waar?",
+"102": "Na het spelen geef je elkaar een high-five of een boks. Is dat WAAR, of NIET waar?",
+"103": "Na het spelen geef je elkaar een high-five of een boks. Is dat \"waar\"... of \"niet\" waar???"
+}
+},
+{
+"id": "bacd6da9a5",
+"s": "Is de service goed? Dan wordt het veld groter. Na de service telt namelijk de hele enkelspelbaan. Die is lang en smal, en ook het vak dat vlak achter het net ligt, telt mee. De smalle strook aan de zijkant hoort er bij enkelspel niet bij.",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Is de service goed? Dan wordt het veld groter. Na de service telt namelijk de hele enkelspelbaan. Die is lang en smal, en ook het vak dat vlak achter het net ligt, telt mee. De smalle strook aan de zijkant hoort er bij enkelspel niet bij.",
+"102": "Is de service goed? Dan wordt het veld groter. Na de service telt namelijk de hele enkelspelbaan. Die is lang en smal, en ook het vak dat vlak achter het net ligt, telt mee. De smalle strook aan de zijkant hoort er bij enkelspel niet bij.",
+"103": "Is de service goed? Dan wordt het veld groter. Na de service telt namelijk de hele enkelspelbaan. Die is lang en smal, en ook het vak dat vlak achter het net ligt, telt mee. De smalle strook aan de zijkant hoort er bij enkelspel niet bij."
+}
+},
+{
+"id": "40dded214c",
+"s": "Je kijkt naar de plek waar de shuttle als eerste de grond raakt. Dat is bijna altijd het dopje. Raakt het dopje de lijn? Dan is hij in, ook al ligt de rok daarna buiten de lijn of als de shuttle verder buiten de baan schuift.",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Je kijkt naar de plek waar de shuttle als eerste de grond raakt. Dat is bijna altijd het dopje. Raakt het dopje de lijn? Dan is hij in, ook al ligt de rok daarna buiten de lijn of als de shuttle verder buiten de baan schuift.",
+"102": "Je kijkt naar de plek waar de shuttle als eerste de grond raakt. Dat is bijna altijd het dopje. Raakt het dopje de lijn? Dan is hij in, ook al ligt de rok daarna buiten de lijn of als de shuttle verder buiten de baan schuift.",
+"103": "Je kijkt naar de plek waar de shuttle als eerste de grond raakt. Dat is bijna altijd het dopje. Raakt het dopje de lijn? Dan is hij in, ook al ligt de rok daarna buiten de lijn of als de shuttle verder buiten de baan schuift."
+}
+},
+{
+"id": "38945b567b",
+"s": "Bij de service gelden andere lijnen dan na de service. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Bij de service gelden andere lijnen dan na de service. Is dat \"waar\" of \"niet\" waar?",
+"102": "Bij de service gelden andere lijnen dan na de service. Is dat WAAR, of NIET waar?",
+"103": "Bij de service gelden andere lijnen dan na de service. Is dat \"waar\"... of \"niet\" waar???"
+}
+},
+{
+"id": "1d37a1b0cb",
+"s": "Het dopje raakte als eerste de lijn, dus de shuttle is nu in.",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Het dopje raakte als eerste de lijn, dus de shuttle is nu in.",
+"102": "Het dopje raakte als eerste de lijn, dus de shuttle is nu in.",
+"103": "Het dopje raakte als eerste de lijn, dus de shuttle is nu in.",
+"104": "Het dopje raakte als eerste de lijn, dus de shuttle is nu in."
+}
+},
+{
+"id": "535db1ee60",
+"s": "Bij de service mag je op de lijn staan. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Bij de service mag je op de lijn staan. Is dat \"waar\" of \"niet\" waar?",
+"102": "Bij de service mag je op de lijn staan. Is dat WAAR, of NIET waar?",
+"103": "Bij de service mag je op de lijn staan. Is dat \"waar\"... of \"niet\" waar???",
+"104": "Bij de service mag je op de lijn staan. Is dat WAAR of NIET waar??"
+}
+},
+{
+"id": "86b1e28a66",
+"s": "Kijk goed wat de ontvanger deed. Probeerde hij te slaan? Of niet?",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Kijk goed wat de ontvanger deed. Probeerde hij te slaan? Of niet?",
+"102": "Kijk goed wat de ontvanger deed. Probeerde hij te slaan? Of niet?",
+"103": "Kijk goed wat de ontvanger deed. Probeerde hij te slaan? Of niet???",
+"104": "Kijk goed wat de ontvanger deed. Probeerde hij te slaan? Of niet?!"
+}
+},
+{
+"id": "a1e73b88cb",
+"s": "Na een let krijgt de serveerder een punt. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Na een let krijgt de serveerder een punt. Is dat \"waar\" of \"niet\" waar?",
+"102": "Na een let krijgt de serveerder een punt. Is dat WAAR, of NIET waar?",
+"103": "Na een let krijgt de serveerder een punt. Is dat \"waar\"... of \"niet\" waar???",
+"104": "Na een let krijgt de serveerder een punt. Is dat WAAR of NIET waar??"
+}
+},
+{
+"id": "f42101e38a",
+"s": "Na de service mogen beide spelers van een team slaan, maar niet allebei achter elkaar. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Na de service mogen beide spelers van een team slaan, maar niet allebei achter elkaar. Is dat \"waar\" of \"niet\" waar?",
+"102": "Na de service mogen beide spelers van een team slaan, maar niet allebei achter elkaar. Is dat WAAR, of NIET waar?",
+"103": "Na de service mogen beide spelers van een team slaan, maar niet allebei achter elkaar. Is dat \"waar\"... of \"niet\" waar???",
+"104": "Na de service mogen beide spelers van een team slaan, maar niet allebei achter elkaar. Is dat WAAR of NIET waar??"
+}
+},
+{
+"id": "c9f9642942",
+"s": "Je mag een set expres weggeven zonder te spelen. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Je mag een set expres weggeven zonder te spelen. Is dat \"waar\" of \"niet\" waar?",
+"102": "Je mag een set expres weggeven zonder te spelen. Is dat WAAR, of NIET waar?",
+"103": "Je mag een set expres weggeven zonder te spelen. Is dat \"waar\"... of \"niet\" waar???",
+"104": "Je mag een set expres weggeven zonder te spelen. Is dat WAAR of NIET waar??"
+}
+},
+{
+"id": "48ca343f28",
+"s": "Ook als je verliest, geef je de ander een boks of een high-five. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Ook als je verliest, geef je de ander een boks of een high-five. Is dat \"waar\" of \"niet\" waar?",
+"102": "Ook als je verliest, geef je de ander een boks of een high-five. Is dat WAAR, of NIET waar?",
+"103": "Ook als je verliest, geef je de ander een boks of een high-five. Is dat \"waar\"... of \"niet\" waar???"
+}
+},
+{
+"id": "6d0fe511ce",
+"s": "Gaat de shuttle hoog en ver? Of zacht en kort?",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Gaat de shuttle hoog en ver? Of zacht en kort?",
+"102": "Gaat de shuttle hoog en ver? Of zacht en kort?",
+"103": "Gaat de shuttle hoog en ver? Of zacht en kort???",
+"104": "Gaat de shuttle hoog en ver? Of zacht en kort?!"
+}
+},
+{
+"id": "5b0eb890a0",
+"s": "Ook als de ontvanger de rally wint, krijgt hij een punt. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Ook als de ontvanger de rally wint, krijgt hij een punt. Is dat \"waar\" of \"niet\" waar?",
+"102": "Ook als de ontvanger de rally wint, krijgt hij een punt. Is dat WAAR, of NIET waar?",
+"103": "Ook als de ontvanger de rally wint, krijgt hij een punt. Is dat \"waar\"... of \"niet\" waar???",
+"104": "Ook als de ontvanger de rally wint, krijgt hij een punt. Is dat WAAR of NIET waar??"
+}
+},
+{
+"id": "094e8ee4be",
+"s": "Je mag de stand een beetje gunstiger zeggen als niemand het merkt. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Je mag de stand een beetje gunstiger zeggen als niemand het merkt. Is dat \"waar\" of \"niet\" waar?",
+"102": "Je mag de stand een beetje gunstiger zeggen als niemand het merkt. Is dat WAAR, of NIET waar?",
+"103": "Je mag de stand een beetje gunstiger zeggen als niemand het merkt. Is dat \"waar\"... of \"niet\" waar???",
+"104": "Je mag de stand een beetje gunstiger zeggen als niemand het merkt. Is dat WAAR of NIET waar??"
+}
+},
+{
+"id": "279d36054d",
+"s": "De partner van de serveerder mag pal voor de ontvanger gaan staan om het zicht te blokkeren. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De partner van de serveerder mag pal voor de ontvanger gaan staan om het zicht te blokkeren. Is dat \"waar\" of \"niet\" waar?",
+"102": "De partner van de serveerder mag pal voor de ontvanger gaan staan om het zicht te blokkeren. Is dat WAAR, of NIET waar?",
+"103": "De partner van de serveerder mag pal voor de ontvanger gaan staan om het zicht te blokkeren. Is dat \"waar\"... of \"niet\" waar???",
+"104": "De partner van de serveerder mag pal voor de ontvanger gaan staan om het zicht te blokkeren. Is dat WAAR of NIET waar??"
+}
+},
+{
+"id": "c9d9a9a2bd",
+"s": "Je mag midden in de rally even stoppen om advies te vragen. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Je mag midden in de rally even stoppen om advies te vragen. Is dat \"waar\" of \"niet\" waar?",
+"102": "Je mag midden in de rally even stoppen om advies te vragen. Is dat WAAR, of NIET waar?",
+"103": "Je mag midden in de rally even stoppen om advies te vragen. Is dat \"waar\"... of \"niet\" waar???",
+"104": "Je mag midden in de rally even stoppen om advies te vragen. Is dat WAAR of NIET waar??"
+}
+},
+{
+"id": "1543c2bcaf",
+"s": "Hoe je zelf een partij speelt. Van inspelen tot aan de uitslag.",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Hoe je zelf een partij speelt. Van inspelen tot aan de uitslag.",
+"102": "Hoe je zelf een partij speelt. Van inspelen tot aan de uitslag.",
+"103": "Hoe je zelf een partij speelt. Van inspelen tot aan de uitslag.",
+"104": "Hoe je zelf een partij speelt. Van inspelen tot aan de uitslag."
+}
+},
+{
+"id": "5c4a08295c",
+"s": "Voordat de partij begint, speel je eerst even in. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Voordat de partij begint, speel je eerst even in. Is dat \"waar\" of \"niet\" waar?",
+"102": "Voordat de partij begint, speel je eerst even in. Is dat WAAR, of NIET waar?",
+"103": "Voordat de partij begint, speel je eerst even in. Is dat \"waar\"... of \"niet\" waar???"
+}
+},
+{
+"id": "cca1439c01",
+"s": "Bij enkelspel staan de netpalen op de enkelspellijnen. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Bij enkelspel staan de netpalen op de enkelspellijnen. Is dat \"waar\" of \"niet\" waar?",
+"102": "Bij enkelspel staan de netpalen op de enkelspellijnen. Is dat WAAR, of NIET waar?",
+"103": "Bij enkelspel staan de netpalen op de enkelspellijnen. Is dat \"waar\"... of \"niet\" waar???"
+}
+},
+{
+"id": "b89f306b50",
+"s": "Blijft de shuttle bij de service in of op het net hangen? Dan is dat een fout.",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Blijft de shuttle bij de service in of op het net hangen? Dan is dat een fout.",
+"102": "Blijft de shuttle bij de service in of op het net hangen? Dan is dat een fout.",
+"103": "Blijft de shuttle bij de service in of op het net hangen? Dan is dat een fout.",
+"104": "Blijft de shuttle bij de service in of op het net hangen? Dan is dat een fout."
+}
+},
+{
+"id": "92a6bc623f",
+"s": "Het ontvangende team wisselt van vak na elk punt. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Het ontvangende team wisselt van vak na elk punt. Is dat \"waar\" of \"niet\" waar?",
+"102": "Het ontvangende team wisselt van vak na elk punt. Is dat WAAR, of NIET waar?",
+"103": "Het ontvangende team wisselt van vak na elk punt. Is dat \"waar\"... of \"niet\" waar???",
+"104": "Het ontvangende team wisselt van vak na elk punt. Is dat WAAR of NIET waar??"
+}
+},
+{
+"id": "866fb73cf6",
+"s": "Bij een opstellingsfout gaat de stand terug naar het begin van de set. Is dat waar of niet waar?",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Bij een opstellingsfout gaat de stand terug naar het begin van de set. Is dat \"waar\" of \"niet\" waar?",
+"102": "Bij een opstellingsfout gaat de stand terug naar het begin van de set. Is dat WAAR, of NIET waar?",
+"103": "Bij een opstellingsfout gaat de stand terug naar het begin van de set. Is dat \"waar\"... of \"niet\" waar???"
+}
+},
+{
+"id": "4c5e9537c5",
+"s": "Komt de shuttle hoog bij jou en sta je goed? Dan is een smash je kans om te scoren.",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Komt de shuttle hoog bij jou en sta je goed? Dan is een smesh je kans om te scoren.",
+"102": "Komt de shuttle hoog bij jou en sta je goed? Dan is een smesj je kans om te scoren.",
+"103": "Komt de shuttle hoog bij jou en sta je goed? Dan is een smèsh je kans om te scoren.",
+"104": "Komt de shuttle hoog bij jou en sta je goed? Dan is een smesh je kans om te scoren."
+}
+},
+{
+"id": "c23f0b66d4",
+"s": "Komt de shuttle hoog bij jou en staat de ander ver weg? Wat kies je?",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Komt de shuttle hoog bij jou en staat de ander ver weg? Wat kies je?",
+"102": "Komt de shuttle hoog bij jou en staat de ander ver weg? Wat kies je?",
+"103": "Komt de shuttle hoog bij jou en staat de ander ver weg? Wat kies je???",
+"104": "Komt de shuttle hoog bij jou en staat de ander ver weg? Wat kies je?!"
+}
+},
+{
+"id": "c7b03c0d99",
+"s": "Wat vind jij? Goed, fout, of let?",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Wat vind jij? Goed, fout, of let?",
+"102": "Wat vind jij? Goed, fout, of let?",
+"103": "Wat vind jij? Goed, fout, of let???",
+"104": "Wat vind jij? Goed, fout, of let?!"
+}
+},
+{
+"id": "9cc0bcc2ab",
+"s": "Denk aan de regels. Raak de shuttle onder de één meter vijftien en sla eerst tegen de dop. Houd je voeten stil. Sta niet op de lijn en sla in één beweging. En o ja, was de ontvanger klaar?",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Denk aan de regels. Raak de shuttle onder de één meter vijftien en sla eerst tegen de dop. Houd je voeten stil. Sta niet op de lijn en sla in één beweging. En o ja, was de ontvanger klaar?",
+"102": "Denk aan de regels. Raak de shuttle onder de één meter vijftien en sla eerst tegen de dop. Houd je voeten stil. Sta niet op de lijn en sla in één beweging. En o ja, was de ontvanger klaar?",
+"103": "Denk aan de regels. Raak de shuttle onder de één meter vijftien en sla eerst tegen de dop. Houd je voeten stil. Sta niet op de lijn en sla in één beweging. En o ja, was de ontvanger klaar???"
+}
+},
+{
+"id": "879b4ceb34",
+"s": "De toss bepaalt wie er mag beginnen. Naar wie de dop wijst, is de winnaar van de toss.",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "De toss bepaalt wie er mag beginnen. Naar wie de dop wijst, is de winnaar van de toss.",
+"102": "De toss bepaalt wie er mag beginnen. Naar wie de dop wijst, is de winnaar van de toss.",
+"103": "De toss bepaalt wie er mag beginnen. Naar wie de dop wijst, is de winnaar van de toss.",
+"104": "De toss bepaalt wie er mag beginnen. Naar wie de dop wijst, is de winnaar van de toss."
+}
+},
+{
+"id": "0e37002eac",
+"s": "Raak je met je racket, lichaam of kleding het net terwijl de shuttle in het spel is, dan is dat een fout en dus een punt voor de ander.",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Raak je met je racket, lichaam of kleding het net terwijl de shuttle in het spel is, dan is dat een fout en dus een punt voor de \"ander\".",
+"102": "Raak je met je racket, lichaam of kleding het net terwijl de shuttle in het spel is, dan is dat een fout en dus een punt voor de ANDER.",
+"103": "Raak je met je racket, lichaam of kleding het net terwijl de shuttle in het spel is, dan is dat een fout en dus een punt voor de \"ander\".",
+"104": "Raak je met je racket, lichaam of kleding het net terwijl de shuttle in het spel is, dan is dat een fout en dus een punt voor de \"ANDER\"."
+}
+},
+{
+"id": "444d2e34b2",
+"s": "De shuttle landde aan jouw kant. Zonder scheidsrechter beslis jij. Is hij in? Of uit?",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "De shuttle landde aan jouw kant. Zonder scheidsrechter beslis jij. Is hij in? Of uit?",
+"102": "De shuttle landde aan jouw kant. Zonder scheidsrechter beslis jij. Is hij in? Of uit?",
+"103": "De shuttle landde aan jouw kant. Zonder scheidsrechter beslis jij. Is hij in? Of uit???"
+}
+},
+{
+"id": "ed58181203",
+"s": "Twee kun je verdelen in één tweetje. Dus twee is even.",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Twee kun je verdelen in één tweetje. Dus twee is \"even\".",
+"102": "Twee kun je verdelen in één tweetje. Dus twee is EVEN.",
+"103": "Twee kun je verdelen in één tweetje. Dus twee is \"even\".",
+"104": "Twee kun je verdelen in één tweetje. Dus twee is \"EVEN\"."
+}
+},
+{
+"id": "713d4de3e6",
+"s": "Vier kun je verdelen in twee tweetjes. Dus vier is even.",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Vier kun je verdelen in twee tweetjes. Dus vier is \"even\".",
+"102": "Vier kun je verdelen in twee tweetjes. Dus vier is EVEN.",
+"103": "Vier kun je verdelen in twee tweetjes. Dus vier is \"even\"."
+}
+},
+{
+"id": "6e3f60862c",
+"s": "Zes kun je verdelen in drie tweetjes. Dus zes is even.",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Zes kun je verdelen in drie tweetjes. Dus zes is \"even\".",
+"102": "Zes kun je verdelen in drie tweetjes. Dus zes is EVEN.",
+"103": "Zes kun je verdelen in drie tweetjes. Dus zes is \"even\"."
+}
+},
+{
+"id": "47b7b3ade7",
+"s": "Acht kun je verdelen in vier tweetjes. Dus acht is even.",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Acht kun je verdelen in vier tweetjes. Dus acht is \"even\".",
+"102": "Acht kun je verdelen in vier tweetjes. Dus acht is EVEN.",
+"103": "Acht kun je verdelen in vier tweetjes. Dus acht is \"even\"."
+}
+},
+{
+"id": "dbb96d2d7f",
+"s": "Tien kun je verdelen in vijf tweetjes. Dus tien is even.",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Tien kun je verdelen in vijf tweetjes. Dus tien is \"even\".",
+"102": "Tien kun je verdelen in vijf tweetjes. Dus tien is EVEN.",
+"103": "Tien kun je verdelen in vijf tweetjes. Dus tien is \"even\"."
+}
+},
+{
+"id": "58bd7510dc",
+"s": "Twaalf kun je verdelen in zes tweetjes. Dus twaalf is even.",
+"n": [
+101,
+102,
+103
+],
+"v": {
+"101": "Twaalf kun je verdelen in zes tweetjes. Dus twaalf is \"even\".",
+"102": "Twaalf kun je verdelen in zes tweetjes. Dus twaalf is EVEN.",
+"103": "Twaalf kun je verdelen in zes tweetjes. Dus twaalf is \"even\"."
+}
+},
+{
+"id": "031e9d5ea1",
+"s": "Uit welk vak serveer je? Links? Of rechts? Tik op het vak.",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Uit welk vak serveer je? Links? Of rechts? Tik op het vak.",
+"102": "Uit welk vak serveer je? Links? Of rechts? Tik op het vak.",
+"103": "Uit welk vak serveer je? Links? Of rechts? Tik op het vak.",
+"104": "Uit welk vak serveer je? Links? Of rechts? Tik op het vak."
+}
+},
+{
+"id": "d00886c76c",
+"s": "Uit welk vak serveer je? Links? Of rechts?",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Uit welk vak serveer je? Links? Of rechts?",
+"102": "Uit welk vak serveer je? Links? Of rechts?",
+"103": "Uit welk vak serveer je? Links? Of rechts???",
+"104": "Uit welk vak serveer je? Links? Of rechts?!"
+}
+},
+{
+"id": "29e62d5b43",
+"s": "In welk vak ga jij staan? Links? Of rechts?",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "In welk vak ga jij staan? Links? Of rechts?",
+"102": "In welk vak ga jij staan? Links? Of rechts?",
+"103": "In welk vak ga jij staan? Links? Of rechts???",
+"104": "In welk vak ga jij staan? Links? Of rechts?!"
+}
+},
+{
+"id": "c9a4ffcbea",
+"s": "Is hij in? Of uit?",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Is hij in? Of uit?",
+"102": "Is hij in? Of uit?",
+"103": "Is hij in? Of uit???",
+"104": "Is hij in? Of uit?!"
+}
+},
+{
+"id": "b2b30ff939",
+"s": "Moeten Sam en Noor nu van vak wisselen? Ja? Of nee?",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Moeten Samm en Noor nu van vak wisselen? Ja? Of nee?",
+"102": "Moeten Sàm en Noor nu van vak wisselen? Ja? Of nee?",
+"103": "Moeten Sahm en Noor nu van vak wisselen? Ja? Of nee???",
+"104": "Moeten Sam en Noor nu van vak wisselen? Ja? Of nee?!"
+}
+},
+{
+"id": "79093c17d6",
+"s": "Moeten Lisa en Mo nu van vak wisselen? Ja? Of nee?",
+"n": [
+101,
+102,
+103,
+104
+],
+"v": {
+"101": "Moeten Lisa en Mo nu van vak wisselen? Ja? Of nee?",
+"102": "Moeten Lisa en Mo nu van vak wisselen? Ja? Of nee?",
+"103": "Moeten Lisa en Mo nu van vak wisselen? Ja? Of nee???",
+"104": "Moeten Lisa en Mo nu van vak wisselen? Ja? Of nee?!"
 }
 }
 ]
