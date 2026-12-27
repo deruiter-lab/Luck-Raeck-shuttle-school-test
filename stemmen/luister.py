@@ -33,8 +33,8 @@ json.dump(R, open(uit, 'w', encoding='utf-8'), ensure_ascii=False, separators=('
 tak = os.environ['GITHUB_REF_NAME']
 subprocess.run(['git', 'add', uit], check=True)
 subprocess.run(['git', 'commit', '-qm', f'Controle van de opnames, deel {deel} [skip ci]'])
-for _ in range(8):
+for _ in range(25):
     subprocess.run(['git', 'pull', '-q', '--rebase', 'origin', tak])
     if not subprocess.run(['git', 'push', '-q', 'origin', f'HEAD:{tak}']).returncode:
         break
-    time.sleep(5 + 3 * deel)
+    time.sleep(2 + deel % 5)
