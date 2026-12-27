@@ -92,7 +92,7 @@ def neem(o, i):
     try:
         if not os.path.exists(pad):
             ssml = ("<speak version='1.0' xmlns='http://www.w3.org/2001/10/synthesis' xml:lang='nl-NL'>"
-                    f"<voice name='{STEM}'><lang xml:lang='nl-NL'>{escape(o['s'])}</lang></voice></speak>")
+                    f"<voice name='{STEM}'><lang xml:lang='nl-NL'>{escape(o.get('v', {}).get(str(i), o['s']))}</lang></voice></speak>")
             ruw = haal(tts, TTS, ssml.encode(), {'Content-Type': 'application/ssml+xml; charset=utf-8',
                                                  'X-Microsoft-OutputFormat': 'audio-24khz-96kbitrate-mono-mp3'})
             if not ruw:
