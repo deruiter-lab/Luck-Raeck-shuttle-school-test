@@ -24,7 +24,10 @@
 "id": "cbb4e332b7",
 "s": "Racket vasthouden, en onderhands en bovenhands slaan.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -96,7 +99,10 @@
 "id": "2e3315ce9b",
 "s": "Dat de shuttle zo hoog mogelijk gaat?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -196,7 +202,10 @@
 "id": "d4cd7c0296",
 "s": "Oranje slaat de shuttle. Hij landt achter de achterste lijn van Blauw. Wie krijgt nu het punt? Blauw of Oranje?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -324,7 +333,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -373,7 +383,10 @@
 "id": "9103c2d6c7",
 "s": "Je geeft je racket een hand. Rustig vasthouden.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -498,7 +511,10 @@
 "id": "b871013c86",
 "s": "Jij hebt drie punten en wint de rally. Hoeveel punten heb je nu?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -507,7 +523,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -516,7 +533,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -525,7 +543,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -555,7 +574,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -564,7 +584,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -573,7 +594,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -622,14 +644,20 @@
 "id": "17579b43d2",
 "s": "Het net raak je nooit aan. Niet met je racket, niet met je hand en niet met je kleren. O ja, ook kruip je er niet onderdoor!",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "f6c9d92ae6",
 "s": "Raakt de shuttle je lichaam? Dan is het ook fout, want je slaat de shuttle alleen met je racket.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -778,7 +806,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -787,7 +816,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -796,21 +826,28 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
 "id": "bce3f41c91",
 "s": "Opnieuw spelen heet een let.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "d71230394f",
 "s": "Bij dubbelspel speel je met z'n tweeën tegen twee anderen. Jij en je maatje zijn dan een team.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -840,7 +877,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -849,7 +887,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -926,7 +965,10 @@
 "id": "6f109e4a3d",
 "s": "Na het spelen geef je elkaar een high-five of een boks. Goed gespeeld!",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -963,7 +1005,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -981,7 +1024,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -1039,7 +1083,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -1048,14 +1093,19 @@
 "n": [
 1,
 2,
-3
+3,
+4,
+5
 ]
 },
 {
 "id": "e9bb2f14f3",
 "s": "Een lage shuttle sla je onderhands, dus van onder naar boven.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -1083,21 +1133,30 @@
 "id": "9ea0a626dc",
 "s": "Een hoge shuttle sla je bovenhands, met je racket boven je hoofd.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "0cbbaa7553",
 "s": "Je slaat met je handpalm naar de shuttle. Dat is een forehand. Is dat waar of niet waar?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "183bc172fc",
 "s": "Klopt! Handpalm naar de shuttle is forehand. Met de rug van je hand naar de shuttle is backhand.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -1767,7 +1826,10 @@
 "id": "ba147e5ccb",
 "s": "Wie serveert, noemt eerst zijn eigen punten, dus je zegt één drie.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -1790,7 +1852,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -1955,7 +2018,10 @@
 "id": "d927ea3cbf",
 "s": "Wie probeert terug te slaan, was dus klaar. Het is geen let en de rally telt gewoon.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -2008,7 +2074,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -2031,7 +2098,10 @@
 "id": "79b544cbd1",
 "s": "Kijk naar het woord schuin. En hoeveel slagen per team zijn er per keer?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -2178,7 +2248,10 @@
 "id": "de46a2a9a4",
 "s": "Je speelt waar de ander niet staat, dus kort, vlak achter het net.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -2217,7 +2290,10 @@
 "id": "d715ac37b5",
 "s": "De lob gaat hoog en ver.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -2259,7 +2335,10 @@
 "id": "c01f46e1b8",
 "s": "Drie nieuwe slagen, namelijk de clear, de smash en de drive.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -2315,7 +2394,10 @@
 "id": "bd47704d5b",
 "s": "Jij serveert, maar de ander wint de rally. Wat gebeurt er?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -2396,7 +2478,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -2540,7 +2623,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -2549,7 +2633,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -2605,7 +2690,10 @@
 "id": "65ceeb80fe",
 "s": "De service landt tussen het net en de voorste serveerlijn. Dat is goed. Is dat waar of niet waar?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -2668,7 +2756,10 @@
 "id": "2606bbcfb0",
 "s": "Wie won de rally? Die krijgt het punt, mag serveren en noemt zijn eigen punten eerst.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -2831,7 +2922,10 @@
 "id": "f348f2c586",
 "s": "Gebeurt er bij een let iets met de punten, of juist niet?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -2949,7 +3043,10 @@
 "id": "a953405b0c",
 "s": "Zes is even, dus de speler rechts serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -3042,7 +3139,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -3051,7 +3149,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -3086,14 +3185,20 @@
 "id": "583772f9d8",
 "s": "Een clear sla je bovenhands, hoog en ver naar de achterlijn van de ander.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "4d21ec5489",
 "s": "Een smash sla je bovenhands, hard en steil naar beneden. Dat is de snelste slag.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -3128,7 +3233,10 @@
 "id": "b2e933e7d9",
 "s": "Dit is een smash. Die sla je bovenhands, hard en steil naar beneden.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -3149,7 +3257,10 @@
 "id": "bc45c0de12",
 "s": "Welke slag gaat hard en steil naar beneden?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -3167,21 +3278,29 @@
 "n": [
 1,
 2,
-3
+3,
+4,
+5
 ]
 },
 {
 "id": "d3773800b8",
 "s": "De smash is hard en steil.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "9c05f78a7f",
 "s": "Begint de slag hoog of laag? En vliegt de shuttle hoog, vlak of steil?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -3195,14 +3314,20 @@
 "id": "b4587c8ad2",
 "s": "Je kunt al tellen, serveren uit het goede vak, en je kent fout en let.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "92595a3e5d",
 "s": "De toss, en wanneer je van kant wisselt.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -3223,7 +3348,10 @@
 "id": "e16db9c2c6",
 "s": "Ontvangen bij dubbelspel, de netdrop en twee soorten service.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -3281,7 +3409,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -3334,7 +3463,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -3348,7 +3478,10 @@
 "id": "3b2d5dbd93",
 "s": "Je merkt bij veertien twaalf in set drie dat je vergeten bent te wisselen. Wat doe je?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -3404,7 +3537,10 @@
 "id": "79c35131c7",
 "s": "Bij enkelspel telt de buitenste zijlijn bij de service niet mee, dus hij is uit.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -3485,7 +3621,10 @@
 "id": "a1e635dc06",
 "s": "Je racket raakt eerst de dop van de shuttle, en niet de rok. Je mag de shuttle ook geen draai geven, want een spinservice is verboden.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -3576,14 +3715,20 @@
 "id": "5c9f090c36",
 "s": "Een spinservice is verboden, dus dit is fout.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "6a2fdf641f",
 "s": "Blauw serveert. De shuttle raakt de netrand en valt toch in het goede vak van Oranje. Wat beslis jij? Fout, géén fout, of let?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -3597,7 +3742,10 @@
 "id": "a471a1ddab",
 "s": "Serveerder én ontvanger staan in hun vak, en raken de lijnen niet aan.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -3674,7 +3822,10 @@
 "id": "9b257c520c",
 "s": "Misslaan bij de service is een fout.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -3704,7 +3855,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -3970,7 +4122,10 @@
 "id": "cb2f138b42",
 "s": "Het gaat om en om per team. Na Mo mag Sam dus slaan, en het is géén fout.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -4269,7 +4424,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -4299,7 +4455,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -4308,7 +4465,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -4478,7 +4636,10 @@
 "id": "dcd9f1e7eb",
 "s": "Blauw serveert. De shuttle blijft boven op de netrand liggen. Wat beslis jij? Fout, géén fout, of let?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -4529,7 +4690,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -4601,7 +4763,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -4657,7 +4820,10 @@
 "id": "4de66f55d6",
 "s": "Raakt de shuttle het net of de paal en valt hij terug aan de kant van wie sloeg? Dan is hij niet over het net gegaan, dus dat is fout.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -4734,7 +4900,10 @@
 "id": "aa38f8391c",
 "s": "Midden in de rally blijft de shuttle boven op de netrand liggen. Wat beslis jij? Fout, géén fout, of let?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -4776,7 +4945,10 @@
 "id": "a4e7f71147",
 "s": "Niemand weet waar de shuttle landde, dus het is een let.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -4846,14 +5018,20 @@
 "id": "906781eaa9",
 "s": "Opstelling goedzetten, stand blijft staan?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "16f6f10c78",
 "s": "Terug naar nul nul?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -5163,7 +5341,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -5181,7 +5360,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -5190,7 +5370,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -5199,7 +5380,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -5278,7 +5460,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -5964,7 +6147,10 @@
 "id": "6982a300c3",
 "s": "Je hebt zes shuttles verdiend.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6041,14 +6227,20 @@
 "id": "86eaaa635c",
 "s": "Je hebt zeventien shuttles verdiend.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "3ddb6d40ac",
 "s": "Je hebt achttien shuttles verdiend.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6069,7 +6261,10 @@
 "id": "687ca1b36e",
 "s": "Je hebt eenentwintig shuttles verdiend.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6097,7 +6292,10 @@
 "id": "5f84d8e98c",
 "s": "Je hebt vijfentwintig shuttles verdiend.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6202,7 +6400,10 @@
 "id": "79879a219b",
 "s": "Je hebt veertig shuttles verdiend.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6223,7 +6424,10 @@
 "id": "919758ee03",
 "s": "Je hebt drieënveertig shuttles verdiend.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6286,7 +6490,10 @@
 "id": "3a676bf600",
 "s": "Die plek is wel ver weg, maar buiten de lijnen. Dan is hij dus uit.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6356,7 +6563,10 @@
 "id": "f1d95c3abb",
 "s": "Bij dubbelspel heeft jullie team nul punten en jij serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6398,7 +6608,10 @@
 "id": "0d90d6eddc",
 "s": "Bij dubbelspel heeft jullie team drie punten en jij serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6412,7 +6625,10 @@
 "id": "c22b013601",
 "s": "Bij dubbelspel heeft jullie team vier punten en jij serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6426,7 +6642,10 @@
 "id": "3ccf75f1e6",
 "s": "Bij dubbelspel heeft jullie team vijf punten en jij serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6482,7 +6701,10 @@
 "id": "c6fe8b053a",
 "s": "Bij dubbelspel heeft jullie team negen punten en jij serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6496,7 +6718,10 @@
 "id": "236fa8e3e2",
 "s": "Bij dubbelspel heeft jullie team tien punten en jij serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6510,21 +6735,30 @@
 "id": "f67b7b529d",
 "s": "Bij dubbelspel heeft jullie team elf punten en jij serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "389cee9090",
 "s": "Bij dubbelspel heeft jullie team twaalf punten en jij serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "0d2b7f8df4",
 "s": "Bij dubbelspel heeft jullie team dertien punten en jij serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6538,7 +6772,10 @@
 "id": "a7991f5c3f",
 "s": "Bij dubbelspel heeft jullie team vijftien punten en jij serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6552,7 +6789,10 @@
 "id": "8bee64a6fa",
 "s": "Bij dubbelspel heeft jullie team zeventien punten en jij serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6566,7 +6806,10 @@
 "id": "302ec96e13",
 "s": "Bij dubbelspel heeft jullie team negentien punten en jij serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6580,7 +6823,10 @@
 "id": "8e358540fc",
 "s": "Nul is even, dus je serveert van rechts.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6608,7 +6854,10 @@
 "id": "8d0e10dac2",
 "s": "Zes is even, dus je serveert van rechts.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6799,7 +7048,10 @@
 "id": "c883671943",
 "s": "Tim wint de rally.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6834,7 +7086,10 @@
 "id": "4e2b3fd22e",
 "s": "Tim wint de set.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6855,7 +7110,10 @@
 "id": "fd222ec25c",
 "s": "Tim wint de rally en heeft nu drie punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6904,14 +7162,20 @@
 "id": "3987634421",
 "s": "Tim wint de rally en heeft nu tien punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "7a4e6013df",
 "s": "Tim wint de rally en heeft nu elf punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -6953,7 +7217,10 @@
 "id": "0e46a9626a",
 "s": "Tim wint de rally en heeft nu zeventien punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7009,14 +7276,20 @@
 "id": "0356b211fc",
 "s": "Tim wint de rally en heeft nu vijfentwintig punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "4d8a418daf",
 "s": "Tim wint de rally en heeft nu zesentwintig punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7030,7 +7303,10 @@
 "id": "7e2c5a5bb9",
 "s": "Tim wint de rally en heeft nu achtentwintig punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7074,7 +7350,10 @@
 "id": "8ae5147c55",
 "s": "Fleur wint de rally, dus Fleur mag nu serveren.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7102,14 +7381,20 @@
 "id": "1e37b5cab4",
 "s": "Fleur wint de rally en heeft nu één punt.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "fbb48f2029",
 "s": "Fleur wint de rally en heeft nu twee punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7130,7 +7415,10 @@
 "id": "f7185f8cd0",
 "s": "Fleur wint de rally en heeft nu vijf punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7144,21 +7432,30 @@
 "id": "1498ad0462",
 "s": "Fleur wint de rally en heeft nu zeven punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "20c01d7d94",
 "s": "Fleur wint de rally en heeft nu acht punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "515f306ef8",
 "s": "Fleur wint de rally en heeft nu negen punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7172,14 +7469,20 @@
 "id": "cbabd3dee0",
 "s": "Fleur wint de rally en heeft nu elf punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "efbea285ef",
 "s": "Fleur wint de rally en heeft nu twaalf punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7193,7 +7496,10 @@
 "id": "6ebbc3fa35",
 "s": "Fleur wint de rally en heeft nu veertien punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7207,14 +7513,20 @@
 "id": "0df58fe818",
 "s": "Fleur wint de rally en heeft nu zestien punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "91a4d16f45",
 "s": "Fleur wint de rally en heeft nu zeventien punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7228,21 +7540,30 @@
 "id": "01bf16fc66",
 "s": "Fleur wint de rally en heeft nu negentien punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "9c001f12a5",
 "s": "Fleur wint de rally en heeft nu twintig punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "2d048b43e3",
 "s": "Fleur wint de rally en heeft nu eenentwintig punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7256,7 +7577,10 @@
 "id": "18b02a1ca0",
 "s": "Fleur wint de rally en heeft nu drieëntwintig punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7270,35 +7594,50 @@
 "id": "0c050b0bfa",
 "s": "Fleur wint de rally en heeft nu vijfentwintig punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "cc863d7a96",
 "s": "Fleur wint de rally en heeft nu zesentwintig punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "a7ceb0bd6a",
 "s": "Fleur wint de rally en heeft nu zevenentwintig punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "010ae2c930",
 "s": "Fleur wint de rally en heeft nu achtentwintig punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "1700308868",
 "s": "Fleur wint de rally en heeft nu negenentwintig punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7319,7 +7658,10 @@
 "id": "accb413046",
 "s": "Twee is even, dus dat is van rechts.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7333,7 +7675,10 @@
 "id": "6bd4f0b777",
 "s": "Vier is even, dus dat is van rechts.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7676,21 +8021,30 @@
 "id": "08b328a050",
 "s": "Zij, oranje, hebben één punt.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "42c7db6906",
 "s": "Wij, blauw, hebben twee punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "2c121e4032",
 "s": "Zij, oranje, hebben twee punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7704,7 +8058,10 @@
 "id": "01af27920b",
 "s": "Zij, oranje, hebben drie punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7718,7 +8075,10 @@
 "id": "9bec8c816b",
 "s": "Zij, oranje, hebben vier punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7732,7 +8092,10 @@
 "id": "535cd5065b",
 "s": "Zij, oranje, hebben vijf punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7774,14 +8137,20 @@
 "id": "a410fd7437",
 "s": "Zij, oranje, hebben acht punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "27ac3e7335",
 "s": "Wij, blauw, hebben negen punten.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7839,7 +8208,10 @@
 "id": "a1295ee311",
 "s": "Dan wisselt Sam van vak met de partner en serveert opnieuw.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7874,70 +8246,100 @@
 "id": "a97807ccb2",
 "s": "Eén is oneven, dus Sam serveert nu van links.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "a7dcd8e376",
 "s": "Twee is even, dus Sam serveert nu van rechts.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "be80e19100",
 "s": "Drie is oneven, dus Sam serveert nu van links.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "637cd9ea99",
 "s": "Vier is even, dus Sam serveert nu van rechts.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "d794dfe7cb",
 "s": "Vijf is oneven, dus Sam serveert nu van links.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "b6ea92b44a",
 "s": "Zes is even, dus Sam serveert nu van rechts.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "15d8387e9a",
 "s": "Zeven is oneven, dus Sam serveert nu van links.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "609436ee7a",
 "s": "Acht is even, dus Sam serveert nu van rechts.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "4d37b8adc3",
 "s": "Negen is oneven, dus Sam serveert nu van links.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "939d252bd1",
 "s": "Tien is even, dus Sam serveert nu van rechts.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -7951,7 +8353,10 @@
 "id": "917eb4d258",
 "s": "Twaalf is even, dus Sam serveert nu van rechts.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -8023,7 +8428,10 @@
 "id": "c32698a550",
 "s": "Vier is even, dus Noor serveert nu van rechts.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -8102,7 +8510,10 @@
 "id": "27dad2404f",
 "s": "Mo, van links?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -8137,7 +8548,10 @@
 "id": "aa413669c6",
 "s": "Twee is even, dus Mo serveert nu van rechts.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -8165,7 +8579,10 @@
 "id": "521248d144",
 "s": "Zes is even, dus Mo serveert nu van rechts.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -8179,7 +8596,10 @@
 "id": "cbe0eb9b99",
 "s": "Acht is even, dus Mo serveert nu van rechts.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -8307,7 +8727,10 @@
 "id": "3f90fcab6d",
 "s": "Acht is even, dus Lisa serveert nu van rechts.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -8356,7 +8779,10 @@
 "id": "fd154fa436",
 "s": "Wij hebben twee punten, en dat is even.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -8384,7 +8810,10 @@
 "id": "0e7bb7dbb6",
 "s": "Wij hebben zes punten, en dat is even.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -8398,7 +8827,10 @@
 "id": "99e0b96231",
 "s": "Wij hebben acht punten, en dat is even.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -8426,7 +8858,10 @@
 "id": "3bf4fb981e",
 "s": "Wij hebben twaalf punten, en dat is even.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -8461,7 +8896,10 @@
 "id": "73296d7393",
 "s": "Zij hebben vier punten, en dat is even.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -8503,7 +8941,10 @@
 "id": "13a87bec5f",
 "s": "Zij hebben tien punten, en dat is even.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -8903,7 +9344,10 @@
 "id": "0ef44c7c12",
 "s": "Verstoort een coach het spel? Dan is het een let. De rally telt niet.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -8917,7 +9361,10 @@
 "id": "9e11e6260b",
 "s": "Raakt de shuttle tijdens de rally het net en valt hij aan de andere kant, dan is hij gewoon goed. Je speelt dus gewoon door!",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -8973,14 +9420,20 @@
 "id": "50cf193d44",
 "s": "Maken serveerder en ontvanger tegelijk een fout? Dan is het een let.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "5ba3625e09",
 "s": "Kijk goed naar de service van Blauw.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -9078,7 +9531,10 @@
 "id": "3456279a34",
 "s": "Blauw mist de shuttle bij de service helemaal.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -9127,7 +9583,10 @@
 "id": "c11cfdaa44",
 "s": "De service raakt de netrand en valt daarna in het goede vak.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -9269,7 +9728,10 @@
 "id": "5cf90d3dbc",
 "s": "Wie de rally wint, krijgt het punt en serveert. Je noemt eerst de punten van de serveerder.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -9425,7 +9887,9 @@
 "n": [
 1,
 2,
-3
+3,
+4,
+5
 ]
 },
 {
@@ -9446,7 +9910,10 @@
 "id": "ab1c0c19f2",
 "s": "Is snel, slim en smasht hard.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -9460,7 +9927,10 @@
 "id": "6890d1b7b2",
 "s": "De shuttle komt hoog, midden in je baan. Dit is je kans!",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -9532,7 +10002,10 @@
 "id": "12dbee7976",
 "s": "Wat kies je: serveren of ontvangen?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -9595,7 +10068,10 @@
 "id": "42fd12c5bb",
 "s": "Je lange service ging over de achterlijn, dus hij is uit.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -9644,7 +10120,10 @@
 "id": "a123ac3ba1",
 "s": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear, een drop of een smash. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -9725,7 +10204,10 @@
 "id": "e40269ea0a",
 "s": "Hé, wat gebeurt daar?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -9830,7 +10312,10 @@
 "id": "c8ca9ff9ef",
 "s": "Kijk eerst hoe hoog de shuttle komt. Komt hij hoog? Speel dan een clear, een drop of een smash. Komt hij laag? Speel dan een lob of een netdrop. Komt hij vlak? Dan sla je een drive.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -9844,7 +10329,10 @@
 "id": "108376c867",
 "s": "Oefen de regels nog eens bij de lessen en probeer het opnieuw.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -9925,7 +10413,10 @@
 "id": "573328e547",
 "s": "Eén shuttle erbij!",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -9943,7 +10434,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -10005,7 +10497,10 @@
 "id": "cdfc12aac8",
 "s": "Goed! Nul is even.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -10054,7 +10549,10 @@
 "id": "38d9dd8f9c",
 "s": "Twee is even.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -10068,7 +10566,10 @@
 "id": "189b072d34",
 "s": "Twee is even, dus jullie staan allebei rechts.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -10089,7 +10590,10 @@
 "id": "790d5ab746",
 "s": "Goed! Twee is even.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -10145,14 +10649,20 @@
 "id": "714c9de349",
 "s": "Jij hebt vier punten en je serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "a5330af842",
 "s": "Vier is even, dus jullie staan allebei rechts.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -10173,7 +10683,10 @@
 "id": "f8370f23ba",
 "s": "Goed! Vier is even.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -10187,7 +10700,10 @@
 "id": "5fa90fb6ae",
 "s": "Jij hebt vijf punten en je serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -10238,7 +10754,10 @@
 "id": "77d52d1800",
 "s": "Zes is even, dus jullie staan allebei rechts.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -10259,7 +10778,10 @@
 "id": "6ab5a1a5ff",
 "s": "Goed! Zes is even.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -10308,7 +10830,10 @@
 "id": "8c8e44db14",
 "s": "Acht is even.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -10322,7 +10847,10 @@
 "id": "4a3a922ea6",
 "s": "Acht is even, dus jullie staan allebei rechts.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -10378,7 +10906,10 @@
 "id": "ea8b272fe8",
 "s": "Is negen even of oneven?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -10735,7 +11266,10 @@
 "id": "9f2663d571",
 "s": "Jij hebt achttien punten en je serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -10777,7 +11311,10 @@
 "id": "57088e9a89",
 "s": "Jij hebt negentien punten en je serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -10819,7 +11356,10 @@
 "id": "1f3476f42d",
 "s": "Jij hebt twintig punten en je serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -10973,14 +11513,20 @@
 "id": "59e8062379",
 "s": "Vijfentwintig is oneven, dus jullie staan allebei links.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "729614e6a1",
 "s": "Zesentwintig is even.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -11169,7 +11715,10 @@
 "id": "4f4f12ac83",
 "s": "Kijk naar het laatste cijfer. Dat is een vier. Dat is even.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -11288,7 +11837,10 @@
 "id": "51a7af8412",
 "s": "De shuttle ligt net buiten de achterlijn, dus hij is uit.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -11428,7 +11980,10 @@
 "id": "0993a51ce0",
 "s": "De shuttle ligt net buiten de voorste serveerlijn, dus hij is uit.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -11484,14 +12039,20 @@
 "id": "8e0893a71f",
 "s": "De uitslag is elf zes.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "51e39e6314",
 "s": "De uitslag is elf zeven.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -11575,7 +12136,10 @@
 "id": "813657f695",
 "s": "De uitslag is vijftien vier.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -11915,7 +12479,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -11963,7 +12528,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -12011,7 +12577,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -12059,7 +12626,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -12166,21 +12734,30 @@
 "id": "5a3edf464e",
 "s": "Twee is even, dus wie rechts staat, serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "f5ee43f8b2",
 "s": "Drie is oneven, dus wie links staat, serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "9ec2696a62",
 "s": "Vier is even, dus wie rechts staat, serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -12194,28 +12771,40 @@
 "id": "c5bef60156",
 "s": "Zes is even, dus wie rechts staat, serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "099536e42d",
 "s": "Zeven is oneven, dus wie links staat, serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "dc56be2853",
 "s": "Acht is even, dus wie rechts staat, serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "3c3b68eabe",
 "s": "Negen is oneven, dus wie links staat, serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -12229,14 +12818,20 @@
 "id": "98dead3636",
 "s": "Elf is oneven, dus wie links staat, serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "4cdab7bd5c",
 "s": "Twaalf is even, dus wie rechts staat, serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -12404,7 +12999,10 @@
 "id": "010d9f1eee",
 "s": "Een drop brengt een hoge shuttle voorin.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -12432,35 +13030,50 @@
 "id": "2b8c13f715",
 "s": "Een clear brengt een hoge shuttle achterin.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "498a54dd28",
 "s": "De plek was goed. Maar een hoge shuttle krijg je achterin met een clear.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "97c3f10ad8",
 "s": "Goed gezien! De shuttle komt laag.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "e8ae7981ff",
 "s": "Een netdrop brengt een lage shuttle voorin.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "05791f87c9",
 "s": "De plek was goed. Maar een lage shuttle krijg je voorin met een netdrop.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -12495,7 +13108,10 @@
 "id": "b767b4dd6b",
 "s": "Met welke slag krijg je hem achterin?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -12565,14 +13181,20 @@
 "id": "49227ce88a",
 "s": "Noor wint de toss en kiest een kant van de baan.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "bc1fed91c0",
 "s": "Noor wint de toss.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -12614,7 +13236,10 @@
 "id": "503f6877a2",
 "s": "Noor stopt halverwege de service en slaat dan pas.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -12691,7 +13316,10 @@
 "id": "43a08a380d",
 "s": "Punt voor Noor!",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -12782,7 +13410,10 @@
 "id": "3196456726",
 "s": "Noor heeft acht punten en serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -12817,7 +13448,10 @@
 "id": "355f42e033",
 "s": "Noor heeft dertien punten en serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -12838,7 +13472,10 @@
 "id": "a0cd16fe8e",
 "s": "Noor heeft zestien punten en serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -12908,7 +13545,10 @@
 "id": "765b4eda4a",
 "s": "Noor heeft zesentwintig punten en serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -12957,7 +13597,10 @@
 "id": "4d7b197ad0",
 "s": "Je netdrop raakt de bovenkant van het net en valt aan de kant van Noor.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -12985,7 +13628,10 @@
 "id": "f395e4839e",
 "s": "Mo wint de toss en kiest een kant van de baan.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -13069,7 +13715,10 @@
 "id": "ac6577ff13",
 "s": "Mo sloeg de shuttle uit.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -13104,28 +13753,40 @@
 "id": "84f5d113fb",
 "s": "Daardoor kon Mo aanvallen.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "7aee742a55",
 "s": "Punt voor Mo!",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "e0168e1f59",
 "s": "Speel vaker naar de plek waar Mo niet staat.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "273056d910",
 "s": "Je wint van Mo!",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -13139,7 +13800,10 @@
 "id": "13050e8ec3",
 "s": "De shuttle viel net over het net. Mo kon er niet meer bij. Geluk gehad!",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -13167,7 +13831,10 @@
 "id": "ba2e879f5a",
 "s": "Mo heeft drie punten en serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -13209,7 +13876,10 @@
 "id": "37bc81bca3",
 "s": "Mo heeft negen punten en serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -13342,7 +14012,10 @@
 "id": "8270ad7588",
 "s": "Mo heeft achtentwintig punten en serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -13377,7 +14050,10 @@
 "id": "2d29214c0d",
 "s": "Je netdrop raakt de bovenkant van het net en valt aan de kant van Mo.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -13517,7 +14193,10 @@
 "id": "85112f44c9",
 "s": "Daardoor kon Lisa aanvallen.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -13587,7 +14266,10 @@
 "id": "ad755c0222",
 "s": "Lisa heeft vier punten en serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -13608,7 +14290,10 @@
 "id": "bc967bd3c8",
 "s": "Lisa heeft zeven punten en serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -13671,7 +14356,10 @@
 "id": "436feb213e",
 "s": "Lisa heeft zestien punten en serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -13685,7 +14373,10 @@
 "id": "7bd2fdc96b",
 "s": "Lisa heeft achttien punten en serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -13706,7 +14397,10 @@
 "id": "98c091cd56",
 "s": "Lisa heeft eenentwintig punten en serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -13741,14 +14435,20 @@
 "id": "0650d7bc99",
 "s": "Lisa heeft zesentwintig punten en serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "9826d8ca6b",
 "s": "Lisa heeft zevenentwintig punten en serveert.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -13790,7 +14490,10 @@
 "id": "dd598e03cb",
 "s": "Je netdrop raakt de bovenkant van het net en valt aan de kant van Lisa.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -13832,7 +14535,10 @@
 "id": "1cc3398363",
 "s": "Dan speel je bovenhands, en geen vlakke drive.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -13881,28 +14587,40 @@
 "id": "949870b24a",
 "s": "Waar sla je je clear naartoe?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "6d0aea0e62",
 "s": "Een clear sla je bovenhands, maar deze shuttle is te laag.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "a01b9c8560",
 "s": "Een clear past niet bij deze shuttle.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "7327eb8815",
 "s": "Je clear ging in het net.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -13916,21 +14634,30 @@
 "id": "4d150e716a",
 "s": "Je clear landde in de zijstrook. Bij enkelspel tellen de binnenste zijlijnen, dus deze is uit.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "db1d2be672",
 "s": "Een tip: je clear was niet de beste keuze.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "a12e5e9c02",
 "s": "Bij je clear raakt je racket het net.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -13972,7 +14699,10 @@
 "id": "5e819dc835",
 "s": "Je drop landde in de zijstrook. Bij enkelspel tellen de binnenste zijlijnen, dus deze is uit.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -14000,7 +14730,10 @@
 "id": "d701b5ff93",
 "s": "Een smash sla je bovenhands, maar deze shuttle is te laag.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -14028,7 +14761,10 @@
 "id": "140a8a55c9",
 "s": "Je smash landde in de zijstrook. Bij enkelspel tellen de binnenste zijlijnen, dus deze is uit.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -14042,21 +14778,30 @@
 "id": "7408d29f1d",
 "s": "Bij je smash raakt je racket het net.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "5b5f8afe28",
 "s": "Waar sla je je lob naartoe?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "a050794dc9",
 "s": "Een lob sla je bovenhands, maar deze shuttle is te laag.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -14077,7 +14822,10 @@
 "id": "b934980902",
 "s": "Je lob landde over de achterlijn, dus hij is uit.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -14112,14 +14860,20 @@
 "id": "b17088225c",
 "s": "Een netdrop sla je bovenhands, maar deze shuttle is te laag.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "024dcf4249",
 "s": "Een netdrop past niet bij deze shuttle.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -14133,7 +14887,10 @@
 "id": "efad15be65",
 "s": "Je netdrop landde over de achterlijn, dus hij is uit.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -14147,14 +14904,20 @@
 "id": "9ea5c052d8",
 "s": "Een tip: je netdrop was niet de beste keuze.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "07256f0d7b",
 "s": "Bij je netdrop raakt je racket het net.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -14168,7 +14931,10 @@
 "id": "0c3b7f62a4",
 "s": "Een drive sla je bovenhands, maar deze shuttle is te laag.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -14217,7 +14983,10 @@
 "id": "8e0243cedd",
 "s": "Hier kun je beter een clear of een drop spelen.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -14231,7 +15000,10 @@
 "id": "1a384af1fc",
 "s": "Hier kun je beter een netdrop of een lob spelen.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -14259,7 +15031,10 @@
 "id": "6ca445984e",
 "s": "Het staat nu nul nul.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -14343,7 +15118,10 @@
 "id": "9f0515f4dd",
 "s": "Het staat nu nul zes.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -14413,7 +15191,10 @@
 "id": "09a83b2605",
 "s": "Het staat nu nul elf.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -14672,7 +15453,10 @@
 "id": "bcd100069f",
 "s": "Het staat nu één acht.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -14728,7 +15512,10 @@
 "id": "4862a0b8a6",
 "s": "Het staat nu één twaalf.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -14861,14 +15648,20 @@
 "id": "c2e2b9ec2f",
 "s": "Twee nul?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "24c25b65b7",
 "s": "Het staat nu twee nul.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -15477,7 +16270,10 @@
 "id": "08782f0f83",
 "s": "Het staat nu vier nul.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -15491,7 +16287,10 @@
 "id": "6fb363026c",
 "s": "Het staat nu vier één.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -15785,7 +16584,10 @@
 "id": "3b5286f2be",
 "s": "Het staat nu vijf nul.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -15848,14 +16650,20 @@
 "id": "0589f8ce09",
 "s": "Vijf vijf?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "d65067407a",
 "s": "Het staat nu vijf vijf.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -16093,7 +16901,10 @@
 "id": "de3afa8e51",
 "s": "Het staat nu zes nul.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -16583,7 +17394,10 @@
 "id": "5aad63bfe5",
 "s": "Het staat nu zeven veertien.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -16660,7 +17474,10 @@
 "id": "f0ecb30122",
 "s": "Zeven twintig?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -16695,7 +17512,10 @@
 "id": "e09a07e1b1",
 "s": "Het staat nu acht nul.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -16793,7 +17613,10 @@
 "id": "37091ce559",
 "s": "Acht acht?",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -16828,7 +17651,10 @@
 "id": "fff8639484",
 "s": "Het staat nu acht tien.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -16996,7 +17822,10 @@
 "id": "d81abea219",
 "s": "Het staat nu negen nul.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -17402,7 +18231,10 @@
 "id": "5ceecfe435",
 "s": "Het staat nu tien zeven.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -17500,7 +18332,10 @@
 "id": "357b1b797c",
 "s": "Het staat nu tien veertien.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -18088,7 +18923,10 @@
 "id": "08f6820fca",
 "s": "Het staat nu twaalf twaalf.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -18228,7 +19066,10 @@
 "id": "604658fb7f",
 "s": "Het staat nu dertien nul.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -18256,7 +19097,10 @@
 "id": "0bf4d182db",
 "s": "Het staat nu dertien twee.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -18270,7 +19114,10 @@
 "id": "9228e3db4e",
 "s": "Het staat nu dertien drie.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -18354,7 +19201,10 @@
 "id": "e43506fcb5",
 "s": "Het staat nu dertien negen.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -18424,7 +19274,10 @@
 "id": "74d4922d6f",
 "s": "Het staat nu dertien veertien.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -18536,7 +19389,10 @@
 "id": "d53752e60c",
 "s": "Het staat nu veertien nul.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -18578,7 +19434,10 @@
 "id": "6ff3d1e326",
 "s": "Het staat nu veertien drie.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -18634,7 +19493,10 @@
 "id": "9ffee193c9",
 "s": "Het staat nu veertien zeven.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -18662,7 +19524,10 @@
 "id": "719f9ce681",
 "s": "Het staat nu veertien negen.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -18718,7 +19583,10 @@
 "id": "8e41ac347f",
 "s": "Het staat nu veertien dertien.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -18956,7 +19824,10 @@
 "id": "9952bfaa49",
 "s": "Het staat nu vijftien acht.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -19026,7 +19897,10 @@
 "id": "51f305a93c",
 "s": "Het staat nu vijftien dertien.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -19656,7 +20530,10 @@
 "id": "8b6448de25",
 "s": "Het staat nu zeventien veertien.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -19698,7 +20575,10 @@
 "id": "4ad2e7d9d6",
 "s": "Het staat nu zeventien zeventien.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -19768,7 +20648,10 @@
 "id": "4ad82f40c8",
 "s": "Het staat nu achttien nul.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -19894,7 +20777,10 @@
 "id": "4bcd424889",
 "s": "Het staat nu achttien negen.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -19908,7 +20794,10 @@
 "id": "2bc71777d6",
 "s": "Het staat nu achttien tien.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -20020,7 +20909,10 @@
 "id": "92033496ec",
 "s": "Het staat nu achttien achttien.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -20258,7 +21150,10 @@
 "id": "aaf1c82547",
 "s": "Het staat nu negentien dertien.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -20426,7 +21321,10 @@
 "id": "55bd8f17fe",
 "s": "Het staat nu twintig twee.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -20524,7 +21422,10 @@
 "id": "127e17727d",
 "s": "Het staat nu twintig negen.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -20608,7 +21509,10 @@
 "id": "5026e2c9f3",
 "s": "Het staat nu twintig vijftien.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -21070,7 +21974,10 @@
 "id": "8c02659c83",
 "s": "Het staat nu eenentwintig vierentwintig.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -22352,7 +23259,10 @@
 "id": "c43db381ae",
 "s": "Het is spannend geworden, want Blauw serveert bij veertien veertien.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -23129,7 +24039,10 @@
 "id": "6be7a13054",
 "s": "Het is spannend geworden, want Oranje serveert bij twintig twintig.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -23262,7 +24175,10 @@
 "id": "27db4b22e1",
 "s": "De set is uit. Oranje wint met vijfentwintig drieëntwintig.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -23290,7 +24206,10 @@
 "id": "d70e34165e",
 "s": "De set is uit. Oranje wint met zesentwintig vierentwintig.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -23737,7 +24656,8 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
@@ -23753,21 +24673,28 @@
 "n": [
 1,
 2,
-3
+3,
+4
 ]
 },
 {
 "id": "10c2d75a05",
 "s": "Blauw wint de rally.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "654f293d4d",
 "s": "De winnaar van de vorige set serveert als eerste, dus Blauw begint bij nul nul.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -23797,14 +24724,20 @@
 "id": "1b04475c5e",
 "s": "Oranje wint de rally.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "c894306089",
 "s": "De winnaar van de vorige set serveert als eerste, dus Oranje begint bij nul nul.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -23825,7 +24758,10 @@
 "id": "c9702e28cf",
 "s": "Het stond nul nul.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -23909,14 +24845,20 @@
 "id": "a7b7ff4f2c",
 "s": "Het stond één nul.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "b336be0660",
 "s": "Het stond één één.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -23993,7 +24935,10 @@
 "id": "ed4ca6828b",
 "s": "Het stond twee nul.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24014,7 +24959,10 @@
 "id": "2acf8a2e65",
 "s": "Het stond twee drie.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24077,7 +25025,10 @@
 "id": "7e8c584268",
 "s": "Het stond drie nul.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24105,7 +25056,10 @@
 "id": "b8748e5586",
 "s": "Het stond drie vier.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24154,14 +25108,20 @@
 "id": "df89c40093",
 "s": "Het stond drie elf.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "f714739e94",
 "s": "Het stond vier nul.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24245,7 +25205,10 @@
 "id": "b4a6ab5375",
 "s": "Het stond vijf nul.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24280,7 +25243,10 @@
 "id": "b3c8ea70d3",
 "s": "Het stond vijf vijf.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24329,7 +25295,10 @@
 "id": "367fc2061e",
 "s": "Het stond zes nul.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24357,7 +25326,10 @@
 "id": "b619f1edb6",
 "s": "Het stond zes vier.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24385,7 +25357,10 @@
 "id": "1ad3a621fb",
 "s": "Het stond zes acht.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24406,7 +25381,10 @@
 "id": "d89d191ed8",
 "s": "Het stond zes elf.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24490,7 +25468,10 @@
 "id": "f9b7c5d89c",
 "s": "Het stond zeven elf.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24532,21 +25513,30 @@
 "id": "a3a0e920d5",
 "s": "Het stond acht vijf.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "f8cd8e9c79",
 "s": "Het stond acht zes.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "60b0e7b2ae",
 "s": "Het stond acht zeven.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24567,14 +25557,20 @@
 "id": "8d8afae6ab",
 "s": "Het stond acht tien.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "c3c5f93dce",
 "s": "Het stond acht elf.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24644,7 +25640,10 @@
 "id": "7a0d8c384e",
 "s": "Het stond negen negen.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24672,7 +25671,10 @@
 "id": "640574c9b3",
 "s": "Het stond tien één.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24742,7 +25744,10 @@
 "id": "480ccec2f9",
 "s": "Het stond tien elf.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24812,7 +25817,10 @@
 "id": "e5e1d868a6",
 "s": "Het stond elf acht.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24903,7 +25911,10 @@
 "id": "895a3077a4",
 "s": "Het stond dertien dertien.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24917,7 +25928,10 @@
 "id": "ad8e7ddbf0",
 "s": "Het stond dertien vijftien.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24931,7 +25945,10 @@
 "id": "1c7b95c1ff",
 "s": "Het stond veertien dertien.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -24980,7 +25997,10 @@
 "id": "0a83790831",
 "s": "Het stond vijftien zestien.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -25337,7 +26357,10 @@
 "id": "9b2fe7f4f2",
 "s": "Het stond vijfentwintig zevenentwintig.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -25351,7 +26374,10 @@
 "id": "e36208699c",
 "s": "Het stond zesentwintig vijfentwintig.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -25393,14 +26419,20 @@
 "id": "bbaca8d200",
 "s": "Het stond zevenentwintig zevenentwintig.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
 "id": "df909cfee8",
 "s": "Het stond zevenentwintig achtentwintig.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
@@ -25442,7 +26474,10 @@
 "id": "f91483ac13",
 "s": "Het stond negenentwintig zevenentwintig.",
 "n": [
-1
+1,
+2,
+3,
+4
 ]
 },
 {
