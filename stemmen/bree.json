@@ -104,7 +104,13 @@
 33,
 34,
 35,
-36
+36,
+40,
+41,
+42,
+43,
+44,
+45
 ],
 "v": {
 "30": "Je wilt dat de shuttle bij de ander op de grond komt. Lukt dat? Dan heb je de rally gewonnen en krijg jíj een punt.",
@@ -113,7 +119,13 @@
 "33": "Je wilt dat de shuttle bij de ander op de grond komt. Lukt dat? Dan heb je de rally gewonnen en krijg JIJ een punt!",
 "34": "Je wilt dat de shuttle bij de ander op de grond komt. Lukt dat? Dan heb je de rally gewonnen en krijg jìj een punt!",
 "35": "Je wilt dat de shuttle bij de ander op de grond komt. Lukt dat? Dan heb je de rally gewonnen en krijg jíj een punt!",
-"36": "Je wilt dat de shuttle bij de ander op de grond komt. Lukt dat? Dan heb je de rally gewonnen en krijg JIJ een punt!"
+"36": "Je wilt dat de shuttle bij de ander op de grond komt. Lukt dat? Dan heb je de rally gewonnen en krijg JIJ een punt!",
+"40": "Je wilt dat de shuttle bij de ander op de grond komt. Lukt dat? Dan heb je de rally gewonnen en krijg jij een punt!",
+"41": "Je wilt dat de shuttle bij de ander op de grond komt. Lukt dat? Dan heb je de rally gewonnen en krijg jij een punt.",
+"42": "Je wilt dat de shuttle bij de ander op de grond komt. Lukt dat? Dan heb je de rally gewonnen en krijg \"jij\" een punt.",
+"43": "Je wilt dat de shuttle bij de ander op de grond komt. Lukt dat? Dan heb je de rally gewonnen en krijg jij een punt!",
+"44": "Je wilt dat de shuttle bij de ander op de grond komt. Lukt dat? Dan heb je de rally gewonnen en krijg *jij* een punt.",
+"45": "Je wilt dat de shuttle bij de ander op de grond komt. Lukt dat? Dan heb je de rally gewonnen en krijg jij een punt."
 }
 },
 {
@@ -26940,7 +26952,15 @@
 36,
 37,
 38,
-39
+39,
+40,
+41,
+42,
+43,
+44,
+45,
+46,
+47
 ],
 "v": {
 "30": "Óf als de ander de shuttle úít slaat. Hij kan dan wel aan jóúw kant op de grond komen, maar buiten de lijnen. Ook dan krijg jíj het punt.",
@@ -26952,7 +26972,15 @@
 "36": "Óf als de ander de shuttle úit slaat. Hij kan dan wel aan jóuw kant op de grond komen, maar buiten de lijnen. Ook dan krijg jíj het punt.",
 "37": "OF als de ander de shuttle UIT slaat. Hij kan dan wel aan jóuw kant op de grond komen, maar buiten de lijnen. Ook dan krijg jíj het punt!",
 "38": "Óf als de ander de shuttle úit slaat. Hij kan dan wel aan JOUW kant op de grond komen, maar buiten de lijnen. Ook dan krijg JIJ het punt!",
-"39": "OF als de ander de shuttle UIT slaat. Hij kan dan wel aan JOUW kant op de grond komen, maar buiten de lijnen. Ook dan krijg JIJ het punt."
+"39": "OF als de ander de shuttle UIT slaat. Hij kan dan wel aan JOUW kant op de grond komen, maar buiten de lijnen. Ook dan krijg JIJ het punt.",
+"40": "Óf als de ander de shuttle UIT slaat. Hij kan dan wel aan jouw kant op de grond komen, maar buiten de lijnen. Ook dan krijg jij het punt.",
+"41": "Of als de ander de shuttle UIT slaat. Hij kan dan wel aan jouw kant op de grond komen, maar buiten de lijnen. Ook dan krijg jij het punt.",
+"42": "OF als de ander de shuttle UIT slaat. Hij kan dan wel aan jouw kant op de grond komen, maar buiten de lijnen. Ook dan krijg jij het punt!",
+"43": "Óf als de ander de shuttle UIT slaat. Hij kan dan wel aan jouw kant op de grond komen, maar buiten de lijnen. Ook dan krijg jij het punt!",
+"44": "Óf als de ander de shuttle uit slaat. Hij kan dan wel aan jouw kant op de grond komen, maar buiten de lijnen. Ook dan krijg jij het punt.",
+"45": "Of als de ander de shuttle uit slaat. Hij kan dan wel aan jouw kant op de grond komen, maar buiten de lijnen. Ook dan krijg jij het punt!",
+"46": "Óf als de ander de shuttle UIT slaat. Hij kan dan wel aan jouw kant op de grond komen, maar buiten de lijnen. Ook dan krijg jij het punt.",
+"47": "OF als de ander de shuttle UIT slaat. Hij kan dan wel aan jouw kant op de grond komen, maar buiten de lijnen. Ook dan krijg jij het punt."
 }
 }
 ]
