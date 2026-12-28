@@ -1,0 +1,427 @@
+[
+ {
+  "id": "a0b98d5da6",
+  "nr": 1,
+  "q": "Hoe pak je de shuttle vast?",
+  "t": "Stel je voor dat een shuttle snel kapot gaat. Hoe pak je iets vast waar je voorzichtig mee moet zijn?",
+  "s": "Stel je voor dat een shuttle snel kapot gaat. Hoe pak je iets vast waar je voorzichtig mee moet zijn?",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "v": {
+   "3": "Stel je voor dat een shuttle snel kapot gaat. <break time=\"300ms\"/> Hoe pak je iets vast waar je voorzichtig mee moet zijn?",
+   "4": "Stel je voor dat een shuttle snel kapot gaat. <break time=\"300ms\"/> Hoe pak je iets vast waar je voorzichtig mee moet zijn?",
+   "5": "Stel je voor dat een shuttle snel kapot gaat. Hoe pak je iets vast waar je voorzichtig mee moet zijn??",
+   "6": "Stel je voor dat een shuttle snel kapot gaat. Hoe pak je iets vast waar je voorzichtig mee moet zijn??",
+   "7": "Stel je voor dat een shuttle snel kapot gaat. <break time=\"300ms\"/> Hoe pak je iets vast waar je voorzichtig mee moet zijn??",
+   "8": "Stel je voor dat een shuttle snel kapot gaat. <break time=\"300ms\"/> Hoe pak je iets vast waar je voorzichtig mee moet zijn??"
+  }
+ },
+ {
+  "id": "93dddb5880",
+  "nr": 2,
+  "q": "Je serveert pas als de ander klaar is.",
+  "t": "Stel dat jij de shuttle krijgt terwijl je nog niet klaar staat. Is dat eerlijk?",
+  "s": "Stel dat jij de shuttle krijgt terwijl je nog niet klaar staat. Is dat eerlijk?",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "v": {
+   "3": "Stel dat jij de shuttle krijgt terwijl je nog niet klaar staat. <break time=\"300ms\"/> Is dat eerlijk?",
+   "4": "Stel dat jij de shuttle krijgt terwijl je nog niet klaar staat. <break time=\"300ms\"/> Is dat eerlijk?",
+   "5": "Stel dat jij de shuttle krijgt terwijl je nog niet klaar staat. Is dat eerlijk??",
+   "6": "Stel dat jij de shuttle krijgt terwijl je nog niet klaar staat. Is dat eerlijk??",
+   "7": "Stel dat jij de shuttle krijgt terwijl je nog niet klaar staat. <break time=\"300ms\"/> Is dat eerlijk??",
+   "8": "Stel dat jij de shuttle krijgt terwijl je nog niet klaar staat. <break time=\"300ms\"/> Is dat eerlijk??"
+  }
+ },
+ {
+  "id": "09c2e878c1",
+  "nr": 3,
+  "q": "Welke baan is breder?",
+  "t": "Bij welk spel staan de meeste spelers op de baan? Die hebben natuurlijk meer ruimte nodig.",
+  "s": "Bij welk spel staan de meeste spelers op de baan? Die hebben natuurlijk meer ruimte nodig.",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "v": {
+   "3": "Bij welk spel staan de meeste spelers op de baan? <break time=\"300ms\"/> Die hebben natuurlijk meer ruimte nodig.",
+   "4": "Bij welk spel staan de meeste spelers op de baan? <break time=\"300ms\"/> Die hebben natuurlijk meer ruimte nodig.",
+   "5": "Bij welk spel staan de meeste spelers op de baan? Die hebben natuurlijk meer ruimte nodig.",
+   "6": "Bij welk spel staan de meeste spelers op de baan? Die hebben natuurlijk meer ruimte nodig.",
+   "7": "Bij welk spel staan de meeste spelers op de baan? <break time=\"300ms\"/> Die hebben natuurlijk meer ruimte nodig.",
+   "8": "Bij welk spel staan de meeste spelers op de baan? <break time=\"300ms\"/> Die hebben natuurlijk meer ruimte nodig."
+  }
+ },
+ {
+  "id": "452e2d7e9e",
+  "nr": 4,
+  "q": "Je slaat met je handpalm naar de shuttle. Dat is een forehand.",
+  "t": "Kijk eens naar je eigen hand. Er is een slag met je handpalm naar de shuttle, en een slag met de rug van je hand. Welke is welke?",
+  "s": "Kijk eens naar je eigen hand. Er is een slag met je handpalm naar de shuttle, en een slag met de rug van je hand. Welke is welke?",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "v": {
+   "3": "Kijk eens naar je eigen hand. <break time=\"300ms\"/> Er is een slag met je handpalm naar de shuttle, en een slag met de rug van je hand. <break time=\"300ms\"/> Welke is welke?",
+   "4": "Kijk eens naar je eigen hand. <break time=\"300ms\"/> Er is een slag met je handpalm naar de shuttle, en een slag met de rug van je hand. <break time=\"300ms\"/> Welke is welke?",
+   "5": "Kijk eens naar je eigen hand. Er is een slag met je handpalm naar de shuttle, en een slag met de rug van je hand. Welke is welke??",
+   "6": "Kijk eens naar je eigen hand. Er is een slag met je handpalm naar de shuttle, en een slag met de rug van je hand. Welke is welke??",
+   "7": "Kijk eens naar je eigen hand. <break time=\"300ms\"/> Er is een slag met je handpalm naar de shuttle, en een slag met de rug van je hand. <break time=\"300ms\"/> Welke is welke??",
+   "8": "Kijk eens naar je eigen hand. <break time=\"300ms\"/> Er is een slag met je handpalm naar de shuttle, en een slag met de rug van je hand. <break time=\"300ms\"/> Welke is welke??"
+  }
+ },
+ {
+  "id": "4f87d65ae6",
+  "nr": 5,
+  "q": "Wanneer is een rally voorbij?",
+  "t": "Wanneer hoeft niemand de shuttle nog terug te slaan?",
+  "s": "Wanneer hoeft niemand de shuttle nog terug te slaan?",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "v": {
+   "3": "Wanneer hoeft niemand de shuttle nog terug te slaan?",
+   "4": "Wanneer hoeft niemand de shuttle nog terug te slaan?",
+   "5": "Wanneer hoeft niemand de shuttle nog terug te slaan??",
+   "6": "Wanneer hoeft niemand de shuttle nog terug te slaan??",
+   "7": "Wanneer hoeft niemand de shuttle nog terug te slaan??",
+   "8": "Wanneer hoeft niemand de shuttle nog terug te slaan??"
+  }
+ },
+ {
+  "id": "8d58af06e1",
+  "nr": 6,
+  "q": "Bij de service gelden andere lijnen dan na de service.",
+  "t": "Denk aan het vak waar de service in moet. Is dat net zo groot als de hele baan?",
+  "s": "Denk aan het vak waar de service in moet. Is dat net zo groot als de hele baan?",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "v": {
+   "3": "Denk aan het vak waar de service in moet. <break time=\"300ms\"/> Is dat net zo groot als de hele baan?",
+   "4": "Denk aan het vak waar de service in moet. <break time=\"300ms\"/> Is dat net zo groot als de hele baan?",
+   "5": "Denk aan het vak waar de service in moet. Is dat net zo groot als de hele baan??",
+   "6": "Denk aan het vak waar de service in moet. Is dat net zo groot als de hele baan??",
+   "7": "Denk aan het vak waar de service in moet. <break time=\"300ms\"/> Is dat net zo groot als de hele baan??",
+   "8": "Denk aan het vak waar de service in moet. <break time=\"300ms\"/> Is dat net zo groot als de hele baan??"
+  }
+ },
+ {
+  "id": "65d57c6e99",
+  "nr": 7,
+  "q": "Wanneer heb je de partij gewonnen?",
+  "t": "Een partij bestaat uit sets. Hoeveel sets moet je er winnen?",
+  "s": "Een partij bestaat uit sets. Hoeveel sets moet je er winnen?",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "v": {
+   "3": "Een partij bestaat uit sets. <break time=\"300ms\"/> Hoeveel sets moet je er winnen?",
+   "4": "Een partij bestaat uit sets. <break time=\"300ms\"/> Hoeveel sets moet je er winnen?",
+   "5": "Een partij bestaat uit sets. Hoeveel sets moet je er winnen??",
+   "6": "Een partij bestaat uit sets. Hoeveel sets moet je er winnen??",
+   "7": "Een partij bestaat uit sets. <break time=\"300ms\"/> Hoeveel sets moet je er winnen??",
+   "8": "Een partij bestaat uit sets. <break time=\"300ms\"/> Hoeveel sets moet je er winnen??"
+  }
+ },
+ {
+  "id": "8553c82eb8",
+  "nr": 8,
+  "q": "Het staat 22 – 21. Is de set klaar?",
+  "t": "Hoeveel punten verschil heb je nodig om de set te winnen?",
+  "s": "Hoeveel punten verschil heb je nodig om de set te winnen?",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "v": {
+   "3": "Hoeveel punten verschil heb je nodig om de set te winnen?",
+   "4": "Hoeveel punten verschil heb je nodig om de set te winnen?",
+   "5": "Hoeveel punten verschil heb je nodig om de set te winnen??",
+   "6": "Hoeveel punten verschil heb je nodig om de set te winnen??",
+   "7": "Hoeveel punten verschil heb je nodig om de set te winnen??",
+   "8": "Hoeveel punten verschil heb je nodig om de set te winnen??"
+  }
+ },
+ {
+  "id": "d9d85fa592",
+  "nr": 9,
+  "q": "Het staat 29 – 28. Wie 29 heeft, wint de rally. Wat nu?",
+  "t": "Een set gaat niet eindeloos door. Bij hoeveel punten is hij altijd klaar?",
+  "s": "Een set gaat niet eindeloos door. Bij hoeveel punten is hij altijd klaar?",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "v": {
+   "3": "Een set gaat niet eindeloos door. <break time=\"300ms\"/> Bij hoeveel punten is hij altijd klaar?",
+   "4": "Een set gaat niet eindeloos door. <break time=\"300ms\"/> Bij hoeveel punten is hij altijd klaar?",
+   "5": "Een set gaat niet eindeloos door. Bij hoeveel punten is hij altijd klaar??",
+   "6": "Een set gaat niet eindeloos door. Bij hoeveel punten is hij altijd klaar??",
+   "7": "Een set gaat niet eindeloos door. <break time=\"300ms\"/> Bij hoeveel punten is hij altijd klaar??",
+   "8": "Een set gaat niet eindeloos door. <break time=\"300ms\"/> Bij hoeveel punten is hij altijd klaar??"
+  }
+ },
+ {
+  "id": "141610eb3a",
+  "nr": 10,
+  "q": "Je wint de toss. Wat mag je kiezen?",
+  "t": "Kies jij alles? Of mag de ander daarna ook nog iets kiezen?",
+  "s": "Kies jij alles? Of mag de ander daarna ook nog iets kiezen?",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "v": {
+   "3": "Kies jij alles? <break time=\"300ms\"/> Of mag de ander daarna ook nog iets kiezen?",
+   "4": "Kies jij alles? <break time=\"300ms\"/> Of mag de ander daarna ook nog iets kiezen?",
+   "5": "Kies jij alles? Of mag de ander daarna ook nog iets kiezen??",
+   "6": "Kies jij alles? Of mag de ander daarna ook nog iets kiezen??",
+   "7": "Kies jij alles? <break time=\"300ms\"/> Of mag de ander daarna ook nog iets kiezen??",
+   "8": "Kies jij alles? <break time=\"300ms\"/> Of mag de ander daarna ook nog iets kiezen??"
+  }
+ },
+ {
+  "id": "6d48dfa491",
+  "nr": 11,
+  "q": "Service raakt de netrand en valt in het goede vak",
+  "t": "Kijk waar de shuttle terechtkomt. Is hij over het net, en ligt hij in het goede vak?",
+  "s": "Kijk waar de shuttle terechtkomt. Is hij over het net, en ligt hij in het goede vak?",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "v": {
+   "3": "Kijk waar de shuttle terechtkomt. <break time=\"300ms\"/> Is hij over het net, en ligt hij in het goede vak?",
+   "4": "Kijk waar de shuttle terechtkomt. <break time=\"300ms\"/> Is hij over het net, en ligt hij in het goede vak?",
+   "5": "Kijk waar de shuttle terechtkomt. Is hij over het net, en ligt hij in het goede vak??",
+   "6": "Kijk waar de shuttle terechtkomt. Is hij over het net, en ligt hij in het goede vak??",
+   "7": "Kijk waar de shuttle terechtkomt. <break time=\"300ms\"/> Is hij over het net, en ligt hij in het goede vak??",
+   "8": "Kijk waar de shuttle terechtkomt. <break time=\"300ms\"/> Is hij over het net, en ligt hij in het goede vak??"
+  }
+ },
+ {
+  "id": "7f3a27de9c",
+  "nr": 12,
+  "q": "Blauw serveert en slaat helemaal mis.",
+  "t": "De service is begonnen, maar wat gebeurt er met de shuttle? Mag je het dan nog een keer proberen?",
+  "s": "De service is begonnen, maar wat gebeurt er met de shuttle? Mag je het dan nog een keer proberen?",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "v": {
+   "3": "De service is begonnen, maar wat gebeurt er met de shuttle? <break time=\"300ms\"/> Mag je het dan nog een keer proberen?",
+   "4": "De service is begonnen, maar wat gebeurt er met de shuttle? <break time=\"300ms\"/> Mag je het dan nog een keer proberen?",
+   "5": "De service is begonnen, maar wat gebeurt er met de shuttle? Mag je het dan nog een keer proberen??",
+   "6": "De service is begonnen, maar wat gebeurt er met de shuttle? Mag je het dan nog een keer proberen??",
+   "7": "De service is begonnen, maar wat gebeurt er met de shuttle? <break time=\"300ms\"/> Mag je het dan nog een keer proberen??",
+   "8": "De service is begonnen, maar wat gebeurt er met de shuttle? <break time=\"300ms\"/> Mag je het dan nog een keer proberen??"
+  }
+ },
+ {
+  "id": "17feac98e5",
+  "nr": 13,
+  "q": "De partner van de serveerder mag pal voor de ontvanger gaan staan",
+  "t": "Moet de ontvanger de shuttle kunnen zien aankomen?",
+  "s": "Moet de ontvanger de shuttle kunnen zien aankomen?",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "v": {
+   "3": "Moet de ontvanger de shuttle kunnen zien aankomen?",
+   "4": "Moet de ontvanger de shuttle kunnen zien aankomen?",
+   "5": "Moet de ontvanger de shuttle kunnen zien aankomen??",
+   "6": "Moet de ontvanger de shuttle kunnen zien aankomen??",
+   "7": "Moet de ontvanger de shuttle kunnen zien aankomen??",
+   "8": "Moet de ontvanger de shuttle kunnen zien aankomen??"
+  }
+ },
+ {
+  "id": "9117ff8602",
+  "nr": 14,
+  "q": "Voordat de partij begint, speel je eerst even in.",
+  "t": "Hoe zorg je dat je spieren warm worden, en dat je aan de shuttle went?",
+  "s": "Hoe zorg je dat je spieren warm worden, en dat je aan de shuttle went?",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "v": {
+   "3": "Hoe zorg je dat je spieren warm worden, en dat je aan de shuttle went?",
+   "4": "Hoe zorg je dat je spieren warm worden, en dat je aan de shuttle went?",
+   "5": "Hoe zorg je dat je spieren warm worden, en dat je aan de shuttle went??",
+   "6": "Hoe zorg je dat je spieren warm worden, en dat je aan de shuttle went??",
+   "7": "Hoe zorg je dat je spieren warm worden, en dat je aan de shuttle went??",
+   "8": "Hoe zorg je dat je spieren warm worden, en dat je aan de shuttle went??"
+  }
+ },
+ {
+  "id": "153a22e32b",
+  "nr": 15,
+  "q": "Service landt precies op de middenlijn",
+  "t": "Hoort de lijn bij het vak, of juist niet?",
+  "s": "Hoort de lijn bij het vak, of juist niet?",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "v": {
+   "3": "Hoort de lijn bij het vak, of juist niet?",
+   "4": "Hoort de lijn bij het vak, of juist niet?",
+   "5": "Hoort de lijn bij het vak, of juist niet??",
+   "6": "Hoort de lijn bij het vak, of juist niet??",
+   "7": "Hoort de lijn bij het vak, of juist niet??",
+   "8": "Hoort de lijn bij het vak, of juist niet??"
+  }
+ },
+ {
+  "id": "63130d4a52",
+  "nr": 16,
+  "q": "Oranje schuift met een voet onder het net door",
+  "t": "Mag je de ander hinderen, ook als je de shuttle niet raakt?",
+  "s": "Mag je de ander hinderen, ook als je de shuttle niet raakt?",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "v": {
+   "3": "Mag je de ander hinderen, ook als je de shuttle niet raakt?",
+   "4": "Mag je de ander hinderen, ook als je de shuttle niet raakt?",
+   "5": "Mag je de ander hinderen, ook als je de shuttle niet raakt??",
+   "6": "Mag je de ander hinderen, ook als je de shuttle niet raakt??",
+   "7": "Mag je de ander hinderen, ook als je de shuttle niet raakt??",
+   "8": "Mag je de ander hinderen, ook als je de shuttle niet raakt??"
+  }
+ },
+ {
+  "id": "47be95b5d5",
+  "nr": 17,
+  "q": "Allebei konden niet zien waar de shuttle landde",
+  "t": "Niemand weet het zeker. Is het dan eerlijk om iemand een punt te geven?",
+  "s": "Niemand weet het zeker. Is het dan eerlijk om iemand een punt te geven?",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "v": {
+   "3": "Niemand weet het zeker. <break time=\"300ms\"/> Is het dan eerlijk om iemand een punt te geven?",
+   "4": "Niemand weet het zeker. <break time=\"300ms\"/> Is het dan eerlijk om iemand een punt te geven?",
+   "5": "Niemand weet het zeker. Is het dan eerlijk om iemand een punt te geven??",
+   "6": "Niemand weet het zeker. Is het dan eerlijk om iemand een punt te geven??",
+   "7": "Niemand weet het zeker. <break time=\"300ms\"/> Is het dan eerlijk om iemand een punt te geven??",
+   "8": "Niemand weet het zeker. <break time=\"300ms\"/> Is het dan eerlijk om iemand een punt te geven??"
+  }
+ }
+]

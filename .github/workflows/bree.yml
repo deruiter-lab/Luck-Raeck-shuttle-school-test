@@ -1,0 +1,45 @@
+name: Opnames van Bree (hints)
+on:
+  push:
+    branches: ['claude/project-thread-4vijoo']
+    paths: ['stemmen/bree.json', 'stemmen/bree.py', 'stemmen/luister.py']
+permissions:
+  contents: write
+concurrency: bree-hints
+jobs:
+  opnemen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: ffmpeg en numpy klaarzetten
+        run: |
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -q numpy
+      - name: Inspreken en controleren
+        env:
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+        run: |
+          git config user.name "stemmen-bot"
+          git config user.email "stemmen-bot@users.noreply.github.com"
+          python3 stemmen/bree.py
+  luisteren:
+    needs: opnemen
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        deel: [0, 1, 2]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Uitschrijven met Whisper
+        run: |
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -q faster-whisper numpy
+          git config user.name "stemmen-bot"
+          git config user.email "stemmen-bot@users.noreply.github.com"
+          python3 stemmen/luister.py ${{ matrix.deel }} 3
