@@ -4417,8 +4417,20 @@
 "id": "33b172de47",
 "s": "Het staat negenentwintig achtentwintig. Wie negenentwintig heeft, wint de rally. Wat nu?",
 "n": [
-1
-]
+1,
+221,
+222,
+223,
+224,
+225
+],
+"v": {
+"221": "Het staat negenentwintig-achtentwintig. Wie negenentwintig heeft, wint de rally. Wat nu?",
+"222": "Het staat negenentwintig achtentwintig. Wie negenentwintig heeft, wint de rally. Wat nu?",
+"223": "Het staat negenentwintig-achtentwintig. Wie negenentwintig heeft, wint de rally. Wat nu?",
+"224": "Het staat negenentwintig–achtentwintig. Wie negenentwintig heeft, wint de rally. Wat nu?",
+"225": "Het staat negenentwintig-achtentwintig. Wie negenentwintig heeft, wint de rally. Wat nu?"
+}
 },
 {
 "id": "4d282d6e10",
@@ -8504,7 +8516,15 @@
 201,
 202,
 203,
-204
+204,
+221,
+222,
+223,
+224,
+225,
+226,
+227,
+228
 ],
 "v": {
 "101": "Oefen \"nu\" alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
@@ -8514,7 +8534,15 @@
 "201": "\"Oefen nu\" alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
 "202": "\"Oefen\" \"nu\" alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
 "203": "Oefen nú alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
-"204": "\"Oefen nú\" alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!"
+"204": "\"Oefen nú\" alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
+"221": "\"Oefen nu\" alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
+"222": "\"Oefen nu\" alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
+"223": "Oefen \"nu\" alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
+"224": "\"Oefen\" nu alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
+"225": "\"Oefen nu\" alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
+"226": "\"Oefen\" nuu alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
+"227": "“Oefen nu” alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
+"228": "\"Oefen nuu\" alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!"
 }
 },
 {
@@ -26039,8 +26067,20 @@
 1,
 2,
 3,
-4
-]
+4,
+221,
+222,
+223,
+224,
+225
+],
+"v": {
+"221": "Het staat nu twaalf-twaalf.",
+"222": "Het staat nu twaalf twaalf.",
+"223": "Het staat nu twaalf-twaalf.",
+"224": "Het staat nu twaalf–twaalf.",
+"225": "Het staat nu twaalf-twaalf."
+}
 },
 {
 "id": "0bde73ac6f",
@@ -30254,15 +30294,39 @@
 "id": "ced6610b5c",
 "s": "Eenentwintig eenentwintig?",
 "n": [
-1
-]
+1,
+221,
+222,
+223,
+224,
+225
+],
+"v": {
+"221": "Eenentwintig-eenentwintig?",
+"222": "Eenentwintig eenentwintig?",
+"223": "Eenentwintig-eenentwintig?",
+"224": "Eenentwintig–eenentwintig?",
+"225": "Eenentwintig-eenentwintig?"
+}
 },
 {
 "id": "00663287fd",
 "s": "Het staat nu eenentwintig eenentwintig.",
 "n": [
-1
-]
+1,
+221,
+222,
+223,
+224,
+225
+],
+"v": {
+"221": "Het staat nu eenentwintig-eenentwintig.",
+"222": "Het staat nu eenentwintig eenentwintig.",
+"223": "Het staat nu eenentwintig-eenentwintig.",
+"224": "Het staat nu eenentwintig–eenentwintig.",
+"225": "Het staat nu eenentwintig-eenentwintig."
+}
 },
 {
 "id": "fe33970f7a",
@@ -30373,8 +30437,20 @@
 "id": "da78341363",
 "s": "Tweeëntwintig eenentwintig?",
 "n": [
-1
-]
+1,
+221,
+222,
+223,
+224,
+225
+],
+"v": {
+"221": "Tweeëntwintig-eenentwintig?",
+"222": "Tweeëntwintig eenentwintig?",
+"223": "Tweeëntwintig-eenentwintig?",
+"224": "Tweeëntwintig–eenentwintig?",
+"225": "Tweeëntwintig-eenentwintig?"
+}
 },
 {
 "id": "2fb1d9a1a2",
@@ -31011,12 +31087,22 @@
 1,
 80,
 81,
-82
+82,
+221,
+222,
+223,
+224,
+225
 ],
 "v": {
 "80": "Zevenentwintig zevenentwintig???",
 "81": "Zevenentwintig zevenentwintig?!",
-"82": "Zevenentwintig zevenentwintig???"
+"82": "Zevenentwintig zevenentwintig???",
+"221": "Zevenentwintig-zevenentwintig?",
+"222": "Zevenentwintig zevenentwintig?",
+"223": "Zevenentwintig-zevenentwintig?",
+"224": "Zevenentwintig–zevenentwintig?",
+"225": "Zevenentwintig-zevenentwintig?"
 }
 },
 {
@@ -31259,12 +31345,22 @@
 1,
 80,
 81,
-82
+82,
+221,
+222,
+223,
+224,
+225
 ],
 "v": {
 "80": "Negenentwintig negenentwintig???",
 "81": "Negenentwintig negenentwintig?!",
-"82": "Negenentwintig negenentwintig???"
+"82": "Negenentwintig negenentwintig???",
+"221": "Negenentwintig-negenentwintig?",
+"222": "Negenentwintig negenentwintig?",
+"223": "Negenentwintig-negenentwintig?",
+"224": "Negenentwintig–negenentwintig?",
+"225": "Negenentwintig-negenentwintig?"
 }
 },
 {
@@ -34657,8 +34753,20 @@
 "id": "5afc3d1d51",
 "s": "Het stond elf twee.",
 "n": [
-1
-]
+1,
+221,
+222,
+223,
+224,
+225
+],
+"v": {
+"221": "Het stond elf-twee.",
+"222": "Het stond elf twee.",
+"223": "Het stond elf-twee.",
+"224": "Het stond elf–twee.",
+"225": "Het stond elf-twee."
+}
 },
 {
 "id": "1750afc942",
@@ -34758,8 +34866,20 @@
 "id": "99fb7a79f9",
 "s": "Het stond twaalf twaalf.",
 "n": [
-1
-]
+1,
+221,
+222,
+223,
+224,
+225
+],
+"v": {
+"221": "Het stond twaalf-twaalf.",
+"222": "Het stond twaalf twaalf.",
+"223": "Het stond twaalf-twaalf.",
+"224": "Het stond twaalf–twaalf.",
+"225": "Het stond twaalf-twaalf."
+}
 },
 {
 "id": "1b555bb57a",
@@ -38255,6 +38375,134 @@
 "2": "Noor kiest een kant van de baan.",
 "3": "Noor kiest een kant van de baan.",
 "4": "Noor kiest een kant van de baan."
+}
+},
+{
+"id": "pfe2837d87",
+"s": "Tijdens de rally slaat Blauw de shuttle tegen de nettrand. De shuttle valt toch over het net, naar de kant van Oranje.",
+"n": [
+1,
+2,
+3,
+4,
+5,
+6,
+7
+],
+"v": {
+"1": "Tijdens de rally slaat Blauw de shuttle tegen de nettrand. De shuttle valt toch over het net, naar de kant van Oranje.",
+"2": "Tijdens de rally slaat Blauw de shuttle tegen de nettrant. De shuttle valt toch over het net, naar de kant van Oranje.",
+"3": "Tijdens de rally slaat Blauw de shuttle tegen de nettrand. De shuttle valt toch over het net, naar de kant van Oranje.",
+"4": "Tijdens de rally slaat Blauw de shuttle tegen de nettrant. De shuttle valt toch over het net, naar de kant van Oranje.",
+"5": "Tijdens de rally slaat Blauw de shuttle tegen de nettrand. De shuttle valt toch over het net, naar de kant van Oranje.",
+"6": "Tijdens de rally slaat Blauw de shuttle tegen de nettrant. De shuttle valt toch over het net, naar de kant van Oranje.",
+"7": "Tijdens de rally slaat Blauw de shuttle tegen de nettrand. De shuttle valt toch over het net, naar de kant van Oranje."
+}
+},
+{
+"id": "p266610c3a",
+"s": "De shuttle blijft boven op de nettrand liggen.",
+"n": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"v": {
+"1": "De shuttle blijft boven op de nettrand liggen.",
+"2": "De shuttle blijft boven op de nettrant liggen.",
+"3": "De shuttle blijft boven op de nettrand liggen.",
+"4": "De shuttle blijft boven op de nettrant liggen.",
+"5": "De shuttle blijft boven op de nettrand liggen.",
+"6": "De shuttle blijft boven op de nettrant liggen."
+}
+},
+{
+"id": "pdd4f2461f",
+"s": "Midden in de rally blijft de shuttle boven op de nettrand liggen.",
+"n": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"v": {
+"1": "Midden in de rally blijft de shuttle boven op de nettrand liggen.",
+"2": "Midden in de rally blijft de shuttle boven op de nettrant liggen.",
+"3": "Midden in de rally blijft de shuttle boven op de nettrand liggen.",
+"4": "Midden in de rally blijft de shuttle boven op de nettrant liggen.",
+"5": "Midden in de rally blijft de shuttle boven op de nettrand liggen.",
+"6": "Midden in de rally blijft de shuttle boven op de nettrant liggen."
+}
+},
+{
+"id": "pad405ec00",
+"s": "Bij de service in het dubbelspel is een shuttle achter de achterste serveerlijn \"uit\".",
+"n": [
+1,
+2,
+3,
+4,
+5,
+6,
+7
+],
+"v": {
+"1": "Bij de service in het dubbelspel is een shuttle achter de achterste serveerlijn \"uit\".",
+"2": "Bij de service in het dubbelspel is een shuttle achter de achterste serveerlijn \"uit\"!",
+"3": "Bij de service in het dubbelspel is een shuttle achter de achterste serveerlijn “uit”.",
+"4": "Bij de service in het dubbelspel is een shuttle achter de achterste serveerlijn \"uit\".",
+"5": "Bij de service in het dubbelspel is een shuttle achter de achterste serveerlijn \"uit\"!",
+"6": "Bij de service in het dubbelspel is een shuttle achter de achterste serveerlijn “uit”.",
+"7": "Bij de service in het dubbelspel is een shuttle achter de achterste serveerlijn \"uit\"."
+}
+},
+{
+"id": "p1e979c770",
+"s": "En oja,  was de ontvanger klaar?",
+"n": [
+1,
+2,
+3,
+4,
+5,
+6,
+7
+],
+"v": {
+"1": "En oja,<break time=\"300ms\"/> was de ontvanger klaar?",
+"2": "En ooja,<break time=\"300ms\"/> was de ontvanger klaar?",
+"3": "En oja...<break time=\"300ms\"/> was de ontvanger klaar?",
+"4": "En oja,<break time=\"300ms\"/> was de ontvanger klaar?",
+"5": "En ooja,<break time=\"300ms\"/> was de ontvanger klaar?",
+"6": "En oja...<break time=\"300ms\"/> was de ontvanger klaar?",
+"7": "En oja,<break time=\"300ms\"/> was de ontvanger klaar?"
+}
+},
+{
+"id": "p774db157f",
+"s": "Het staat negenentwintig-negenentwintig. Jij wint de rally.",
+"n": [
+1,
+2,
+3,
+4,
+5,
+6,
+7
+],
+"v": {
+"1": "Het staat negenentwintig-negenentwintig. Jij wint de rally.",
+"2": "Het staat negenentwintig negenentwintig. Jij wint de rally.",
+"3": "Het staat negenentwintig–negenentwintig. Jij wint de rally.",
+"4": "Het staat negenentwintig-negenentwintig. Jij wint de rally.",
+"5": "Het staat negenentwintig negenentwintig. Jij wint de rally.",
+"6": "Het staat negenentwintig–negenentwintig. Jij wint de rally.",
+"7": "Het staat negenentwintig-negenentwintig. Jij wint de rally."
 }
 }
 ]
