@@ -1,0 +1,233 @@
+[
+ {
+  "id": "328cb13976",
+  "t": "Hoi! Ik ben Lucy, en ik ben een shuttle. Met een shuttle speel je badminton. Hier leer ik je alle regels, stapje voor stapje. Kijk maar mee, dan laat ik je zien hoe alles werkt.",
+  "s": "Hoi! Ik ben Lucy, en ik ben een shuttle. Met een shuttle speel je bedmintonn. Hier leer ik je alle regels, stapje voor stapje. Kijk maar mee, dan laat ik je zien hoe alles werkt.",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "v": {
+   "1": "Hoi! Ik ben Lucy, en ik ben een shuttle. Met een shuttle speel je bedmintonn. Hier leer ik je alle regels, stapje voor stapje. Kijk maar mee, dan laat ik je zien hoe alles werkt.",
+   "2": "Hoi! Ik ben Lucy, en ik ben een shuttle. Met een shuttle speel je bedmintonn. Hier leer ik je alle regels, stapje voor stapje. Kijk maar mee, dan laat ik je zien hoe alles werkt.",
+   "3": "Hoi! Ik ben Lucy, en ik ben een shuttle. Met een shuttle speel je bedmintonn. Hier leer ik je alle regels, stapje voor stapje. Kijk maar mee, dan laat ik je zien hoe alles werkt.",
+   "4": "Hoi!<break time=\"300ms\"/> Ik ben Lucy, en ik ben een shuttle.<break time=\"300ms\"/> Met een shuttle speel je bedmintonn.<break time=\"300ms\"/> Hier leer ik je alle regels, stapje voor stapje.<break time=\"300ms\"/> Kijk maar mee, dan laat ik je zien hoe alles werkt.",
+   "5": "Hoi!<break time=\"300ms\"/> Ik ben Lucy, en ik ben een shuttle.<break time=\"300ms\"/> Met een shuttle speel je bedmintonn.<break time=\"300ms\"/> Hier leer ik je alle regels, stapje voor stapje.<break time=\"300ms\"/> Kijk maar mee, dan laat ik je zien hoe alles werkt.",
+   "6": "Hoi!<break time=\"300ms\"/> Ik ben Lucy, en ik ben een shuttle.<break time=\"300ms\"/> Met een shuttle speel je bedmintonn.<break time=\"300ms\"/> Hier leer ik je alle regels, stapje voor stapje.<break time=\"300ms\"/> Kijk maar mee, dan laat ik je zien hoe alles werkt."
+  }
+ },
+ {
+  "id": "ec84751329",
+  "t": "Tik op de oranje knop om je les te beginnen. Eerst leg ik iets uit, en daarna krijg je een paar vragen.",
+  "s": "Tik op de oranje knop om je les te beginnen. Eerst leg ik iets uit, en daarna krijg je een paar vragen.",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "v": {
+   "1": "Tik op de oranje knop om je les te beginnen. Eerst leg ik iets uit, en daarna krijg je een paar vragen.",
+   "2": "Tik op de oranje knop om je les te beginnen. Eerst leg ik iets uit, en daarna krijg je een paar vragen.",
+   "3": "Tik op de oranje knop om je les te beginnen. Eerst leg ik iets uit, en daarna krijg je een paar vragen.",
+   "4": "Tik op de oranje knop om je les te beginnen.<break time=\"300ms\"/> Eerst leg ik iets uit, en daarna krijg je een paar vragen.",
+   "5": "Tik op de oranje knop om je les te beginnen.<break time=\"300ms\"/> Eerst leg ik iets uit, en daarna krijg je een paar vragen.",
+   "6": "Tik op de oranje knop om je les te beginnen.<break time=\"300ms\"/> Eerst leg ik iets uit, en daarna krijg je een paar vragen."
+  }
+ },
+ {
+  "id": "c4a11291ab",
+  "t": "In een les help ik je.",
+  "s": "In een les help ik je.",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "v": {
+   "1": "In een les help ik je.",
+   "2": "In een les help ik je.",
+   "3": "In een les help ik je.",
+   "4": "In een les help ik je.",
+   "5": "In een les help ik je.",
+   "6": "In een les help ik je."
+  }
+ },
+ {
+  "id": "fd5648c514",
+  "t": "Tik op het lampje, dan geef ik je een hint.",
+  "s": "Tik op het lampje, dan geef ik je een hint.",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "v": {
+   "1": "Tik op het lampje, dan geef ik je een hint.",
+   "2": "Tik op het lampje, dan geef ik je een hint.",
+   "3": "Tik op het lampje, dan geef ik je een hint.",
+   "4": "Tik op het lampje, dan geef ik je een hint.",
+   "5": "Tik op het lampje, dan geef ik je een hint.",
+   "6": "Tik op het lampje, dan geef ik je een hint."
+  }
+ },
+ {
+  "id": "f132dfc71a",
+  "t": "Tik op de luidspreker, dan lees ik alles nog een keer voor.",
+  "s": "Tik op de luidspreker, dan lees ik alles nog een keer voor.",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "v": {
+   "1": "Tik op de luidspreker, dan lees ik alles nog een keer voor.",
+   "2": "Tik op de luidspreker, dan lees ik alles nog een keer voor.",
+   "3": "Tik op de luidspreker, dan lees ik alles nog een keer voor.",
+   "4": "Tik op de luidspreker, dan lees ik alles nog een keer voor.",
+   "5": "Tik op de luidspreker, dan lees ik alles nog een keer voor.",
+   "6": "Tik op de luidspreker, dan lees ik alles nog een keer voor."
+  }
+ },
+ {
+  "id": "f33562253c",
+  "t": "En met het huisje ga je altijd terug naar het menu.",
+  "s": "En met het huisje ga je altijd terug naar het menu.",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "v": {
+   "1": "En met het huisje ga je altijd terug naar het menu.",
+   "2": "En met het huisje ga je altijd terug naar het menu.",
+   "3": "En met het huisje ga je altijd terug naar het menu.",
+   "4": "En met het huisje ga je altijd terug naar het menu.",
+   "5": "En met het huisje ga je altijd terug naar het menu.",
+   "6": "En met het huisje ga je altijd terug naar het menu."
+  }
+ },
+ {
+  "id": "7e6132c463",
+  "t": "Dit zijn de lessen van dit niveau. Heb je een les gehaald? Dan gaat de volgende open.",
+  "s": "Dit zijn de lessen van dit niveau. Heb je een les gehaald? Dan gaat de volgende open.",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "v": {
+   "1": "Dit zijn de lessen van dit niveau. Heb je een les gehaald? Dan gaat de volgende open.",
+   "2": "Dit zijn de lessen van dit niveau. Heb je een les gehaald? Dan gaat de volgende open.",
+   "3": "Dit zijn de lessen van dit niveau. Heb je een les gehaald? Dan gaat de volgende open.",
+   "4": "Dit zijn de lessen van dit niveau.<break time=\"300ms\"/> Heb je een les gehaald?<break time=\"300ms\"/> Dan gaat de volgende open.",
+   "5": "Dit zijn de lessen van dit niveau.<break time=\"300ms\"/> Heb je een les gehaald?<break time=\"300ms\"/> Dan gaat de volgende open.",
+   "6": "Dit zijn de lessen van dit niveau.<break time=\"300ms\"/> Heb je een les gehaald?<break time=\"300ms\"/> Dan gaat de volgende open."
+  }
+ },
+ {
+  "id": "dcec9d9ba8",
+  "t": "Heb je alle lessen gehaald? Dan mag je de eindtoets maken. Heb je alles in één keer goed? Dan krijg je een diploma!",
+  "s": "Heb je alle lessen gehaald? Dan mag je de eindtoets maken. Heb je alles in één keer goed? Dan krijg je een diploma!",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "v": {
+   "1": "Heb je alle lessen gehaald? Dan mag je de eindtoets maken. Heb je alles in één keer goed? Dan krijg je een diploma!",
+   "2": "Heb je alle lessen gehaald? Dan mag je de eindtoets maken. Heb je alles in één keer goed? Dan krijg je een diploma!",
+   "3": "Heb je alle lessen gehaald? Dan mag je de eindtoets maken. Heb je alles in één keer goed? Dan krijg je een diploma!",
+   "4": "Heb je alle lessen gehaald?<break time=\"300ms\"/> Dan mag je de eindtoets maken.<break time=\"300ms\"/> Heb je alles in één keer goed?<break time=\"300ms\"/> Dan krijg je een diploma!",
+   "5": "Heb je alle lessen gehaald?<break time=\"300ms\"/> Dan mag je de eindtoets maken.<break time=\"300ms\"/> Heb je alles in één keer goed?<break time=\"300ms\"/> Dan krijg je een diploma!",
+   "6": "Heb je alle lessen gehaald?<break time=\"300ms\"/> Dan mag je de eindtoets maken.<break time=\"300ms\"/> Heb je alles in één keer goed?<break time=\"300ms\"/> Dan krijg je een diploma!"
+  }
+ },
+ {
+  "id": "7c05e49f8e",
+  "t": "Met elk goed antwoord verdien je shuttles. Hier zie je hoeveel je er al hebt.",
+  "s": "Met elk goed antwoord verdien je shuttles. Hier zie je hoeveel je er al hebt.",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "v": {
+   "1": "Met elk goed antwoord verdien je shuttles. Hier zie je hoeveel je er al hebt.",
+   "2": "Met elk goed antwoord verdien je shuttles. Hier zie je hoeveel je er al hebt.",
+   "3": "Met elk goed antwoord verdien je shuttles. Hier zie je hoeveel je er al hebt.",
+   "4": "Met elk goed antwoord verdien je shuttles.<break time=\"300ms\"/> Hier zie je hoeveel je er al hebt.",
+   "5": "Met elk goed antwoord verdien je shuttles.<break time=\"300ms\"/> Hier zie je hoeveel je er al hebt.",
+   "6": "Met elk goed antwoord verdien je shuttles.<break time=\"300ms\"/> Hier zie je hoeveel je er al hebt."
+  }
+ },
+ {
+  "id": "c535973ae7",
+  "t": "Hier kun je trainen en wedstrijden spelen. Hoe verder je komt, hoe meer er opengaat.",
+  "s": "Hier kun je trainen en wedstrijden spelen. Hoe verder je komt, hoe meer er opengaat.",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "v": {
+   "1": "Hier kun je trainen en wedstrijden spelen. Hoe verder je komt, hoe meer er opengaat.",
+   "2": "Hier kun je trainen en wedstrijden spelen. Hoe verder je komt, hoe meer er opengaat.",
+   "3": "Hier kun je trainen en wedstrijden spelen. Hoe verder je komt, hoe meer er opengaat.",
+   "4": "Hier kun je trainen en wedstrijden spelen.<break time=\"300ms\"/> Hoe verder je komt, hoe meer er opengaat.",
+   "5": "Hier kun je trainen en wedstrijden spelen.<break time=\"300ms\"/> Hoe verder je komt, hoe meer er opengaat.",
+   "6": "Hier kun je trainen en wedstrijden spelen.<break time=\"300ms\"/> Hoe verder je komt, hoe meer er opengaat."
+  }
+ },
+ {
+  "id": "bfc7dbf9bb",
+  "t": "Dat was het! Ben je er klaar voor? Dan gaan we beginnen!",
+  "s": "Dat was het! Ben je er klaar voor? Dan gaan we beginnen!",
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "v": {
+   "1": "Dat was het! Ben je er klaar voor? Dan gaan we beginnen!",
+   "2": "Dat was het! Ben je er klaar voor? Dan gaan we beginnen!",
+   "3": "Dat was het! Ben je er klaar voor? Dan gaan we beginnen!",
+   "4": "Dat was het!<break time=\"300ms\"/> Ben je er klaar voor?<break time=\"300ms\"/> Dan gaan we beginnen!",
+   "5": "Dat was het!<break time=\"300ms\"/> Ben je er klaar voor?<break time=\"300ms\"/> Dan gaan we beginnen!",
+   "6": "Dat was het!<break time=\"300ms\"/> Ben je er klaar voor?<break time=\"300ms\"/> Dan gaan we beginnen!"
+  }
+ }
+]
