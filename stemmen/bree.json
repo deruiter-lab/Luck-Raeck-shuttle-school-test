@@ -2039,8 +2039,16 @@
 "id": "a3346bba0b",
 "s": "Een rally begint met de service, en is voorbij als de shuttle de grond raakt, in het net blijft, of als iemand een fout maakt.",
 "n": [
-1
-]
+1,
+201,
+202,
+203
+],
+"v": {
+"201": "Een rally begint met de service,<break time=\"600ms\"/> en is voorbij als de shuttle de grond raakt,<break time=\"600ms\"/> in het net blijft,<break time=\"600ms\"/> of als iemand een fout maakt.",
+"202": "Een rally begint met de service... en is voorbij als de shuttle de grond raakt... in het net blijft... of als iemand een fout maakt.",
+"203": "Een rally begint met de service, en is voorbij als de shuttle de grond raakt, in het net blijft, of als iemand een fout maakt."
+}
 },
 {
 "id": "55afc986ea",
@@ -2978,8 +2986,18 @@
 "id": "82e4238ecc",
 "s": "Kijk, je raakt de shuttle hier één keer en daarna nog een keer, voordat hij over het net gaat. Twee keer achter elkaar raken is fout. Je raakt hem dus één keer, en dan is de ander aan de beurt.",
 "n": [
-1
-]
+1,
+201,
+202,
+203,
+204
+],
+"v": {
+"201": "Kijk, je raakt de shuttle hier één keer en daarna nog een keer, voordat hij over het net gaat. Twee keer achter elkaar raken is fout. Je raakt hem dus één keer, en dan is de ander aan de beurt.",
+"202": "Kijk! Je raakt de shuttle hier één keer en daarna nog een keer, voordat hij over het net gaat. Twee keer achter elkaar raken is fout. Je raakt hem dus één keer, en dan is de ander aan de beurt.",
+"203": "Kijk,<break time=\"600ms\"/> je raakt de shuttle hier één keer en daarna nog een keer, voordat hij over het net gaat. Twee keer achter elkaar raken is fout. Je raakt hem dus één keer, en dan is de ander aan de beurt.",
+"204": "Kijk... je raakt de shuttle hier één keer en daarna nog een keer, voordat hij over het net gaat. Twee keer achter elkaar raken is fout. Je raakt hem dus één keer, en dan is de ander aan de beurt."
+}
 },
 {
 "id": "6fe500bca7",
@@ -3353,13 +3371,23 @@
 101,
 102,
 103,
-104
+104,
+201,
+202,
+203,
+204,
+205
 ],
 "v": {
 "101": "Klopt! \"Per\" keer slaat één speler van het team.",
 "102": "Klopt! PER keer slaat één speler van het team.",
 "103": "Klopt! \"Per\" keer slaat één speler van het team.",
-"104": "Klopt! \"PER\" keer slaat één speler van het team."
+"104": "Klopt! \"PER\" keer slaat één speler van het team.",
+"201": "Klopt! \"Per keer\" slaat één speler van het team.",
+"202": "Klopt! \"Per\" \"keer\" slaat één speler van het team.",
+"203": "Klopt! Pér kéér slaat één speler van het team.",
+"204": "Klopt! PER KEER slaat één speler van het team.",
+"205": "Klopt! “Per keer”, slaat één speler van het team."
 }
 },
 {
@@ -5239,8 +5267,16 @@
 1,
 2,
 3,
-4
-]
+4,
+201,
+202,
+203
+],
+"v": {
+"201": "Je kunt al tellen, serveren uit het goede vak, en je kent fout en let.",
+"202": "Je kunt al tellen... serveren uit het goede vak, en je kent fout en let.",
+"203": "Je kunt al tellen,<break time=\"600ms\"/> serveren uit het goede vak, en je kent fout en let."
+}
 },
 {
 "id": "92595a3e5d",
@@ -5256,8 +5292,14 @@
 "id": "35aa34b31e",
 "s": "Alle servicefouten, dus met de hoogte, je voeten en de beweging.",
 "n": [
-1
-]
+1,
+201,
+202
+],
+"v": {
+"201": "Alle servicefouten, <break time=\"600ms\"/> dus met de hoogte, <break time=\"600ms\"/> je voeten en de beweging.",
+"202": "Alle servicefouten... dus met de hoogte... je voeten en de beweging."
+}
 },
 {
 "id": "b72f3f1f6a",
@@ -5301,13 +5343,23 @@
 101,
 102,
 103,
-104
+104,
+201,
+202,
+203,
+204,
+205
 ],
 "v": {
 "101": "Om te bepalen wie er mag beginnen, doe je \"voor\" de partij de toss. Je gooit een shuttle omhoog boven het net. Naar wie de dop wijst, is de winnaar.",
 "102": "Om te bepalen wie er mag beginnen, doe je VOOR de partij de toss. Je gooit een shuttle omhoog boven het net. Naar wie de dop wijst, is de winnaar.",
 "103": "Om te bepalen wie er mag beginnen, doe je \"voor\" de partij de toss. Je gooit een shuttle omhoog boven het net. Naar wie de dop wijst, is de winnaar.",
-"104": "Om te bepalen wie er mag beginnen, doe je \"VOOR\" de partij de toss. Je gooit een shuttle omhoog boven het net. Naar wie de dop wijst, is de winnaar."
+"104": "Om te bepalen wie er mag beginnen, doe je \"VOOR\" de partij de toss. Je gooit een shuttle omhoog boven het net. Naar wie de dop wijst, is de winnaar.",
+"201": "Om te bepalen wie er mag beginnen, doe je \"voor\" de partij de toss. Je gooit een shuttle omhoog boven het net. Naar wie de dop wijst, is de winnaar.",
+"202": "Om te bepalen wie er mag beginnen, doe je vóór de partij de toss. Je gooit een shuttle omhoog boven het net. Naar wie de dop wijst, is de winnaar.",
+"203": "Om te bepalen wie er mag beginnen, doe je voor de partij de toss. Je gooit een shuttle omhoog boven het net. Naar wie de dop wijst, is de winnaar.",
+"204": "Om te bepalen wie er mag beginnen, doe je \"voor\" de partij de toss. Je gooit een shuttle omhoog boven het net. Naar wie de dop wijst, is de winnaar.",
+"205": "Om te bepalen wie er mag beginnen, doe je \"vóór\" de partij de toss. Je gooit een shuttle omhoog boven het net. Naar wie de dop wijst, is de winnaar."
 }
 },
 {
@@ -8428,13 +8480,21 @@
 101,
 102,
 103,
-104
+104,
+201,
+202,
+203,
+204
 ],
 "v": {
 "101": "Oefen \"nu\" alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
 "102": "Oefen NU alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
 "103": "Oefen \"nu\" alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
-"104": "Oefen \"NU\" alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!"
+"104": "Oefen \"NU\" alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
+"201": "\"Oefen nu\" alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
+"202": "\"Oefen\" \"nu\" alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
+"203": "Oefen nú alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!",
+"204": "\"Oefen nú\" alleen de vragen die fout gingen. Daarna maak je een nieuwe eindtoets. Alles in één keer goed? Dan krijg je je diploma!"
 }
 },
 {
@@ -8452,13 +8512,21 @@
 101,
 102,
 103,
-104
+104,
+201,
+202,
+203,
+204
 ],
 "v": {
 "101": "Oefen nu alleen de vragen die \"fout\" gingen. Heb je die goed, dan ben je klaar.",
 "102": "Oefen nu alleen de vragen die FOUT gingen. Heb je die goed, dan ben je klaar.",
 "103": "Oefen nu alleen de vragen die \"fout\" gingen. Heb je die goed, dan ben je klaar.",
-"104": "Oefen nu alleen de vragen die \"FOUT\" gingen. Heb je die goed, dan ben je klaar."
+"104": "Oefen nu alleen de vragen die \"FOUT\" gingen. Heb je die goed, dan ben je klaar.",
+"201": "\"Oefen nu\" alleen de vragen die fout gingen. Heb je die goed, dan ben je klaar.",
+"202": "\"Oefen\" \"nu\" alleen de vragen die fout gingen. Heb je die goed, dan ben je klaar.",
+"203": "Oefen nú alleen de vragen die fout gingen. Heb je die goed, dan ben je klaar.",
+"204": "\"Oefen nú\" alleen de vragen die fout gingen. Heb je die goed, dan ben je klaar."
 }
 },
 {
@@ -11257,22 +11325,46 @@
 "id": "e130db496e",
 "s": "Wij, blauw, hebben nul punten.",
 "n": [
-1
-]
+1,
+201,
+202,
+203
+],
+"v": {
+"201": "Wij,<break time=\"600ms\"/> blauw, hebben nul punten.",
+"202": "Wij... blauw, hebben nul punten.",
+"203": "Wij, blauw, hebben nul punten."
+}
 },
 {
 "id": "08e6e95f84",
 "s": "Zij, oranje, hebben nul punten.",
 "n": [
-1
-]
+1,
+201,
+202,
+203
+],
+"v": {
+"201": "Zij,<break time=\"600ms\"/> oranje, hebben nul punten.",
+"202": "Zij... oranje, hebben nul punten.",
+"203": "Zij, oranje, hebben nul punten."
+}
 },
 {
 "id": "a8945a46f2",
 "s": "Wij, blauw, hebben één punt.",
 "n": [
-1
-]
+1,
+201,
+202,
+203
+],
+"v": {
+"201": "Wij,<break time=\"600ms\"/> blauw, hebben één punt.",
+"202": "Wij... blauw, hebben één punt.",
+"203": "Wij, blauw, hebben één punt."
+}
 },
 {
 "id": "08b328a050",
@@ -11281,8 +11373,16 @@
 1,
 2,
 3,
-4
-]
+4,
+201,
+202,
+203
+],
+"v": {
+"201": "Zij,<break time=\"600ms\"/> oranje, hebben één punt.",
+"202": "Zij... oranje, hebben één punt.",
+"203": "Zij, oranje, hebben één punt."
+}
 },
 {
 "id": "42c7db6906",
@@ -11291,8 +11391,16 @@
 1,
 2,
 3,
-4
-]
+4,
+201,
+202,
+203
+],
+"v": {
+"201": "Wij,<break time=\"600ms\"/> blauw, hebben twee punten.",
+"202": "Wij... blauw, hebben twee punten.",
+"203": "Wij, blauw, hebben twee punten."
+}
 },
 {
 "id": "2c121e4032",
@@ -11301,15 +11409,31 @@
 1,
 2,
 3,
-4
-]
+4,
+201,
+202,
+203
+],
+"v": {
+"201": "Zij,<break time=\"600ms\"/> oranje, hebben twee punten.",
+"202": "Zij... oranje, hebben twee punten.",
+"203": "Zij, oranje, hebben twee punten."
+}
 },
 {
 "id": "4464c4aae3",
 "s": "Wij, blauw, hebben drie punten.",
 "n": [
-1
-]
+1,
+201,
+202,
+203
+],
+"v": {
+"201": "Wij,<break time=\"600ms\"/> blauw, hebben drie punten.",
+"202": "Wij... blauw, hebben drie punten.",
+"203": "Wij, blauw, hebben drie punten."
+}
 },
 {
 "id": "01af27920b",
@@ -11318,15 +11442,31 @@
 1,
 2,
 3,
-4
-]
+4,
+201,
+202,
+203
+],
+"v": {
+"201": "Zij,<break time=\"600ms\"/> oranje, hebben drie punten.",
+"202": "Zij... oranje, hebben drie punten.",
+"203": "Zij, oranje, hebben drie punten."
+}
 },
 {
 "id": "004ec963fb",
 "s": "Wij, blauw, hebben vier punten.",
 "n": [
-1
-]
+1,
+201,
+202,
+203
+],
+"v": {
+"201": "Wij,<break time=\"600ms\"/> blauw, hebben vier punten.",
+"202": "Wij... blauw, hebben vier punten.",
+"203": "Wij, blauw, hebben vier punten."
+}
 },
 {
 "id": "9bec8c816b",
@@ -11335,15 +11475,31 @@
 1,
 2,
 3,
-4
-]
+4,
+201,
+202,
+203
+],
+"v": {
+"201": "Zij,<break time=\"600ms\"/> oranje, hebben vier punten.",
+"202": "Zij... oranje, hebben vier punten.",
+"203": "Zij, oranje, hebben vier punten."
+}
 },
 {
 "id": "af531ce911",
 "s": "Wij, blauw, hebben vijf punten.",
 "n": [
-1
-]
+1,
+201,
+202,
+203
+],
+"v": {
+"201": "Wij,<break time=\"600ms\"/> blauw, hebben vijf punten.",
+"202": "Wij... blauw, hebben vijf punten.",
+"203": "Wij, blauw, hebben vijf punten."
+}
 },
 {
 "id": "535cd5065b",
@@ -11352,43 +11508,91 @@
 1,
 2,
 3,
-4
-]
+4,
+201,
+202,
+203
+],
+"v": {
+"201": "Zij,<break time=\"600ms\"/> oranje, hebben vijf punten.",
+"202": "Zij... oranje, hebben vijf punten.",
+"203": "Zij, oranje, hebben vijf punten."
+}
 },
 {
 "id": "d5817488a7",
 "s": "Wij, blauw, hebben zes punten.",
 "n": [
-1
-]
+1,
+201,
+202,
+203
+],
+"v": {
+"201": "Wij,<break time=\"600ms\"/> blauw, hebben zes punten.",
+"202": "Wij... blauw, hebben zes punten.",
+"203": "Wij, blauw, hebben zes punten."
+}
 },
 {
 "id": "5ebf8c1f4a",
 "s": "Zij, oranje, hebben zes punten.",
 "n": [
-1
-]
+1,
+201,
+202,
+203
+],
+"v": {
+"201": "Zij,<break time=\"600ms\"/> oranje, hebben zes punten.",
+"202": "Zij... oranje, hebben zes punten.",
+"203": "Zij, oranje, hebben zes punten."
+}
 },
 {
 "id": "10fa585488",
 "s": "Wij, blauw, hebben zeven punten.",
 "n": [
-1
-]
+1,
+201,
+202,
+203
+],
+"v": {
+"201": "Wij,<break time=\"600ms\"/> blauw, hebben zeven punten.",
+"202": "Wij... blauw, hebben zeven punten.",
+"203": "Wij, blauw, hebben zeven punten."
+}
 },
 {
 "id": "e9ac779e5f",
 "s": "Zij, oranje, hebben zeven punten.",
 "n": [
-1
-]
+1,
+201,
+202,
+203
+],
+"v": {
+"201": "Zij,<break time=\"600ms\"/> oranje, hebben zeven punten.",
+"202": "Zij... oranje, hebben zeven punten.",
+"203": "Zij, oranje, hebben zeven punten."
+}
 },
 {
 "id": "93a6b9935c",
 "s": "Wij, blauw, hebben acht punten.",
 "n": [
-1
-]
+1,
+201,
+202,
+203
+],
+"v": {
+"201": "Wij,<break time=\"600ms\"/> blauw, hebben acht punten.",
+"202": "Wij... blauw, hebben acht punten.",
+"203": "Wij, blauw, hebben acht punten."
+}
 },
 {
 "id": "a410fd7437",
@@ -11397,8 +11601,16 @@
 1,
 2,
 3,
-4
-]
+4,
+201,
+202,
+203
+],
+"v": {
+"201": "Zij,<break time=\"600ms\"/> oranje, hebben acht punten.",
+"202": "Zij... oranje, hebben acht punten.",
+"203": "Zij, oranje, hebben acht punten."
+}
 },
 {
 "id": "27ac3e7335",
@@ -11407,43 +11619,91 @@
 1,
 2,
 3,
-4
-]
+4,
+201,
+202,
+203
+],
+"v": {
+"201": "Wij,<break time=\"600ms\"/> blauw, hebben negen punten.",
+"202": "Wij... blauw, hebben negen punten.",
+"203": "Wij, blauw, hebben negen punten."
+}
 },
 {
 "id": "17e819d5ff",
 "s": "Zij, oranje, hebben negen punten.",
 "n": [
-1
-]
+1,
+201,
+202,
+203
+],
+"v": {
+"201": "Zij,<break time=\"600ms\"/> oranje, hebben negen punten.",
+"202": "Zij... oranje, hebben negen punten.",
+"203": "Zij, oranje, hebben negen punten."
+}
 },
 {
 "id": "b6e55c82d8",
 "s": "Wij, blauw, hebben tien punten.",
 "n": [
-1
-]
+1,
+201,
+202,
+203
+],
+"v": {
+"201": "Wij,<break time=\"600ms\"/> blauw, hebben tien punten.",
+"202": "Wij... blauw, hebben tien punten.",
+"203": "Wij, blauw, hebben tien punten."
+}
 },
 {
 "id": "d188887e5f",
 "s": "Zij, oranje, hebben tien punten.",
 "n": [
-1
-]
+1,
+201,
+202,
+203
+],
+"v": {
+"201": "Zij,<break time=\"600ms\"/> oranje, hebben tien punten.",
+"202": "Zij... oranje, hebben tien punten.",
+"203": "Zij, oranje, hebben tien punten."
+}
 },
 {
 "id": "3669dd1742",
 "s": "Wij, blauw, hebben elf punten.",
 "n": [
-1
-]
+1,
+201,
+202,
+203
+],
+"v": {
+"201": "Wij,<break time=\"600ms\"/> blauw, hebben elf punten.",
+"202": "Wij... blauw, hebben elf punten.",
+"203": "Wij, blauw, hebben elf punten."
+}
 },
 {
 "id": "a3164ebfb8",
 "s": "Zij, oranje, hebben elf punten.",
 "n": [
-1
-]
+1,
+201,
+202,
+203
+],
+"v": {
+"201": "Zij,<break time=\"600ms\"/> oranje, hebben elf punten.",
+"202": "Zij... oranje, hebben elf punten.",
+"203": "Zij, oranje, hebben elf punten."
+}
 },
 {
 "id": "c4bbed8376",
@@ -13086,8 +13346,20 @@
 "id": "75c830adad",
 "s": "Blauw stopt halverwege de service even met bewegen en slaat dan pas.",
 "n": [
-1
-]
+1,
+201,
+202,
+203,
+204,
+205
+],
+"v": {
+"201": "Blauw stopt halverwege de service even met bewegen en slaat \"dan\" pas.",
+"202": "Blauw stopt halverwege de service even met bewegen en slaat dán pas.",
+"203": "Blauw stopt halverwege de service even met bewegen en slaat \"dan\" pas.",
+"204": "Blauw stopt halverwege de service even met bewegen en slaat \"dan\" pas. ",
+"205": "Blauw stopt halverwege de service even met bewegen en slaat \"dan\" pas!"
+}
 },
 {
 "id": "90ab7f91c4",
@@ -13231,13 +13503,21 @@
 101,
 102,
 103,
-104
+104,
+201,
+202,
+203,
+204
 ],
 "v": {
 "101": "Nul telt als \"even\".",
 "102": "Nul telt als EVEN.",
 "103": "Nul telt als \"even\".",
-"104": "Nul telt als \"EVEN\"."
+"104": "Nul telt als \"EVEN\".",
+"201": "Nul telt als \"even\".",
+"202": "Nul telt als éven.",
+"203": "Nul telt als \"even\"!",
+"204": "Nul telt als \"even\"."
 }
 },
 {
@@ -13591,13 +13871,25 @@
 101,
 102,
 103,
-104
+104,
+201,
+202,
+203,
+204,
+205,
+206
 ],
 "v": {
 "101": "Nieuw rekoor!",
 "102": "Nieuw record!",
 "103": "Nieuw rekor!",
-"104": "Nieuw record!"
+"104": "Nieuw record!",
+"201": "Nieuw record!",
+"202": "Nieuw rekòr!",
+"203": "Nieuw rekord!",
+"204": "Nieuw rekorr!",
+"205": "Een nieuw record!",
+"206": "Nieuw re-kor!"
 }
 },
 {
@@ -13899,7 +14191,10 @@
 82,
 101,
 102,
-103
+103,
+201,
+202,
+203
 ],
 "v": {
 "80": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear, een drop of een smash. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander???",
@@ -13907,7 +14202,10 @@
 "82": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear, een drop of een smash. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander???",
 "101": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear, een drop of een smesh. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander?",
 "102": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear, een drop of een smesj. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander?",
-"103": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear, een drop of een smèsh. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander???"
+"103": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear, een drop of een smèsh. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander???",
+"201": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear, een drop of een smesh. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander?",
+"202": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear... een drop of een smesh. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander?",
+"203": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear,<break time=\"600ms\"/> een drop of een smesh. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander?"
 }
 },
 {
@@ -14338,13 +14636,21 @@
 101,
 102,
 103,
-104
+104,
+201,
+202,
+203,
+204
 ],
 "v": {
 "101": "Goed! Nul is \"even\".",
 "102": "Goed! Nul is EVEN.",
 "103": "Goed! Nul is \"even\".",
-"104": "Goed! Nul is \"EVEN\"."
+"104": "Goed! Nul is \"EVEN\".",
+"201": "Goed! Nul is \"even\".",
+"202": "Goed! Nul is éven.",
+"203": "Goed! Nul is \"even\"!",
+"204": "Goed! Nul is \"even\"."
 }
 },
 {
@@ -14476,12 +14782,20 @@
 4,
 101,
 102,
-103
+103,
+201,
+202,
+203,
+204
 ],
 "v": {
 "101": "Goed! Twee is \"even\".",
 "102": "Goed! Twee is EVEN.",
-"103": "Goed! Twee is \"even\"."
+"103": "Goed! Twee is \"even\".",
+"201": "Goed! Twee is \"even\".",
+"202": "Goed! Twee is éven.",
+"203": "Goed! Twee is \"even\"!",
+"204": "Goed! Twee is \"even\"."
 }
 },
 {
@@ -14607,12 +14921,20 @@
 4,
 101,
 102,
-103
+103,
+201,
+202,
+203,
+204
 ],
 "v": {
 "101": "Goed! Vier is \"even\".",
 "102": "Goed! Vier is EVEN.",
-"103": "Goed! Vier is \"even\"."
+"103": "Goed! Vier is \"even\".",
+"201": "Goed! Vier is \"even\".",
+"202": "Goed! Vier is éven.",
+"203": "Goed! Vier is \"even\"!",
+"204": "Goed! Vier is \"even\"."
 }
 },
 {
@@ -14740,12 +15062,20 @@
 4,
 101,
 102,
-103
+103,
+201,
+202,
+203,
+204
 ],
 "v": {
 "101": "Goed! Zes is \"even\".",
 "102": "Goed! Zes is EVEN.",
-"103": "Goed! Zes is \"even\"."
+"103": "Goed! Zes is \"even\".",
+"201": "Goed! Zes is \"even\".",
+"202": "Goed! Zes is éven.",
+"203": "Goed! Zes is \"even\"!",
+"204": "Goed! Zes is \"even\"."
 }
 },
 {
@@ -14874,12 +15204,20 @@
 1,
 101,
 102,
-103
+103,
+201,
+202,
+203,
+204
 ],
 "v": {
 "101": "Goed! Acht is \"even\".",
 "102": "Goed! Acht is EVEN.",
-"103": "Goed! Acht is \"even\"."
+"103": "Goed! Acht is \"even\".",
+"201": "Goed! Acht is \"even\".",
+"202": "Goed! Acht is éven.",
+"203": "Goed! Acht is \"even\"!",
+"204": "Goed! Acht is \"even\"."
 }
 },
 {
@@ -15005,12 +15343,20 @@
 1,
 101,
 102,
-103
+103,
+201,
+202,
+203,
+204
 ],
 "v": {
 "101": "Goed! Tien is \"even\".",
 "102": "Goed! Tien is EVEN.",
-"103": "Goed! Tien is \"even\"."
+"103": "Goed! Tien is \"even\".",
+"201": "Goed! Tien is \"even\".",
+"202": "Goed! Tien is éven.",
+"203": "Goed! Tien is \"even\"!",
+"204": "Goed! Tien is \"even\"."
 }
 },
 {
@@ -15127,12 +15473,20 @@
 1,
 101,
 102,
-103
+103,
+201,
+202,
+203,
+204
 ],
 "v": {
 "101": "Goed! Twaalf is \"even\".",
 "102": "Goed! Twaalf is EVEN.",
-"103": "Goed! Twaalf is \"even\"."
+"103": "Goed! Twaalf is \"even\".",
+"201": "Goed! Twaalf is \"even\".",
+"202": "Goed! Twaalf is éven.",
+"203": "Goed! Twaalf is \"even\"!",
+"204": "Goed! Twaalf is \"even\"."
 }
 },
 {
@@ -15249,12 +15603,20 @@
 1,
 101,
 102,
-103
+103,
+201,
+202,
+203,
+204
 ],
 "v": {
 "101": "Goed! Veertien is \"even\".",
 "102": "Goed! Veertien is EVEN.",
-"103": "Goed! Veertien is \"even\"."
+"103": "Goed! Veertien is \"even\".",
+"201": "Goed! Veertien is \"even\".",
+"202": "Goed! Veertien is éven.",
+"203": "Goed! Veertien is \"even\"!",
+"204": "Goed! Veertien is \"even\"."
 }
 },
 {
@@ -15377,12 +15739,20 @@
 1,
 101,
 102,
-103
+103,
+201,
+202,
+203,
+204
 ],
 "v": {
 "101": "Goed! Zestien is \"even\".",
 "102": "Goed! Zestien is EVEN.",
-"103": "Goed! Zestien is \"even\"."
+"103": "Goed! Zestien is \"even\".",
+"201": "Goed! Zestien is \"even\".",
+"202": "Goed! Zestien is éven.",
+"203": "Goed! Zestien is \"even\"!",
+"204": "Goed! Zestien is \"even\"."
 }
 },
 {
@@ -15508,12 +15878,20 @@
 1,
 101,
 102,
-103
+103,
+201,
+202,
+203,
+204
 ],
 "v": {
 "101": "Goed! Achttien is \"even\".",
 "102": "Goed! Achttien is EVEN.",
-"103": "Goed! Achttien is \"even\"."
+"103": "Goed! Achttien is \"even\".",
+"201": "Goed! Achttien is \"even\".",
+"202": "Goed! Achttien is éven.",
+"203": "Goed! Achttien is \"even\"!",
+"204": "Goed! Achttien is \"even\"."
 }
 },
 {
@@ -15636,12 +16014,20 @@
 1,
 101,
 102,
-103
+103,
+201,
+202,
+203,
+204
 ],
 "v": {
 "101": "Goed! Twintig is \"even\".",
 "102": "Goed! Twintig is EVEN.",
-"103": "Goed! Twintig is \"even\"."
+"103": "Goed! Twintig is \"even\".",
+"201": "Goed! Twintig is \"even\".",
+"202": "Goed! Twintig is éven.",
+"203": "Goed! Twintig is \"even\"!",
+"204": "Goed! Twintig is \"even\"."
 }
 },
 {
@@ -15961,13 +16347,21 @@
 101,
 102,
 103,
-104
+104,
+201,
+202,
+203,
+204
 ],
 "v": {
 "101": "Kijk naar het laatste cijfer. Dat is 'n nul. Dat is \"even\".",
 "102": "Kijk naar het laatste cijfer. Dat is un nul. Dat is EVEN.",
 "103": "Kijk naar het laatste cijfer. Dat is n nul. Dat is \"even\".",
-"104": "Kijk naar het laatste cijfer. Dat is 'n nul. Dat is \"EVEN\"."
+"104": "Kijk naar het laatste cijfer. Dat is 'n nul. Dat is \"EVEN\".",
+"201": "Kijk naar het laatste cijfer. Dat is 'n nul. Dat is \"even\".",
+"202": "Kijk naar het laatste cijfer. Dat is 'n nul. Dat is éven.",
+"203": "Kijk naar het laatste cijfer. Dat is 'n nul. Dat is \"even\"!",
+"204": "Kijk naar het laatste cijfer. Dat is 'n nul. Dat is \"even\"."
 }
 },
 {
@@ -16085,12 +16479,20 @@
 1,
 101,
 102,
-103
+103,
+201,
+202,
+203,
+204
 ],
 "v": {
 "101": "Kijk naar het laatste cijfer. Dat is 'n acht. Dat is \"even\".",
 "102": "Kijk naar het laatste cijfer. Dat is un acht. Dat is EVEN.",
-"103": "Kijk naar het laatste cijfer. Dat is n acht. Dat is \"even\"."
+"103": "Kijk naar het laatste cijfer. Dat is n acht. Dat is \"even\".",
+"201": "Kijk naar het laatste cijfer. Dat is 'n acht. Dat is \"even\".",
+"202": "Kijk naar het laatste cijfer. Dat is 'n acht. Dat is éven.",
+"203": "Kijk naar het laatste cijfer. Dat is 'n acht. Dat is \"even\"!",
+"204": "Kijk naar het laatste cijfer. Dat is 'n acht. Dat is \"even\"."
 }
 },
 {
@@ -17021,13 +17423,23 @@
 101,
 102,
 103,
-104
+104,
+201,
+202,
+203,
+204,
+205
 ],
 "v": {
 "101": "Samm serveert van rechts.",
 "102": "Sàm serveert van rechts.",
 "103": "Sahm serveert van rechts.",
-"104": "Sam serveert van rechts."
+"104": "Sam serveert van rechts.",
+"201": "Sàm serveert van rechts.",
+"202": "Sàm serveert van rechts.",
+"203": "Samm serveert van rechts.",
+"204": "Sàm serveert van rechts!",
+"205": "Sàmm serveert van rechts."
 }
 },
 {
@@ -17060,13 +17472,25 @@
 101,
 102,
 103,
-104
+104,
+201,
+202,
+203,
+204,
+205,
+206
 ],
 "v": {
 "101": "Samm?",
 "102": "Sàm?",
 "103": "Sahm???",
-"104": "Sam?!"
+"104": "Sam?!",
+"201": "Sàm?",
+"202": "Sàm?",
+"203": "Sàmm?",
+"204": "Samm?",
+"205": "Sàm??",
+"206": "Sàm?!"
 }
 },
 {
@@ -17961,13 +18385,23 @@
 101,
 102,
 103,
-104
+104,
+201,
+202,
+203,
+204,
+205
 ],
 "v": {
 "101": "Noor stopt halverwege de service en slaat dan pas.",
 "102": "Noor stopt halverwege de service en slaat dan pas.",
 "103": "Noor stopt halverwege de service en slaat dan pas.",
-"104": "Noor stopt halverwege de service en slaat dan pas."
+"104": "Noor stopt halverwege de service en slaat dan pas.",
+"201": "Noor stopt halverwege de service en slaat \"dan\" pas.",
+"202": "Noor stopt halverwege de service en slaat dán pas.",
+"203": "Noor stopt halverwege de service en slaat \"dan\" pas.",
+"204": "Noor stopt halverwege de service en slaat \"dan\" pas. ",
+"205": "Noor stopt halverwege de service en slaat \"dan\" pas!"
 }
 },
 {
@@ -18422,13 +18856,23 @@
 101,
 102,
 103,
-104
+104,
+201,
+202,
+203,
+204,
+205
 ],
 "v": {
 "101": "Mo stopt halverwege de service en slaat dan pas.",
 "102": "Mo stopt halverwege de service en slaat dan pas.",
 "103": "Mo stopt halverwege de service en slaat dan pas.",
-"104": "Mo stopt halverwege de service en slaat dan pas."
+"104": "Mo stopt halverwege de service en slaat dan pas.",
+"201": "Mo stopt halverwege de service en slaat \"dan\" pas.",
+"202": "Mo stopt halverwege de service en slaat dán pas.",
+"203": "Mo stopt halverwege de service en slaat \"dan\" pas.",
+"204": "Mo stopt halverwege de service en slaat \"dan\" pas. ",
+"205": "Mo stopt halverwege de service en slaat \"dan\" pas!"
 }
 },
 {
@@ -18882,13 +19326,23 @@
 101,
 102,
 103,
-104
+104,
+201,
+202,
+203,
+204,
+205
 ],
 "v": {
 "101": "Lisa stopt halverwege de service en slaat dan pas.",
 "102": "Lisa stopt halverwege de service en slaat dan pas.",
 "103": "Lisa stopt halverwege de service en slaat dan pas.",
-"104": "Lisa stopt halverwege de service en slaat dan pas."
+"104": "Lisa stopt halverwege de service en slaat dan pas.",
+"201": "Lisa stopt halverwege de service en slaat \"dan\" pas.",
+"202": "Lisa stopt halverwege de service en slaat dán pas.",
+"203": "Lisa stopt halverwege de service en slaat \"dan\" pas.",
+"204": "Lisa stopt halverwege de service en slaat \"dan\" pas. ",
+"205": "Lisa stopt halverwege de service en slaat \"dan\" pas!"
 }
 },
 {
@@ -32671,12 +33125,18 @@
 1,
 80,
 81,
-82
+82,
+201,
+202,
+203
 ],
 "v": {
 "80": "Geen pauze, doorspelen???",
 "81": "Geen pauze, doorspelen?!",
-"82": "Geen pauze, doorspelen???"
+"82": "Geen pauze, doorspelen???",
+"201": "Geen pauze,<break time=\"600ms\"/> doorspelen?",
+"202": "Geen pauze... doorspelen?",
+"203": "Geen pauze, doorspelen?"
 }
 },
 {
@@ -35416,13 +35876,19 @@
 101,
 102,
 103,
-104
+104,
+201,
+202,
+203
 ],
 "v": {
 "101": "Wat vind jij? Goed, fout, of let?",
 "102": "Wat vind jij? Goed, fout, of let?",
 "103": "Wat vind jij? Goed, fout, of let???",
-"104": "Wat vind jij? Goed, fout, of let?!"
+"104": "Wat vind jij? Goed, fout, of let?!",
+"201": "Wat vind jij?<break time=\"600ms\"/> Goed,<break time=\"600ms\"/> fout,<break time=\"600ms\"/> of let?",
+"202": "Wat vind jij? Goed... fout... of let?",
+"203": "Wat vind jij? Goed, fout, of let?"
 }
 },
 {
@@ -35507,12 +35973,20 @@
 "n": [
 101,
 102,
-103
+103,
+201,
+202,
+203,
+204
 ],
 "v": {
 "101": "Vier kun je verdelen in twee tweetjes. Dus vier is \"even\".",
 "102": "Vier kun je verdelen in twee tweetjes. Dus vier is EVEN.",
-"103": "Vier kun je verdelen in twee tweetjes. Dus vier is \"even\"."
+"103": "Vier kun je verdelen in twee tweetjes. Dus vier is \"even\".",
+"201": "Vier kun je verdelen in twee tweetjes. Dus vier is \"even\".",
+"202": "Vier kun je verdelen in twee tweetjes. Dus vier is éven.",
+"203": "Vier kun je verdelen in twee tweetjes. Dus vier is \"even\"!",
+"204": "Vier kun je verdelen in twee tweetjes. Dus vier is \"even\"."
 }
 },
 {
@@ -35549,12 +36023,20 @@
 "n": [
 101,
 102,
-103
+103,
+201,
+202,
+203,
+204
 ],
 "v": {
 "101": "Tien kun je verdelen in vijf tweetjes. Dus tien is \"even\".",
 "102": "Tien kun je verdelen in vijf tweetjes. Dus tien is EVEN.",
-"103": "Tien kun je verdelen in vijf tweetjes. Dus tien is \"even\"."
+"103": "Tien kun je verdelen in vijf tweetjes. Dus tien is \"even\".",
+"201": "Tien kun je verdelen in vijf tweetjes. Dus tien is \"even\".",
+"202": "Tien kun je verdelen in vijf tweetjes. Dus tien is éven.",
+"203": "Tien kun je verdelen in vijf tweetjes. Dus tien is \"even\"!",
+"204": "Tien kun je verdelen in vijf tweetjes. Dus tien is \"even\"."
 }
 },
 {
@@ -35665,6 +36147,2014 @@
 "102": "Moeten Lisa en Mo nu van vak wisselen? Ja? Of nee?",
 "103": "Moeten Lisa en Mo nu van vak wisselen? Ja? Of nee???",
 "104": "Moeten Lisa en Mo nu van vak wisselen? Ja? Of nee?!"
+}
+},
+{
+"id": "p7d76bd1d9",
+"s": "Je kunt alleen een punt krijgen als de shuttle bij de ander op de grond valt.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Je kunt alleen een punt krijgen als de shuttle bij de ander op de grond valt.",
+"2": "Je kunt alleen een punt krijgen als de shuttle bij de ander op de grond valt.",
+"3": "Je kunt alleen een punt krijgen als de shuttle bij de ander op de grond valt.",
+"4": "Je kunt alleen een punt krijgen als de shuttle bij de ander op de grond valt."
+}
+},
+{
+"id": "p6f9c05967",
+"s": "Een shuttle die buiten de lijnen valt, is uit.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Een shuttle die buiten de lijnen valt, is uit.",
+"2": "Een shuttle die buiten de lijnen valt, is uit.",
+"3": "Een shuttle die buiten de lijnen valt, is uit."
+}
+},
+{
+"id": "p627f076cf",
+"s": "Een shuttle op de lijn is uit.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Een shuttle op de lijn is uit.",
+"2": "Een shuttle op de lijn is uit.",
+"3": "Een shuttle op de lijn is uit."
+}
+},
+{
+"id": "p35dc64d06",
+"s": "Je serveert pas als de ander klaar is.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Je serveert pas als de ander klaar is.",
+"2": "Je serveert pas als de ander klaar is.",
+"3": "Je serveert pas als de ander klaar is."
+}
+},
+{
+"id": "p6b731cee2",
+"s": "Wie de rally wint, krijgt een punt.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Wie de rally wint, krijgt een punt.",
+"2": "Wie de rally wint, krijgt een punt.",
+"3": "Wie de rally wint, krijgt een punt."
+}
+},
+{
+"id": "p3f103e3e3",
+"s": "Bij dubbelspel mogen jij en je maatje de shuttle allebei raken voordat hij teruggaat.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Bij dubbelspel mogen jij en je maatje de shuttle allebei raken voordat hij teruggaat.",
+"2": "Bij dubbelspel mogen jij en je maatje de shuttle allebei raken voordat hij teruggaat.",
+"3": "Bij dubbelspel mogen jij en je maatje de shuttle allebei raken voordat hij teruggaat.",
+"4": "Bij dubbelspel mogen jij en je maatje de shuttle allebei raken voordat hij teruggaat."
+}
+},
+{
+"id": "p44d64ae03",
+"s": "Blauw tikt de shuttle eerst zelf omhoog en slaat hem daarna over het net.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Blauw tikt de shuttle eerst zelf omhoog en slaat hem daarna over het net.",
+"2": "Blauw tikt de shuttle eerst zelf omhoog en slaat hem daarna over het net.",
+"3": "Blauw tikt de shuttle eerst zelf omhoog en slaat hem daarna over het net."
+}
+},
+{
+"id": "p7c2ebfe63",
+"s": "Blauw serveert, maar Oranje stond nog niet klaar en probeerde niet terug te slaan.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Blauw serveert, maar Oranje stond nog niet klaar en probeerde niet terug te slaan.",
+"2": "Blauw serveert, maar Oranje stond nog niet klaar en probeerde niet terug te slaan.",
+"3": "Blauw serveert, maar Oranje stond nog niet klaar en probeerde niet terug te slaan.",
+"4": "Blauw serveert, maar Oranje stond nog niet klaar en probeerde niet terug te slaan."
+}
+},
+{
+"id": "p25896f3b5",
+"s": "Blauw serveert. Oranje zegt ik was niet klaar, maar probeerde wel terug te slaan.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Blauw serveert. Oranje zegt ik was niet klaar, maar probeerde wel terug te slaan.",
+"2": "Blauw serveert. Oranje zegt ik was niet klaar, maar probeerde wel terug te slaan.",
+"3": "Blauw serveert. Oranje zegt ik was niet klaar, maar probeerde wel terug te slaan.",
+"4": "Blauw serveert. Oranje zegt ik was niet klaar, maar probeerde wel terug te slaan."
+}
+},
+{
+"id": "p278a37fd4",
+"s": "Na een let krijgt de serveerder een punt.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Na een let krijgt de serveerder een punt.",
+"2": "Na een let krijgt de serveerder een punt.",
+"3": "Na een let krijgt de serveerder een punt."
+}
+},
+{
+"id": "p31faccfb6",
+"s": "Blauw roept hard,",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Blauw roept hard,",
+"2": "Blauw roept hard:",
+"3": "Blauw roept hard..."
+}
+},
+{
+"id": "p6d96fb74f",
+"s": "mis! terwijl Oranje gaat slaan.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "mis! terwijl Oranje gaat slaan.",
+"2": "\"mis!\" terwijl Oranje gaat slaan.",
+"3": "mis! terwijl Oranje gaat slaan."
+}
+},
+{
+"id": "p2a2afcc21",
+"s": "Ook als de ontvanger de rally wint, krijgt hij een punt.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Ook als de ontvanger de rally wint, krijgt hij een punt.",
+"2": "Ook als de ontvanger de rally wint, krijgt hij een punt.",
+"3": "Ook als de ontvanger de rally wint, krijgt hij een punt.",
+"4": "Ook als de ontvanger de rally wint, krijgt hij een punt."
+}
+},
+{
+"id": "pf69fd1490",
+"s": "Blauw slaat de shuttle zo hoog dat hij het plafon raakt.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Blauw slaat de shuttle zo hoog dat hij het plafon raakt.",
+"2": "Blauw slaat de shuttle zo hoog dat hij het plafon raakt.",
+"3": "Blauw slaat de shuttle zo hoog dat hij het plafon raakt."
+}
+},
+{
+"id": "pd32839a35",
+"s": "Blauw slaat de shuttle onder het net door.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Blauw slaat de shuttle onder het net door.",
+"2": "Blauw slaat de shuttle onder het net door.",
+"3": "Blauw slaat de shuttle onder het net door.",
+"4": "Blauw slaat de shuttle onder het net door."
+}
+},
+{
+"id": "pebbe0eed8",
+"s": "Midden in de rally komt er een shuttle van een buurbaan op de baan van Blauw en Oranje.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Midden in de rally komt er een shuttle van een buurbaan op de baan van Blauw en Oranje.",
+"2": "Midden in de rally komt er een shuttle van een buurbaan op de baan van Blauw en Oranje.",
+"3": "Midden in de rally komt er een shuttle van een buurbaan op de baan van Blauw en Oranje.",
+"4": "Midden in de rally komt er een shuttle van een buurbaan op de baan van Blauw en Oranje."
+}
+},
+{
+"id": "p093de78d9",
+"s": "Je mag de stand een beetje gunstiger zeggen als niemand het merkt.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Je mag de stand een beetje gunstiger zeggen als niemand het merkt.",
+"2": "Je mag de stand een beetje gunstiger zeggen als niemand het merkt.",
+"3": "Je mag de stand een beetje gunstiger zeggen als niemand het merkt."
+}
+},
+{
+"id": "p693ac58f7",
+"s": "Blauw serveert en raakt de shuttle boven de één meter vijftien.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Blauw serveert en raakt de shuttle boven de één meter vijftien.",
+"2": "Blauw serveert en raakt de shuttle boven de één meter vijftien.",
+"3": "Blauw serveert en raakt de shuttle boven de één meter vijftien.",
+"4": "Blauw serveert en raakt de shuttle boven de één meter vijftien."
+}
+},
+{
+"id": "p93007afae",
+"s": "Blauw serveert en raakt met het racket eerst de rok in plaats van de dop.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Blauw serveert en raakt met het racket eerst de rok in plaats van de dop.",
+"2": "Blauw serveert en raakt met het racket eerst de rok in plaats van de dop.",
+"3": "Blauw serveert en raakt met het racket eerst de rok in plaats van de dop."
+}
+},
+{
+"id": "pc1026baa1",
+"s": "Blauw serveert en draait de shuttle bij het loslaten, zodat hij gaat tollen.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Blauw serveert en draait de shuttle bij het loslaten, zodat hij gaat tollen.",
+"2": "Blauw serveert en draait de shuttle bij het loslaten, zodat hij gaat tollen.",
+"3": "Blauw serveert en draait de shuttle bij het loslaten, zodat hij gaat tollen."
+}
+},
+{
+"id": "p91e4c875d",
+"s": "Blauw serveert en zet tijdens de service een stapje naar voren.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Blauw serveert en zet tijdens de service een stapje naar voren.",
+"2": "Blauw serveert en zet tijdens de service een stapje naar voren.",
+"3": "Blauw serveert en zet tijdens de service een stapje naar voren.",
+"4": "Blauw serveert en zet tijdens de service een stapje naar voren."
+}
+},
+{
+"id": "pea9d0686c",
+"s": "Blauw serveert, maar stopt halverwege de zwaai even en slaat \"dan\" pas.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Blauw serveert, maar stopt halverwege de zwaai even en slaat \"dan\" pas.",
+"2": "Blauw serveert, maar stopt halverwege de zwaai even en slaat dán pas.",
+"3": "Blauw serveert, maar stopt halverwege de zwaai even en slaat \"dan\" pas.",
+"4": "Blauw serveert, maar stopt halverwege de zwaai even en slaat \"dan\" pas."
+}
+},
+{
+"id": "pb958ee196",
+"s": "Blauw serveert en slaat helemaal mis.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Blauw serveert en slaat helemaal mis.",
+"2": "Blauw serveert en slaat helemaal mis.",
+"3": "Blauw serveert en slaat helemaal mis.",
+"4": "Blauw serveert en slaat helemaal mis."
+}
+},
+{
+"id": "p2826f5a92",
+"s": "Blauw raakt de shuttle aan de eigen kant en zwaait daarna met het racket door over het net.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Blauw raakt de shuttle aan de eigen kant en zwaait daarna met het racket door over het net.",
+"2": "Blauw raakt de shuttle aan de eigen kant en zwaait daarna met het racket door over het net.",
+"3": "Blauw raakt de shuttle aan de eigen kant en zwaait daarna met het racket door over het net.",
+"4": "Blauw raakt de shuttle aan de eigen kant en zwaait daarna met het racket door over het net."
+}
+},
+{
+"id": "pb2c67f5b6",
+"s": "Blauw reikt over het net om de shuttle aan de kant van Oranje te raken.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Blauw reikt over het net om de shuttle aan de kant van Oranje te raken.",
+"2": "Blauw reikt over het net om de shuttle aan de kant van Oranje te raken.",
+"3": "Blauw reikt over het net om de shuttle aan de kant van Oranje te raken.",
+"4": "Blauw reikt over het net om de shuttle aan de kant van Oranje te raken."
+}
+},
+{
+"id": "pe19da2696",
+"s": "De shuttle raakt in één slag de rant en de snaren van het racket van Blauw, en gaat over het net.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "De shuttle raakt in één slag de rant en de snaren van het racket van Blauw, en gaat over het net.",
+"2": "De shuttle raakt in één slag de rant en de snaren van het racket van Blauw, en gaat over het net.",
+"3": "De shuttle raakt in één slag de rant en de snaren van het racket van Blauw, en gaat over het net."
+}
+},
+{
+"id": "pfa98630b6",
+"s": "Tijdens de rally breekt een stukje van de rok af. De shuttle vliegt verder.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Tijdens de rally breekt een stukje van de rok af. De shuttle vliegt verder.",
+"2": "Tijdens de rally breekt een stukje van de rok af. De shuttle vliegt verder.",
+"3": "Tijdens de rally breekt een stukje van de rok af. De shuttle vliegt verder.",
+"4": "Tijdens de rally breekt een stukje van de rok af. De shuttle vliegt verder."
+}
+},
+{
+"id": "p3e176d2de",
+"s": "Tijdens de rally valt de dop helemaal van de shuttle af.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Tijdens de rally valt de dop helemaal van de shuttle af.",
+"2": "Tijdens de rally valt de dop helemaal van de shuttle af.",
+"3": "Tijdens de rally valt de dop helemaal van de shuttle af.",
+"4": "Tijdens de rally valt de dop helemaal van de shuttle af."
+}
+},
+{
+"id": "p5a21c2c56",
+"s": "Tijdens de rally slaat Blauw de shuttle tegen de net-rand. De shuttle valt toch over het net, naar de kant van Oranje.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Tijdens de rally slaat Blauw de shuttle tegen de net-rand. De shuttle valt toch over het net, naar de kant van Oranje.",
+"2": "Tijdens de rally slaat Blauw de shuttle tegen de net-rand. De shuttle valt toch over het net, naar de kant van Oranje.",
+"3": "Tijdens de rally slaat Blauw de shuttle tegen de net-rand. De shuttle valt toch over het net, naar de kant van Oranje.",
+"4": "Tijdens de rally slaat Blauw de shuttle tegen de net-rand. De shuttle valt toch over het net, naar de kant van Oranje."
+}
+},
+{
+"id": "p7c86725a1",
+"s": "Bij dubbelspel gaat de service naar Mo, maar zijn partner Lisa slaat hem terug.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Bij dubbelspel gaat de service naar Mo, maar zijn partner Lisa slaat hem terug.",
+"2": "Bij dubbelspel gaat de service naar Mo, maar zijn partner Lisa slaat hem terug.",
+"3": "Bij dubbelspel gaat de service naar Mo, maar zijn partner Lisa slaat hem terug.",
+"4": "Bij dubbelspel gaat de service naar Mo, maar zijn partner Lisa slaat hem terug."
+}
+},
+{
+"id": "p98956a386",
+"s": "Bij dubbelspel raakt Samm de shuttle eerst, en meteen daarna slaat zijn partner Noor hem over het net.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Bij dubbelspel raakt Samm de shuttle eerst, en meteen daarna slaat zijn partner Noor hem over het net.",
+"2": "Bij dubbelspel raakt Samm de shuttle eerst, en meteen daarna slaat zijn partner Noor hem over het net.",
+"3": "Bij dubbelspel raakt Samm de shuttle eerst, en meteen daarna slaat zijn partner Noor hem over het net.",
+"4": "Bij dubbelspel raakt Samm de shuttle eerst, en meteen daarna slaat zijn partner Noor hem over het net."
+}
+},
+{
+"id": "p058311773",
+"s": "Voordat de partij begint, speel je eerst even in.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Voordat de partij begint, speel je eerst even in.",
+"2": "Voordat de partij begint, speel je eerst even in.",
+"3": "Voordat de partij begint, speel je eerst even in."
+}
+},
+{
+"id": "pab8a5a51f",
+"s": "Blauw serveert.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Blauw serveert.",
+"2": "Blauw serveert.",
+"3": "Blauw serveert.",
+"4": "Blauw serveert."
+}
+},
+{
+"id": "pd6b190c55",
+"s": "De shuttle blijft boven op de net-rand liggen.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "De shuttle blijft boven op de net-rand liggen.",
+"2": "De shuttle blijft boven op de net-rand liggen.",
+"3": "De shuttle blijft boven op de net-rand liggen.",
+"4": "De shuttle blijft boven op de net-rand liggen."
+}
+},
+{
+"id": "p53f1c8856",
+"s": "Oranje schuift met een voet onder het net door en hindert Blauw.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Oranje schuift met een voet onder het net door en hindert Blauw.",
+"2": "Oranje schuift met een voet onder het net door en hindert Blauw.",
+"3": "Oranje schuift met een voet onder het net door en hindert Blauw.",
+"4": "Oranje schuift met een voet onder het net door en hindert Blauw."
+}
+},
+{
+"id": "pd00cfe0a6",
+"s": "Blauw raakt de shuttle aan de kant van Oranje, boven het net.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Blauw raakt de shuttle aan de kant van Oranje, boven het net.",
+"2": "Blauw raakt de shuttle aan de kant van Oranje, boven het net.",
+"3": "Blauw raakt de shuttle aan de kant van Oranje, boven het net.",
+"4": "Blauw raakt de shuttle aan de kant van Oranje, boven het net."
+}
+},
+{
+"id": "p3bb9e5f79",
+"s": "Midden in de rally blijft de shuttle boven op de net-rand liggen.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Midden in de rally blijft de shuttle boven op de net-rand liggen.",
+"2": "Midden in de rally blijft de shuttle boven op de net-rand liggen.",
+"3": "Midden in de rally blijft de shuttle boven op de net-rand liggen."
+}
+},
+{
+"id": "pf3ee44315",
+"s": "Een coach loopt midden in de rally de baan op.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Een coach loopt midden in de rally de baan op.",
+"2": "Een coach loopt midden in de rally de baan op.",
+"3": "Een coach loopt midden in de rally de baan op.",
+"4": "Een coach loopt midden in de rally de baan op."
+}
+},
+{
+"id": "p2185752f1",
+"s": "Het ontvangende team wisselt van vak na elk punt.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Het ontvangende team wisselt van vak na elk punt.",
+"2": "Het ontvangende team wisselt van vak na elk punt.",
+"3": "Het ontvangende team wisselt van vak na elk punt."
+}
+},
+{
+"id": "pc3a050fd2",
+"s": "Bij een opstellingsfout gaat de stand terug naar het begin van de set.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Bij een opstellingsfout gaat de stand terug naar het begin van de set.",
+"2": "Bij een opstellingsfout gaat de stand terug naar het begin van de set.",
+"3": "Bij een opstellingsfout gaat de stand terug naar het begin van de set."
+}
+},
+{
+"id": "pc0b838799",
+"s": "Een rally begint met de service,",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Een rally begint met de service,",
+"2": "Een rally begint met de service...",
+"3": "Een rally begint met de service,",
+"4": "Een rally begint met de service..."
+}
+},
+{
+"id": "p1a46d6494",
+"s": "en is voorbij als de shuttle de grond raakt,",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "en is voorbij als de shuttle de grond raakt,",
+"2": "en is voorbij als de shuttle de grond raakt...",
+"3": "en is voorbij als de shuttle de grond raakt,",
+"4": "en is voorbij als de shuttle de grond raakt..."
+}
+},
+{
+"id": "pc17555d66",
+"s": "in het net blijft,",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "in het net blijft,",
+"2": "in het net blijft...",
+"3": "in het net blijft,",
+"4": "in het net blijft..."
+}
+},
+{
+"id": "p4402a3c51",
+"s": "of als iemand een fout maakt.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "of als iemand een fout maakt.",
+"2": "of als iemand een fout maakt.",
+"3": "of als iemand een fout maakt.",
+"4": "of als iemand een fout maakt."
+}
+},
+{
+"id": "pe4a4c0af9",
+"s": "Je kijkt naar de plek waar de shuttle als eerste de grond raakt. Dat is bijna altijd het dopje.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Je kijkt naar de plek waar de shuttle als eerste de grond raakt. Dat is bijna altijd het dopje.",
+"2": "Je kijkt naar de plek waar de shuttle als eerste de grond raakt. Dat is bijna altijd het dopje.",
+"3": "Je kijkt naar de plek waar de shuttle als eerste de grond raakt. Dat is bijna altijd het dopje.",
+"4": "Je kijkt naar de plek waar de shuttle als eerste de grond raakt. Dat is bijna altijd het dopje."
+}
+},
+{
+"id": "p48a665fc3",
+"s": "Raakt het dopje de lijn? Dan is hij in, ook al ligt de rok daarna buiten de lijn of als de shuttle verder buiten de baan schuift.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Raakt het dopje de lijn? Dan is hij in, ook al ligt de rok daarna buiten de lijn of als de shuttle verder buiten de baan schuift.",
+"2": "Raakt het dopje de lijn? Dan is hij in, ook al ligt de rok daarna buiten de lijn of als de shuttle verder buiten de baan schuift.",
+"3": "Raakt het dopje de lijn? Dan is hij in, ook al ligt de rok daarna buiten de lijn of als de shuttle verder buiten de baan schuift.",
+"4": "Raakt het dopje de lijn? Dan is hij in, ook al ligt de rok daarna buiten de lijn of als de shuttle verder buiten de baan schuift."
+}
+},
+{
+"id": "p323927251",
+"s": "Bij enkelspel valt de shuttle tijdens de rally op de grond, dus nadat er is geserveerd en overgespeeld.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Bij enkelspel valt de shuttle tijdens de rally op de grond, dus nadat er is geserveerd en overgespeeld.",
+"2": "Bij enkelspel valt de shuttle tijdens de rally op de grond, dus nadat er is geserveerd en overgespeeld.",
+"3": "Bij enkelspel valt de shuttle tijdens de rally op de grond, dus nadat er is geserveerd en overgespeeld.",
+"4": "Bij enkelspel valt de shuttle tijdens de rally op de grond, dus nadat er is geserveerd en overgespeeld."
+}
+},
+{
+"id": "pc6a6a734f",
+"s": "Is hij in of uit?",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Is hij in of uit?",
+"2": "Is hij in of uit?",
+"3": "Is hij in of uit?",
+"4": "Is hij in of uit?"
+}
+},
+{
+"id": "pac8212ead",
+"s": "Bij dubbelspel valt de shuttle tijdens de rally op de grond, dus nadat er is geserveerd en overgespeeld.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Bij dubbelspel valt de shuttle tijdens de rally op de grond, dus nadat er is geserveerd en overgespeeld.",
+"2": "Bij dubbelspel valt de shuttle tijdens de rally op de grond, dus nadat er is geserveerd en overgespeeld.",
+"3": "Bij dubbelspel valt de shuttle tijdens de rally op de grond, dus nadat er is geserveerd en overgespeeld."
+}
+},
+{
+"id": "p80b8371ff",
+"s": "Bij de service raak je de shuttle maar één keer.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Bij de service raak je de shuttle maar één keer.",
+"2": "Bij de service raak je de shuttle maar één keer.",
+"3": "Bij de service raak je de shuttle maar één keer.",
+"4": "Bij de service raak je de shuttle maar één keer."
+}
+},
+{
+"id": "p3f325fcee",
+"s": "Je slaat onderhands, en de shuttle moet over het net.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Je slaat onderhands, en de shuttle moet over het net.",
+"2": "Je slaat onderhands, en de shuttle moet over het net.",
+"3": "Je slaat onderhands, en de shuttle moet over het net.",
+"4": "Je slaat onderhands, en de shuttle moet over het net."
+}
+},
+{
+"id": "pb19f56a61",
+"s": "Het staat negenentwintig negenentwintig. Jij wint de rally.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Het staat negenentwintig negenentwintig. Jij wint de rally.",
+"2": "Het staat negenentwintig negenentwintig. Jij wint de rally.",
+"3": "Het staat negenentwintig negenentwintig. Jij wint de rally.",
+"4": "Het staat negenentwintig negenentwintig. Jij wint de rally."
+}
+},
+{
+"id": "p58db8f412",
+"s": "Wat nu?",
+"n": [
+1,
+2,
+3,
+4,
+5
+],
+"v": {
+"1": "Wat nu?",
+"2": "Wat nu?",
+"3": "Wat nu?",
+"4": "Wat nu?",
+"5": "Wat nu?"
+}
+},
+{
+"id": "pd67770b80",
+"s": "Kijk,",
+"n": [
+1,
+2,
+3,
+4,
+5
+],
+"v": {
+"1": "Kijk,",
+"2": "Kijk!",
+"3": "Kijk.",
+"4": "Kijk...",
+"5": "Kijk,"
+}
+},
+{
+"id": "p3a806caf1",
+"s": "je raakt de shuttle hier één keer en daarna nog een keer, voordat hij over het net gaat. Twee keer achter elkaar raken is fout. Je raakt hem dus één keer, en dan is de ander aan de beurt.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "je raakt de shuttle hier één keer en daarna nog een keer, voordat hij over het net gaat. Twee keer achter elkaar raken is fout. Je raakt hem dus één keer, en dan is de ander aan de beurt.",
+"2": "Je raakt de shuttle hier één keer en daarna nog een keer, voordat hij over het net gaat. Twee keer achter elkaar raken is fout. Je raakt hem dus één keer, en dan is de ander aan de beurt.",
+"3": "je raakt de shuttle hier één keer en daarna nog een keer, voordat hij over het net gaat. Twee keer achter elkaar raken is fout. Je raakt hem dus één keer, en dan is de ander aan de beurt.",
+"4": "Je raakt de shuttle hier één keer en daarna nog een keer, voordat hij over het net gaat. Twee keer achter elkaar raken is fout. Je raakt hem dus één keer, en dan is de ander aan de beurt."
+}
+},
+{
+"id": "p6baabee48",
+"s": "Hoe vaak mag één speler de shuttle raken?",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Hoe vaak mag één speler de shuttle raken?",
+"2": "Hoe vaak mag één speler de shuttle raaken?",
+"3": "Hoe vaak mag één speler de shuttle ráken?",
+"4": "Hoe vaak mag één speler de shuttle raken??"
+}
+},
+{
+"id": "p5e96acb0f",
+"s": "En waar moet de shuttle landen?",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "En waar moet de shuttle landen?",
+"2": "En waar moet de shuttle landen?",
+"3": "En waar moet de shuttle landen?",
+"4": "En waar moet de shuttle landen?"
+}
+},
+{
+"id": "pd4d952d08",
+"s": "Kijk goed wat de ontvanger deed. Probeerde hij te slaan?",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Kijk goed wat de ontvanger deed. Probeerde hij te slaan?",
+"2": "Kijk goed wat de ontvanger deed. Probeerde hij te slaan?",
+"3": "Kijk goed wat de ontvanger deed. Probeerde hij te slaan?"
+}
+},
+{
+"id": "pf8b4caff2",
+"s": "Of niet?",
+"n": [
+1,
+2,
+3,
+4,
+5
+],
+"v": {
+"1": "Of niet?",
+"2": "Of niet?",
+"3": "Of niet?",
+"4": "Of niet?",
+"5": "Of niet?"
+}
+},
+{
+"id": "pb2e95e095",
+"s": "Verlies je?",
+"n": [
+1,
+2,
+3,
+4,
+5
+],
+"v": {
+"1": "Verlies je?",
+"2": "Verlies je??",
+"3": "Verlies je?",
+"4": "Verlies je??",
+"5": "Verlies je?"
+}
+},
+{
+"id": "p4aaa39aa5",
+"s": "Geef de ander dan toch een boks of een high-five.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Geef de ander dan toch een boks of een high-five.",
+"2": "Geef de ander dan toch een boks of een high-five.",
+"3": "Geef de ander dan toch een boks of een high-five.",
+"4": "Geef de ander dan toch een boks of een high-five."
+}
+},
+{
+"id": "p196440ebe",
+"s": "Win je?",
+"n": [
+1,
+2,
+3,
+4,
+5
+],
+"v": {
+"1": "Win je?",
+"2": "Winn je?",
+"3": "Win je??",
+"4": "Wín je?",
+"5": "Win je?"
+}
+},
+{
+"id": "p6c031f5d7",
+"s": "Dan lach je de ander natuurlijk niet uit.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Dan lach je de ander natuurlijk niet uit.",
+"2": "Dan lach je de ander natuurlijk niet uit.",
+"3": "Dan lach je de ander natuurlijk niet uit.",
+"4": "Dan lach je de ander natuurlijk niet uit."
+}
+},
+{
+"id": "p2c034104d",
+"s": "Gaat de shuttle hoog en ver?",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Gaat de shuttle hoog en ver?",
+"2": "Gaat de shuttle hoog en ver?",
+"3": "Gaat de shuttle hoog en ver?",
+"4": "Gaat de shuttle hoog en ver?"
+}
+},
+{
+"id": "p1dcc80236",
+"s": "Of zacht en kort?",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Of zacht en kort?",
+"2": "Of zacht en kort?",
+"3": "Of zacht en kort?",
+"4": "Of zacht en kort?"
+}
+},
+{
+"id": "p9f7e32f55",
+"s": "Even getallen krijg je als je in tweetjes springt vanaf nul.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Even getallen krijg je als je in tweetjes springt vanaf nul.",
+"2": "Even getallen krijg je als je in tweetjes springt vanaf nul.",
+"3": "Even getallen krijg je als je in tweetjes springt vanaf nul.",
+"4": "Even getallen krijg je als je in tweetjes springt vanaf nul."
+}
+},
+{
+"id": "pb427e40c3",
+"s": "Hoorde \"even\" bij rechts of bij links?",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Hoorde \"even\" bij rechts of bij links?",
+"2": "Hoorde \"even\" bij rechts of bij links?",
+"3": "Hoorde \"even\" bij rechts of bij links?",
+"4": "Hoorde \"even\" bij rechts of bij links?"
+}
+},
+{
+"id": "pf50c3d4ea",
+"s": "Let op het verschil!",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Let op het verschil!",
+"2": "Let op het verschil!",
+"3": "Let op het verschil!",
+"4": "Let op het verschil!"
+}
+},
+{
+"id": "p58bba90dd",
+"s": "Bij de service in het dubbelspel is een shuttle achter de achterste serveerlijn uit.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Bij de service in het dubbelspel is een shuttle achter de achterste serveerlijn uit.",
+"2": "Bij de service in het dubbelspel is een shuttle achter de achterste serveerlijn uit.",
+"3": "Bij de service in het dubbelspel is een shuttle achter de achterste serveerlijn uit.",
+"4": "Bij de service in het dubbelspel is een shuttle achter de achterste serveerlijn uit."
+}
+},
+{
+"id": "pc72979deb",
+"s": "Tijdens de rally is hij daar gewoon in.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Tijdens de rally is hij daar gewoon in.",
+"2": "Tijdens de rally is hij daar gewoon in.",
+"3": "Tijdens de rally is hij daar gewoon in.",
+"4": "Tijdens de rally is hij daar gewoon in."
+}
+},
+{
+"id": "pd0fbb73a4",
+"s": "Je kunt al tellen,",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Je kunt al tellen,",
+"2": "Je kunt al tellen...",
+"3": "Je kunt al tellen,",
+"4": "Je kunt al tellen..."
+}
+},
+{
+"id": "pfcffd3c27",
+"s": "serveren uit het goede vak, en je kent fout en let.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "serveren uit het goede vak, en je kent fout en let.",
+"2": "serveren uit het goede vak, en je kent fout en let.",
+"3": "serveren uit het goede vak, en je kent fout en let.",
+"4": "serveren uit het goede vak, en je kent fout en let."
+}
+},
+{
+"id": "p6b181fb4f",
+"s": "Alle servicefouten,",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Alle servicefouten,",
+"2": "Alle servicefouten...",
+"3": "Alle servicefouten,",
+"4": "Alle servicefouten..."
+}
+},
+{
+"id": "p9479d5714",
+"s": "dus met de hoogte,",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "dus met de hoogte,",
+"2": "dus met de hoogte...",
+"3": "dus met de hoogte,",
+"4": "dus met de hoogte..."
+}
+},
+{
+"id": "p476b3422d",
+"s": "je voeten en de beweging.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "je voeten en de beweging.",
+"2": "je voeten en de beweging.",
+"3": "je voeten en de beweging.",
+"4": "je voeten en de beweging."
+}
+},
+{
+"id": "p24794ba60",
+"s": "Hoe je zelf een partij speelt.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Hoe je zelf een partij speelt.",
+"2": "Hoe je zelf een partij speelt.",
+"3": "Hoe je zelf een partij speelt."
+}
+},
+{
+"id": "pb5eb63e07",
+"s": "Van inspelen tot aan de uitslag.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Van inspelen tot aan de uitslag.",
+"2": "Van inspelen tot aan de uitslag.",
+"3": "Van inspelen tot aan de uitslag."
+}
+},
+{
+"id": "p721e29d9d",
+"s": "Is er geen scheidsrechter? Dan beslissen jullie samen over in en uit.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Is er geen scheidsrechter? Dan beslissen jullie samen over in en uit.",
+"2": "Is er geen scheidsrechter? Dan beslissen jullie samen over in en uit.",
+"3": "Is er geen scheidsrechter? Dan beslissen jullie samen over in en uit."
+}
+},
+{
+"id": "p9f542806e",
+"s": "Ieder roept of de shuttles aan de eigen kant van het net in of uit zijn.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Ieder roept of de shuttles aan de eigen kant van het net in of uit zijn.",
+"2": "Ieder roept of de shuttles aan de eigen kant van het net in of uit zijn.",
+"3": "Ieder roept of de shuttles aan de eigen kant van het net in of uit zijn."
+}
+},
+{
+"id": "p15252ed19",
+"s": "De shuttle landt achter de lijn, dus hij is uit.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "De shuttle landt achter de lijn, dus hij is uit.",
+"2": "De shuttle landt achter de lijn, dus hij is uit.",
+"3": "De shuttle landt achter de lijn, dus hij is uit."
+}
+},
+{
+"id": "pf8ddf8a21",
+"s": "Wie uit slaat, verliest de rally, dus het punt gaat nu naar Oranje.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Wie uit slaat, verliest de rally, dus het punt gaat nu naar Oranje.",
+"2": "Wie uit slaat, verliest de rally, dus het punt gaat nu naar Oranje.",
+"3": "Wie uit slaat, verliest de rally, dus het punt gaat nu naar Oranje."
+}
+},
+{
+"id": "p86ba7c631",
+"s": "De shuttle landt precies op de lijn.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "De shuttle landt precies op de lijn.",
+"2": "De shuttle landt precies op de lijn.",
+"3": "De shuttle landt precies op de lijn.",
+"4": "De shuttle landt precies op de lijn."
+}
+},
+{
+"id": "p03976ef7a",
+"s": "Op de lijn is in, dus het punt gaat nu naar Blauw.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Op de lijn is in, dus het punt gaat nu naar Blauw.",
+"2": "Op de lijn is in, dus het punt gaat nu naar Blauw.",
+"3": "Op de lijn is in, dus het punt gaat nu naar Blauw.",
+"4": "Op de lijn is in, dus het punt gaat nu naar Blauw."
+}
+},
+{
+"id": "pfdb565ba6",
+"s": "Wij,",
+"n": [
+1,
+2,
+3,
+4,
+5
+],
+"v": {
+"1": "Wij,",
+"2": "Wij...",
+"3": "Wij,",
+"4": "Wij,",
+"5": "Wij..."
+}
+},
+{
+"id": "p9798abb1a",
+"s": "blauw, hebben nul punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "blauw, hebben nul punten.",
+"2": "blauw, hebben nul punten.",
+"3": "blauw, hebben nul punten."
+}
+},
+{
+"id": "paaa4d8d3d",
+"s": "Zij,",
+"n": [
+1,
+2,
+3,
+4,
+5
+],
+"v": {
+"1": "Zij,",
+"2": "Zij...",
+"3": "Zij,",
+"4": "Zij,",
+"5": "Zij..."
+}
+},
+{
+"id": "p59c7b5cc9",
+"s": "oranje, hebben nul punten.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "oranje, hebben nul punten.",
+"2": "oranje, hebben nul punten.",
+"3": "oranje, hebben nul punten.",
+"4": "oranje, hebben nul punten."
+}
+},
+{
+"id": "p751b2778f",
+"s": "blauw, hebben één punt.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "blauw, hebben één punt.",
+"2": "blauw, hebben één punt.",
+"3": "blauw, hebben één punt."
+}
+},
+{
+"id": "p9db3e0356",
+"s": "oranje, hebben één punt.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "oranje, hebben één punt.",
+"2": "oranje, hebben één punt.",
+"3": "oranje, hebben één punt."
+}
+},
+{
+"id": "pce1a7532c",
+"s": "blauw, hebben twee punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "blauw, hebben twee punten.",
+"2": "blauw, hebben twee punten.",
+"3": "blauw, hebben twee punten."
+}
+},
+{
+"id": "p55e326e37",
+"s": "oranje, hebben twee punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "oranje, hebben twee punten.",
+"2": "oranje, hebben twee punten.",
+"3": "oranje, hebben twee punten."
+}
+},
+{
+"id": "pcd63b1160",
+"s": "blauw, hebben drie punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "blauw, hebben drie punten.",
+"2": "blauw, hebben drie punten.",
+"3": "blauw, hebben drie punten."
+}
+},
+{
+"id": "p6c036192e",
+"s": "oranje, hebben drie punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "oranje, hebben drie punten.",
+"2": "oranje, hebben drie punten.",
+"3": "oranje, hebben drie punten."
+}
+},
+{
+"id": "p2dbf7b3bf",
+"s": "blauw, hebben vier punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "blauw, hebben vier punten.",
+"2": "blauw, hebben vier punten.",
+"3": "blauw, hebben vier punten."
+}
+},
+{
+"id": "pd3f8f042b",
+"s": "oranje, hebben vier punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "oranje, hebben vier punten.",
+"2": "oranje, hebben vier punten.",
+"3": "oranje, hebben vier punten."
+}
+},
+{
+"id": "p4f9768689",
+"s": "blauw, hebben vijf punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "blauw, hebben vijf punten.",
+"2": "blauw, hebben vijf punten.",
+"3": "blauw, hebben vijf punten."
+}
+},
+{
+"id": "p276ede653",
+"s": "oranje, hebben vijf punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "oranje, hebben vijf punten.",
+"2": "oranje, hebben vijf punten.",
+"3": "oranje, hebben vijf punten."
+}
+},
+{
+"id": "pf5a9f14c4",
+"s": "blauw, hebben zes punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "blauw, hebben zes punten.",
+"2": "blauw, hebben zes punten.",
+"3": "blauw, hebben zes punten."
+}
+},
+{
+"id": "pd7af3796e",
+"s": "oranje, hebben zes punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "oranje, hebben zes punten.",
+"2": "oranje, hebben zes punten.",
+"3": "oranje, hebben zes punten."
+}
+},
+{
+"id": "p9f0d0bc1b",
+"s": "blauw, hebben zeven punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "blauw, hebben zeven punten.",
+"2": "blauw, hebben zeven punten.",
+"3": "blauw, hebben zeven punten."
+}
+},
+{
+"id": "pb3b7ff104",
+"s": "oranje, hebben zeven punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "oranje, hebben zeven punten.",
+"2": "oranje, hebben zeven punten.",
+"3": "oranje, hebben zeven punten."
+}
+},
+{
+"id": "p4ce7ef83b",
+"s": "blauw, hebben acht punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "blauw, hebben acht punten.",
+"2": "blauw, hebben acht punten.",
+"3": "blauw, hebben acht punten."
+}
+},
+{
+"id": "pa782b773e",
+"s": "oranje, hebben acht punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "oranje, hebben acht punten.",
+"2": "oranje, hebben acht punten.",
+"3": "oranje, hebben acht punten."
+}
+},
+{
+"id": "p45562f149",
+"s": "blauw, hebben negen punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "blauw, hebben negen punten.",
+"2": "blauw, hebben negen punten.",
+"3": "blauw, hebben negen punten."
+}
+},
+{
+"id": "p96d56ce2e",
+"s": "oranje, hebben negen punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "oranje, hebben negen punten.",
+"2": "oranje, hebben negen punten.",
+"3": "oranje, hebben negen punten."
+}
+},
+{
+"id": "p5e007d278",
+"s": "blauw, hebben tien punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "blauw, hebben tien punten.",
+"2": "blauw, hebben tien punten.",
+"3": "blauw, hebben tien punten."
+}
+},
+{
+"id": "p523e57616",
+"s": "oranje, hebben tien punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "oranje, hebben tien punten.",
+"2": "oranje, hebben tien punten.",
+"3": "oranje, hebben tien punten."
+}
+},
+{
+"id": "p2557b7c68",
+"s": "blauw, hebben elf punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "blauw, hebben elf punten.",
+"2": "blauw, hebben elf punten.",
+"3": "blauw, hebben elf punten."
+}
+},
+{
+"id": "pf37987a85",
+"s": "oranje, hebben elf punten.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "oranje, hebben elf punten.",
+"2": "oranje, hebben elf punten.",
+"3": "oranje, hebben elf punten."
+}
+},
+{
+"id": "p18f55c9da",
+"s": "En oja, was de ontvanger klaar?",
+"n": [
+1,
+2,
+3,
+4,
+5
+],
+"v": {
+"1": "En oja, was de ontvanger klaar?",
+"2": "En ohja, was de ontvanger klaar?",
+"3": "En o-ja, was de ontvanger klaar?",
+"4": "En oja! Was de ontvanger klaar?",
+"5": "En ooja, was de ontvanger klaar?"
+}
+},
+{
+"id": "pe9ff8ae63",
+"s": "Wat vind jij?",
+"n": [
+1,
+2,
+3,
+4,
+5
+],
+"v": {
+"1": "Wat vind jij?",
+"2": "Wat vind jij?",
+"3": "Wat vind jij?",
+"4": "Wat vind jij?",
+"5": "Wat vind jij?"
+}
+},
+{
+"id": "p7e3f03c87",
+"s": "Goed,",
+"n": [
+1,
+2,
+3,
+4,
+5
+],
+"v": {
+"1": "Goed,",
+"2": "Goed...",
+"3": "Goed?",
+"4": "Goed,",
+"5": "Goed..."
+}
+},
+{
+"id": "p45ee11692",
+"s": "fout,",
+"n": [
+1,
+2,
+3,
+4,
+5
+],
+"v": {
+"1": "fout,",
+"2": "fout...",
+"3": "fout?",
+"4": "fout,",
+"5": "fout..."
+}
+},
+{
+"id": "pa72e004f5",
+"s": "of let?",
+"n": [
+1,
+2,
+3,
+4,
+5
+],
+"v": {
+"1": "of let?",
+"2": "of let?",
+"3": "of let?",
+"4": "of let?",
+"5": "of let?"
+}
+},
+{
+"id": "p9b139e942",
+"s": "Uit welk vak serveer je? Links?",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Uit welk vak serveer je? Links?",
+"2": "Uit welk vak serveer je? Links?",
+"3": "Uit welk vak serveer je? Links?",
+"4": "Uit welk vak serveer je? Links?"
+}
+},
+{
+"id": "pce5859260",
+"s": "Of rechts? Tik op het vak.",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Of rechts? Tik op het vak.",
+"2": "Of rechts? Tik op het vak.",
+"3": "Of rechts? Tik op het vak."
+}
+},
+{
+"id": "pb5559f92a",
+"s": "Of rechts?",
+"n": [
+1,
+2,
+3,
+4,
+5
+],
+"v": {
+"1": "Of rechts?",
+"2": "Of rechts?",
+"3": "Of rechts?",
+"4": "Of rechts?",
+"5": "Of rechts?"
+}
+},
+{
+"id": "p1f3b444e9",
+"s": "In welk vak ga jij staan? Links?",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "In welk vak ga jij staan? Links?",
+"2": "In welk vak ga jij staan? Links?",
+"3": "In welk vak ga jij staan? Links?"
+}
+},
+{
+"id": "p460bdb072",
+"s": "Is hij in?",
+"n": [
+1,
+2,
+3,
+4,
+5
+],
+"v": {
+"1": "Is hij in?",
+"2": "Is hij in?",
+"3": "Is hij in?",
+"4": "Is hij in?",
+"5": "Is hij in?"
+}
+},
+{
+"id": "p7aae70538",
+"s": "Of uit?",
+"n": [
+1,
+2,
+3,
+4,
+5
+],
+"v": {
+"1": "Of uit?",
+"2": "Of uit?",
+"3": "Of uit?",
+"4": "Of uit?",
+"5": "Of uit?"
+}
+},
+{
+"id": "p690a63971",
+"s": "Moeten Samm en Noor nu van vak wisselen? Ja?",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Moeten Samm en Noor nu van vak wisselen? Ja?",
+"2": "Moeten Samm en Noor nu van vak wisselen? Ja?",
+"3": "Moeten Samm en Noor nu van vak wisselen? Ja?"
+}
+},
+{
+"id": "p3b803d63b",
+"s": "Of nee?",
+"n": [
+1,
+2,
+3,
+4,
+5
+],
+"v": {
+"1": "Of nee?",
+"2": "Of nee?",
+"3": "Of nee?",
+"4": "Of nee?",
+"5": "Of nee?"
+}
+},
+{
+"id": "pb4f539086",
+"s": "Moeten Lisa en Mo nu van vak wisselen? Ja?",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Moeten Lisa en Mo nu van vak wisselen? Ja?",
+"2": "Moeten Lisa en Mo nu van vak wisselen? Ja?",
+"3": "Moeten Lisa en Mo nu van vak wisselen? Ja?"
+}
+},
+{
+"id": "p4a9152942",
+"s": "De shuttle landde aan jouw kant. Zonder scheidsrechter beslis jij. Is hij in?",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "De shuttle landde aan jouw kant. Zonder scheidsrechter beslis jij. Is hij in?",
+"2": "De shuttle landde aan jouw kant. Zonder scheidsrechter beslis jij. Is hij in?",
+"3": "De shuttle landde aan jouw kant. Zonder scheidsrechter beslis jij. Is hij in?"
+}
+},
+{
+"id": "pff88945c2",
+"s": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear,",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear,",
+"2": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear...",
+"3": "Hoe hoog komt de shuttle? Komt hij hoog? Dan sla je bovenhands, dus een clear,"
+}
+},
+{
+"id": "p97a6e3013",
+"s": "een drop of een smesh. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander?",
+"n": [
+1,
+2,
+3
+],
+"v": {
+"1": "een drop of een smesh. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander?",
+"2": "een drop of een smesh. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander?",
+"3": "een drop of een smesh. Komt hij laag? Dan sla je van onderaf, dus een lob of een netdrop. Komt hij vlak? Dan sla je een drive. En waar staat de ander?"
+}
+},
+{
+"id": "pfefe4382b",
+"s": "Geen pauze,",
+"n": [
+1,
+2,
+3,
+4,
+5
+],
+"v": {
+"1": "Geen pauze,",
+"2": "Geen pauze.",
+"3": "Geen pauze...",
+"4": "Geen pauze,",
+"5": "Geen pauze."
+}
+},
+{
+"id": "p07daa57c6",
+"s": "doorspelen?",
+"n": [
+1,
+2,
+3,
+4,
+5
+],
+"v": {
+"1": "doorspelen?",
+"2": "Doorspelen?",
+"3": "doorspelen?",
+"4": "Doorspelen?",
+"5": "doorspelen?"
+}
+},
+{
+"id": "pd49a30092",
+"s": "Jij serveert.",
+"n": [
+1,
+2,
+3,
+4,
+5
+],
+"v": {
+"1": "Jij serveert.",
+"2": "Jij serveert.",
+"3": "Jij serveert.",
+"4": "Jij serveert.",
+"5": "Jij serveert."
+}
+},
+{
+"id": "p4880fc8dd",
+"s": "Noor kiest een kant van de baan.",
+"n": [
+1,
+2,
+3,
+4
+],
+"v": {
+"1": "Noor kiest een kant van de baan.",
+"2": "Noor kiest een kant van de baan.",
+"3": "Noor kiest een kant van de baan.",
+"4": "Noor kiest een kant van de baan."
 }
 }
 ]

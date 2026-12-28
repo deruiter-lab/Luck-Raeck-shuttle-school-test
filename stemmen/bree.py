@@ -1,7 +1,7 @@
 """Spreekt stemmen/bree.json in met Bree (Azure) voor Shuttle-school 2.0 en zet de opnames in bree/<id>-<n>.mp3.
 Knipt stilte weg, brengt alles op hetzelfde volume en laat Azure elke opname uitschrijven ter controle (bree/tekst.json).
 Raakt de app niet. Bestaande opnames blijven staan; tussendoor wordt steeds opgeslagen."""
-import json, os, subprocess, threading, time, urllib.error, urllib.request
+import json, os, re, subprocess, threading, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from xml.sax.saxutils import escape
 
@@ -86,13 +86,18 @@ def netjes(mp3):
     return a
 
 
+def met_rust(t):
+    """Tekst voor SSML; alleen <break time=".."/> blijft staan."""
+    return re.sub(r'&lt;break time="(\w+)"/&gt;', r'<break time="\1"/>', escape(t))
+
+
 def neem(o, i):
     naam = f"{o['id']}-{i}"
     pad = f'{UIT}/{naam}.mp3'
     try:
         if not os.path.exists(pad):
             ssml = ("<speak version='1.0' xmlns='http://www.w3.org/2001/10/synthesis' xml:lang='nl-NL'>"
-                    f"<voice name='{STEM}'><lang xml:lang='nl-NL'>{escape(o.get('v', {}).get(str(i), o['s']))}</lang></voice></speak>")
+                    f"<voice name='{STEM}'><lang xml:lang='nl-NL'>{met_rust(o.get('v', {}).get(str(i), o['s']))}</lang></voice></speak>")
             ruw = haal(tts, TTS, ssml.encode(), {'Content-Type': 'application/ssml+xml; charset=utf-8',
                                                  'X-Microsoft-OutputFormat': 'audio-24khz-96kbitrate-mono-mp3'})
             if not ruw:
