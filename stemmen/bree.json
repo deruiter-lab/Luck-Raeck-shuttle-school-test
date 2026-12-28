@@ -3105,7 +3105,11 @@
 101,
 102,
 103,
-104
+104,
+211,
+212,
+213,
+214
 ],
 "v": {
 "80": "Hoe vaak mag één speler de shuttle raken? En waar moet de shuttle landen???",
@@ -3114,7 +3118,11 @@
 "101": "Hoe vaak mag één speler de shuttle raken? En waar moet de shuttle landen?",
 "102": "Hoe vaak mag één speler de shuttle raken? En waar moet de shuttle landen?",
 "103": "Hoe vaak mag één speler de shuttle raken? En waar moet de shuttle landen???",
-"104": "Hoe vaak mag één speler de shuttle raken? En waar moet de shuttle landen?!"
+"104": "Hoe vaak mag één speler de shuttle raken? En waar moet de shuttle landen?!",
+"211": "Hoe vaak mag één speler de shuttle raaken?<break time=\"500ms\"/> En waar moet de shuttle landen?",
+"212": "Hoe vaak mag één speler de shuttle raken?<break time=\"500ms\"/> En waar moet de shuttle landen?",
+"213": "Hoe vaak mag één speler de shuttle raa-ken?<break time=\"500ms\"/> En waar moet de shuttle landen?",
+"214": "Hoe vaak mag één speler de shuttle raaken?<break time=\"500ms\"/> En waar moet de shuttle landen?"
 }
 },
 {
@@ -3422,13 +3430,25 @@
 101,
 102,
 103,
-104
+104,
+211,
+212,
+213,
+214,
+215,
+216
 ],
 "v": {
 "101": "Verlies je? Geef de ander dan toch een boks of een high-five. Win je? Dan lach je de ander natuurlijk niet uit.",
 "102": "Verlies je? Geef de ander dan toch een boks of een high-five. Win je? Dan lach je de ander natuurlijk niet uit.",
 "103": "Verlies je? Geef de ander dan toch een boks of een high-five. Win je? Dan lach je de ander natuurlijk niet uit.",
-"104": "Verlies je? Geef de ander dan toch een boks of een high-five. Win je? Dan lach je de ander natuurlijk niet uit."
+"104": "Verlies je? Geef de ander dan toch een boks of een high-five. Win je? Dan lach je de ander natuurlijk niet uit.",
+"211": "Verlies je?<break time=\"500ms\"/> Geef de ander dan toch een boks of een high-five.<break time=\"500ms\"/> Win je?<break time=\"500ms\"/> Dan lach je de ander natuurlijk niet uit.",
+"212": "Verlies je??<break time=\"500ms\"/> Geef de ander dan toch een boks of een high-five.<break time=\"500ms\"/> Win je??<break time=\"500ms\"/> Dan lach je de ander natuurlijk niet uit.",
+"213": "Verlies je? Geef de ander dan toch een boks of een high-five. Win je? Dan lach je de ander natuurlijk niet uit.",
+"214": "Verlies jij?<break time=\"500ms\"/> Geef de ander dan toch een boks of een high-five.<break time=\"500ms\"/> Win jij?<break time=\"500ms\"/> Dan lach je de ander natuurlijk niet uit.",
+"215": "Verlies je?<break time=\"500ms\"/> Geef de ander dan toch een boks of een high-five.<break time=\"500ms\"/> \"Win\" je?<break time=\"500ms\"/> Dan lach je de ander natuurlijk niet uit.",
+"216": "Verlies je?<break time=\"500ms\"/> Geef de ander dan toch een boks of een high-five.<break time=\"500ms\"/> Winn je?<break time=\"500ms\"/> Dan lach je de ander natuurlijk niet uit."
 }
 },
 {
@@ -11376,12 +11396,18 @@
 4,
 201,
 202,
-203
+203,
+211,
+212,
+213
 ],
 "v": {
 "201": "Zij,<break time=\"600ms\"/> oranje, hebben één punt.",
 "202": "Zij... oranje, hebben één punt.",
-"203": "Zij, oranje, hebben één punt."
+"203": "Zij, oranje, hebben één punt.",
+"211": "Zij,<break time=\"500ms\"/> oranje, hebben één punt.",
+"212": "Zij,<break time=\"500ms\"/> oranje, hebben één punt.",
+"213": "Zij!<break time=\"500ms\"/> oranje, hebben één punt."
 }
 },
 {
@@ -11445,12 +11471,18 @@
 4,
 201,
 202,
-203
+203,
+211,
+212,
+213
 ],
 "v": {
 "201": "Zij,<break time=\"600ms\"/> oranje, hebben drie punten.",
 "202": "Zij... oranje, hebben drie punten.",
-"203": "Zij, oranje, hebben drie punten."
+"203": "Zij, oranje, hebben drie punten.",
+"211": "Zij,<break time=\"500ms\"/> oranje, hebben drie punten.",
+"212": "Zij,<break time=\"500ms\"/> oranje, hebben drie punten.",
+"213": "Zij!<break time=\"500ms\"/> oranje, hebben drie punten."
 }
 },
 {
@@ -11571,12 +11603,18 @@
 1,
 201,
 202,
-203
+203,
+211,
+212,
+213
 ],
 "v": {
 "201": "Zij,<break time=\"600ms\"/> oranje, hebben zeven punten.",
 "202": "Zij... oranje, hebben zeven punten.",
-"203": "Zij, oranje, hebben zeven punten."
+"203": "Zij, oranje, hebben zeven punten.",
+"211": "Zij,<break time=\"500ms\"/> oranje, hebben zeven punten.",
+"212": "Zij,<break time=\"500ms\"/> oranje, hebben zeven punten.",
+"213": "Zij!<break time=\"500ms\"/> oranje, hebben zeven punten."
 }
 },
 {
@@ -11604,12 +11642,18 @@
 4,
 201,
 202,
-203
+203,
+211,
+212,
+213
 ],
 "v": {
 "201": "Zij,<break time=\"600ms\"/> oranje, hebben acht punten.",
 "202": "Zij... oranje, hebben acht punten.",
-"203": "Zij, oranje, hebben acht punten."
+"203": "Zij, oranje, hebben acht punten.",
+"211": "Zij,<break time=\"500ms\"/> oranje, hebben acht punten.",
+"212": "Zij,<break time=\"500ms\"/> oranje, hebben acht punten.",
+"213": "Zij!<break time=\"500ms\"/> oranje, hebben acht punten."
 }
 },
 {
@@ -11667,12 +11711,18 @@
 1,
 201,
 202,
-203
+203,
+211,
+212,
+213
 ],
 "v": {
 "201": "Zij,<break time=\"600ms\"/> oranje, hebben tien punten.",
 "202": "Zij... oranje, hebben tien punten.",
-"203": "Zij, oranje, hebben tien punten."
+"203": "Zij, oranje, hebben tien punten.",
+"211": "Zij,<break time=\"500ms\"/> oranje, hebben tien punten.",
+"212": "Zij,<break time=\"500ms\"/> oranje, hebben tien punten.",
+"213": "Zij!<break time=\"500ms\"/> oranje, hebben tien punten."
 }
 },
 {
@@ -11697,12 +11747,18 @@
 1,
 201,
 202,
-203
+203,
+211,
+212,
+213
 ],
 "v": {
 "201": "Zij,<break time=\"600ms\"/> oranje, hebben elf punten.",
 "202": "Zij... oranje, hebben elf punten.",
-"203": "Zij, oranje, hebben elf punten."
+"203": "Zij, oranje, hebben elf punten.",
+"211": "Zij,<break time=\"500ms\"/> oranje, hebben elf punten.",
+"212": "Zij,<break time=\"500ms\"/> oranje, hebben elf punten.",
+"213": "Zij!<break time=\"500ms\"/> oranje, hebben elf punten."
 }
 },
 {
@@ -15860,7 +15916,11 @@
 82,
 101,
 102,
-103
+103,
+211,
+212,
+213,
+214
 ],
 "v": {
 "80": "Is achttien even of oneven???",
@@ -15868,7 +15928,11 @@
 "82": "Is achttien even of oneven???",
 "101": "Is achttien \"even\" of oneven?",
 "102": "Is achttien EVEN of oneven?",
-"103": "Is achttien \"even\" of oneven???"
+"103": "Is achttien \"even\" of oneven???",
+"211": "Is achttien \"even\" of oneven?",
+"212": "Is achttien \"even\" of oneven?",
+"213": "Is achttien \"even\" of oneven?",
+"214": "Is achttien \"even\" of oneven? "
 }
 },
 {
@@ -16182,8 +16246,18 @@
 1,
 2,
 3,
-4
-]
+4,
+211,
+212,
+213,
+214
+],
+"v": {
+"211": "Zesentwintig is \"even\".",
+"212": "Zesentwintig is \"even\".",
+"213": "Zesentwintig is \"even\".",
+"214": "Zesentwintig is \"even\"."
+}
 },
 {
 "id": "ba504eeb5b",
@@ -16419,12 +16493,20 @@
 4,
 101,
 102,
-103
+103,
+211,
+212,
+213,
+214
 ],
 "v": {
 "101": "Kijk naar het laatste cijfer. Dat is 'n vier. Dat is \"even\".",
 "102": "Kijk naar het laatste cijfer. Dat is un vier. Dat is EVEN.",
-"103": "Kijk naar het laatste cijfer. Dat is n vier. Dat is \"even\"."
+"103": "Kijk naar het laatste cijfer. Dat is n vier. Dat is \"even\".",
+"211": "Kijk naar het laatste cijfer. Dat is een vier. Dat is \"even\".",
+"212": "Kijk naar het laatste cijfer. Dat is een vier. Dat is \"even\".",
+"213": "Kijk naar het laatste cijfer. Dat is een vier. Dat is \"even\".",
+"214": "Kijk naar het laatste cijfer. Dat is een vier. Dat is \"even\"."
 }
 },
 {
@@ -16449,12 +16531,20 @@
 1,
 101,
 102,
-103
+103,
+211,
+212,
+213,
+214
 ],
 "v": {
 "101": "Kijk naar het laatste cijfer. Dat is 'n zes. Dat is \"even\".",
 "102": "Kijk naar het laatste cijfer. Dat is un zes. Dat is EVEN.",
-"103": "Kijk naar het laatste cijfer. Dat is n zes. Dat is \"even\"."
+"103": "Kijk naar het laatste cijfer. Dat is n zes. Dat is \"even\".",
+"211": "Kijk naar het laatste cijfer. Dat is een zes. Dat is \"even\".",
+"212": "Kijk naar het laatste cijfer. Dat is een zes. Dat is \"even\".",
+"213": "Kijk naar het laatste cijfer. Dat is een zes. Dat is \"even\".",
+"214": "Kijk naar het laatste cijfer. Dat is een zes. Dat is \"even\"."
 }
 },
 {
@@ -18861,7 +18951,12 @@
 202,
 203,
 204,
-205
+205,
+211,
+212,
+213,
+214,
+215
 ],
 "v": {
 "101": "Mo stopt halverwege de service en slaat dan pas.",
@@ -18872,7 +18967,12 @@
 "202": "Mo stopt halverwege de service en slaat dán pas.",
 "203": "Mo stopt halverwege de service en slaat \"dan\" pas.",
 "204": "Mo stopt halverwege de service en slaat \"dan\" pas. ",
-"205": "Mo stopt halverwege de service en slaat \"dan\" pas!"
+"205": "Mo stopt halverwege de service en slaat \"dan\" pas!",
+"211": "Mo stopt halverwege de service en slaat \"dan\" pas.",
+"212": "Mo stopt halverwege de service en slaat \"dan\" pas.",
+"213": "Mo stopt halverwege de service en slaat \"dan\" pas.",
+"214": "Mo stopt halverwege de service en slaat \"dan\" pas.",
+"215": "Mo stopt halverwege de service en slaat \"dan\" pas."
 }
 },
 {
