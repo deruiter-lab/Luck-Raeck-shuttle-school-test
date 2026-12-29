@@ -86,15 +86,17 @@ function snij(bestand, goed, mis) { const url = URL.createObjectURL(bestand), im
 const BOOG = 'M60 870 Q150 520 455 465';
 /* achtergrond: baan in lichte lijnen en de shuttle die heen en weer vliegt */
 export const ACHTER = `<svg id="opbg" viewBox="0 0 400 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g transform="translate(259 233) rotate(28) scale(1.2)" opacity=".12"><g fill="none" stroke="#fff" stroke-width="4"><rect x="0" y="0" width="305" height="670"/><path d="M23 0V670M282 0V670M0 38H305M0 632H305M0 236.0H305M0 434.0H305M152.5 0V236.0M152.5 434.0V670"/><path d="M-30 335.0H335" stroke-width="7" stroke-dasharray="3 5"/></g></g><path d="${BOOG}" fill="none" stroke="#ffb06a" stroke-width="3" stroke-dasharray="9 11" stroke-linecap="round" opacity=".55"/><g class="sp-fly"><animateMotion dur="5.2s" repeatCount="indefinite" rotate="auto" calcMode="spline" keyTimes="0;.5;1" keyPoints="0;.5;1" keySplines=".3 .15 .6 .9;.3 .15 .6 .9" path="${BOOG} Q150 520 60 870"/><g transform="rotate(-90) scale(1.9) translate(-16 -22.5)">${SHUTTLE.replace(/#2b3bd8/g, '#1d1d55')}</g></g></svg>`;
-export const VERSIE = '2.0 test 6';
+export const VERSIE = '2.0 test 7';
 export const WELKOM = ['Welkom bij Luck Raeck’s Shuttle-school!', 'Met Shuttle-school maak je spelenderwijs en stapje voor stapje kennis met de badmintonsport.', 'Maak elke toets foutloos, dan gaat de volgende stap open.', 'En met elk goed antwoord spaar je shuttles.'];
+/* Lucy stelt zich voor op het startscherm; één opname */
+export const HOI = ['Hoi!', 'Ik ben Lucy, en ik help je namens Luck Raeck.', 'In deze app ben ik er altijd voor je.', 'Samen leren we alle regels van badminton, stapje voor stapje.'];
 export const NAAM_EERST = 'Vul eerst je voornaam in.';
 
-/* doe = { S, geluid(aan), lees(zinnen), begin(naam, plaatje), bewaar() } */
+/* doe = { S, nieuw, geluid(aan), lees(zinnen), hoi(zinnen, zelf, klinkt), begin(naam, plaatje), bewaar() }; nieuw = Lucy kent dit kind nog niet */
 export function opening(pan, doe) {
   const S = doe.S, nu = S.current && S.current !== 'Speler' ? S.current : '';
   pan.innerHTML = `<div class="splash2">
-    <div class="sp-top"><img class="sp-lock" src="logo-opening.png" width="760" height="336" alt="Luck Raeck, badmintonvereniging Montfoort"><div class="slot sp-mascot"></div></div>
+    <div class="sp-top"><img class="sp-lock" src="logo-opening.png" width="760" height="336" alt="Luck Raeck, badmintonvereniging Montfoort"><div class="slot sp-mascot" id="spluc"></div><button type="button" class="sphoi${doe.nieuw ? ' roep' : ''}" id="sphoi" aria-label="Lucy stelt zich voor">${LUID}<b>${doe.nieuw ? 'Tik op mij!' : 'Hoi!'}</b></button></div>
     <div class="sp-title"><svg id="sptitle" viewBox="0 0 900 120" role="img" aria-label="Luck Raeck’s Shuttle-school"><text x="0" y="96" font-family="Fredoka,'Trebuchet MS',sans-serif" font-weight="700" font-size="100" fill="#ff9a3d">Luck Raeck’s Shuttle-school</text></svg><p class="sp-tg">Word de baas over de spelregels!</p></div>
     <p class="sp-catch"><span>Met Shuttle-school maak je</span><strong>spelenderwijs en stapje voor stapje</strong><span>kennis met de badmintonsport!</span></p>
     <form class="spname" id="spform"><label for="nm">Hoe heet je?</label>
@@ -117,6 +119,10 @@ export function opening(pan, doe) {
   for (const id of ['splib', 'spcam']) $(id).onchange = e => { const f = e.target.files && e.target.files[0]; if (!f) return; pm.textContent = 'Foto wordt klaargezet…'; snij(f, d => { keus = { photo: d }; teken(); klap(false); }, () => { pm.textContent = 'Deze foto lukt niet. Probeer een andere foto.'; }); };
   $('spsnd').onclick = () => { const v = !S.auto; doe.geluid(v); $('spsnd').classList.toggle('on', v); $('spsnd').setAttribute('aria-checked', v); };
   $('nosplash').onchange = e => { S.nosplash = e.target.checked; doe.bewaar(); }; $('splay').onclick = () => doe.lees(WELKOM);
+  /* Lucy stelt zich voor. Vanzelf als het toestel geluid toelaat, anders bij de eerste tik; de ballon vraagt daar om */
+  const ballon = $('sphoi'), hoi = zelf => doe.hoi(HOI, zelf, () => { ballon.classList.remove('roep'); ballon.querySelector('b').textContent = 'Hoi! Ik ben Lucy.'; });
+  ballon.onclick = $('spluc').onclick = () => hoi(false);
+  if (doe.nieuw && S.auto !== false) { hoi(true); const eerste = e => { if (!pan.contains(ballon)) return pan.removeEventListener('click', eerste); if (!ballon.classList.contains('roep')) return pan.removeEventListener('click', eerste); if (e.target.closest('#ja,#splay,#spsnd,#sphoi,#spluc,label.pil')) return; pan.removeEventListener('click', eerste); hoi(false); }; pan.addEventListener('click', eerste); }
   const ga = () => { const n = nm.value.trim().replace(/\s+/g, ' '), f = $('spform'); if (!n) { let w = $('spwarn'); if (!w) { w = document.createElement('p'); w.id = 'spwarn'; w.className = 'spwarn'; w.setAttribute('role', 'alert'); f.append(w); } w.textContent = NAAM_EERST; f.classList.remove('shake'); void f.offsetWidth; f.classList.add('shake'); nm.focus(); doe.naam(); return; } doe.begin(vindNaam(S, n) || n, keus); };
   $('ja').onclick = ga; $('spform').onsubmit = e => { e.preventDefault(); nm.blur(); ga(); };
 }

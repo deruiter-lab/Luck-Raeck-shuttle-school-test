@@ -6,6 +6,14 @@
 .splash2 p{margin:0}
 .sp-top{--mw:clamp(118px,35vw,158px);display:flex;justify-content:space-between;align-items:flex-start;gap:8px;width:100%;flex:none;height:calc(var(--mw)*1.47)}
 .sp-lock{display:block;flex:1 1 0;min-width:0;max-width:205px;height:auto;margin-top:clamp(6px,2vh,17px)}
+/* ballon van Lucy: vraagt om een tik, dan stelt ze zich voor */
+.sp-top{position:relative}.slot.sp-mascot{cursor:pointer}
+.sphoi{position:absolute;left:0;bottom:0;z-index:5;max-width:calc(100% - var(--mw)*1.12);min-height:46px;display:flex;align-items:center;gap:8px;padding:8px 14px 8px 9px;border-radius:20px;background:#fff;color:#1d1d55;font:600 clamp(14.5px,4.1vw,17px)/1.25 var(--display);text-align:left;box-shadow:0 10px 22px -8px rgba(0,0,30,.6)}
+.sphoi::after{content:"";position:absolute;right:-10px;top:50%;margin-top:-9px;border:9px solid transparent;border-right-width:0;border-left:12px solid #fff}
+.sphoi b{font-weight:700}
+.sphoi svg{flex:none;width:30px;height:30px;padding:6px;border-radius:50%;background:#f07f1a;color:#fff}
+.sphoi.roep{animation:roep 1.5s ease-in-out infinite}.sphoi.roep svg{animation:roepring 1.5s ease-out infinite}.sphoi.roep b{font-size:1.15em}
+@keyframes roep{0%,55%,100%{transform:none}15%{transform:translateX(9px) scale(1.05)}30%{transform:none}42%{transform:translateX(6px) scale(1.03)}}@keyframes roepring{0%{box-shadow:0 0 0 0 rgba(240,127,26,.75)}100%{box-shadow:0 0 0 15px rgba(240,127,26,0)}}
 /* Lucky zweeft groot rechtsboven, met schaduw */
 .slot.sp-mascot{flex:none;width:calc(var(--mw)*1.44);height:calc(var(--mw)*1.56);margin:calc(var(--mw)*.02) -16px 0 calc(var(--mw)*-.42)}
 #app[data-scherm=start] #lucky{filter:drop-shadow(0 14px 9px rgba(5,8,50,.5)) drop-shadow(0 4px 3px rgba(5,8,50,.3))}
@@ -45,4 +53,5 @@
 .sw{position:relative;width:28px;height:16px;border-radius:999px;background:rgba(255,255,255,.3);transition:background .15s}.sw::after{content:'';position:absolute;left:2px;top:2px;width:12px;height:12px;border-radius:50%;background:#fff;transition:transform .15s}.spsnd svg{width:15px;height:15px}.spsnd.on .sw{background:#ff9a3d}.spsnd.on .sw::after{transform:translateX(12px)}.spsnd:not(.on) svg{opacity:.6}
 .splash2 .copy{font-size:11px;letter-spacing:1px;color:#aab4e8}
 @media (max-height:700px){.sp-top{--mw:clamp(96px,27vw,120px)}.spname{padding:12px 14px 14px}.sp-in input{height:46px;padding-inline:52px}.spav{--a:60px}.start{padding-block:10px}}
-@media (prefers-reduced-motion:reduce){.sp-fly{display:none}}
+@media (prefers-reduced-motion:reduce){.sphoi.roep,.sphoi.roep svg{animation:none}.sp-fly{display:none}}
+@media (max-height:700px){.sphoi{bottom:-11px;min-height:40px;padding:5px 12px 5px 6px}.sphoi svg{width:28px;height:28px}}
