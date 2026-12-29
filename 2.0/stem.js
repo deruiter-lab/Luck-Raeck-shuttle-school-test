@@ -3642,5 +3642,6 @@ export const STEM = {
 "Kijk goed waar de voet van Oranje staat. Gelden die regels ook voor de ontvanger?": ["hint2","d88728f399",[2.58]],
 "Kijk goed naar het racket van Blauw. Hoe moet je bij de service bewegen?": ["hint2","faacb3b753",[2.08]],
 "De shuttle komt hoog bij jou en je staat goed. Wat kies je?": ["hint2","241f538010",[2.74]],
-"Moet je nu verdedigen, of kun je juist aanvallen?": ["hint2","af511365fb"]
+"Moet je nu verdedigen, of kun je juist aanvallen?": ["hint2","af511365fb"],
+"Met de knop Beeld zie je opnieuw wat er op de baan gebeurt.": ["rond","95c077a2d0"]
 };
