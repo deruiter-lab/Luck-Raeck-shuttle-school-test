@@ -22,9 +22,11 @@ def neem(x):
 werk=[(f"{o['id']}-{i}{k}",t) for o in json.load(open('promo/stem.json')) for i,t in enumerate(o['v'],1) for k in 'abc']
 with ThreadPoolExecutor(3) as p: list(p.map(neem,werk))
 from faster_whisper import WhisperModel
+import subprocess, numpy as np
+lees=lambda f: np.frombuffer(subprocess.run(['ffmpeg','-loglevel','error','-i',f,'-ac','1','-ar','16000','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32)
 m=WhisperModel('small',compute_type='int8'); uit={}
 for f in sorted(os.listdir('promo/stem')):
     if f.endswith('.mp3'):
-        seg,_=m.transcribe('promo/stem/'+f,language='nl',word_timestamps=True); w=[[q.word.strip(),round(q.start,2),round(q.end,2)] for s in seg for q in s.words]
+        seg,_=m.transcribe(lees('promo/stem/'+f),language='nl',word_timestamps=True); w=[[q.word.strip(),round(q.start,2),round(q.end,2)] for s in seg for q in s.words]
         uit[f[:-4]]={'t':' '.join(q[0] for q in w),'w':w}
 json.dump(uit,open('promo/stem/tekst.json','w'),ensure_ascii=False,indent=0)
