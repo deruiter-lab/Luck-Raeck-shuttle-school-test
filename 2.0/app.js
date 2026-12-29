@@ -166,14 +166,14 @@ function tip(k, na) {
   const p = P(); if (rond || !(p.tips || {})[k]) return false; speelt = false; zwijg();
   lucyLegtUit(MOMENT[k], hoe => { delete p.tips[k]; bewaar(); na(hoe); }); return true;
 }
-/* op het hoofdscherm: eerst de oranje knop, na de eerste les de shuttles en de lessen, en de eindtoets zodra die open is */
+/* op het hoofdscherm: eerst de lessen en de oranje knop, na de eerste les de shuttles, en de eindtoets zodra die open is */
 function menuTip() {
   const terug = () => { lucky.zet('juf'); plaatsLucky(false); menuTip(); }, eerste = LESSEN.some(klaarMet);
-  if (!eerste && tip('nu', hoe => { if (hoe === 'doe' && $('nu')) $('nu').click(); else terug(); })) return;
+  if (!eerste && tip('nu', terug)) return;
   if (eerste && tip('na', terug)) return; if (LESSEN.every(klaarMet) && !P().passed[nv]) tip('eind', terug);
 }
 function lucyLegtUit(L, na) {
-  rond = {}; const t = { weg, app, IC, naam: S.current || '', vol: () => vanzelfNa(S).vol, lees, zwijg, klank, opnames, aan: () => stem.aan, lucky, plaatsLucky, rustig, klaar: hoe => { rond = null; na(hoe); } }; rond = rondleiding(t, L);
+  rond = {}; const t = { weg, app, IC, naam: S.current || '', vol: () => vanzelfNa(S).vol, lees, zwijg, klank, opnames, aan: () => stem.aan, lucky, plaatsLucky, rustig, klaar: hoe => { rond = null; pan.inert = true; setTimeout(() => { pan.inert = false; }, 500); na(hoe); } }; rond = rondleiding(t, L);
 }
 /* bovenkant van het hoofdscherm: wie er speelt, en de tabs Lessen en Spellen. De actieve tab heeft dezelfde kleur als het blad eronder (.tabblad) */
 const kopTabs = nu => `<div class="top"><span class="mijn">${plaatjeVan(S.current, P())}</span><h2>Hoi ${esc(S.current)}!</h2><span class="saldo" aria-label="${P().shuttles} shuttles">${IC.sh}${P().shuttles}</span><button class="knopje" id="inst" aria-label="Instellingen">${IC.tand}</button></div>

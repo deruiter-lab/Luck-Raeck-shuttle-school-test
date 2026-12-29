@@ -13,10 +13,10 @@ export const STAPPEN = [
   { lucky: 'feest', eind: 1, zin: ['Dat was het!', 'Ben je er klaar voor? Dan gaan we beginnen!'] }
 ];
 export const BEGIN = [{ vol: 1, keuze: 1, lucky: 'groet', zin: ['Zal ik je uitleggen hoe alles werkt?'] }];
-/* zelf = wie op de aangewezen knop tikt, gebruikt hem meteen; anders blijft het kind op het hoofdscherm. vlot = meteen door naar de volgende stap zodra de zin is gezegd */
+/* de uitleg opent nooit zelf iets: ook een tik op de aangewezen knop gaat alleen verder in de uitleg (Jos, 29 dec). vlot = meteen door naar de volgende stap zodra de zin is gezegd */
 const rij = i => STAPPEN[2].rijen.find(r => r[0] === i)[1];
 export const MOMENT = {
-  nu: [STAPPEN[3], { ...STAPPEN[1], zelf: 1 }],
+  nu: [STAPPEN[3], STAPPEN[1]],
   les: [['kijk', '#weer'], ['hoor', '#hoor'], ['boven', '#hoog'], ['huis', '#stop']].map(([i, op]) => ({ op, lucky: 'wijsvertel', vlot: 1, zin: [rij(i)] })),
   hint: [{ op: '#hint', lucky: 'vertelhint', zin: [rij('lamp')] }],
   na: [STAPPEN[5]],
@@ -55,7 +55,7 @@ export function rondleiding(h, L = STAPPEN) {
     h.lucky.zet(s.lucky); plek(); if (!h.rustig) blok.querySelector('.wolk').animate([{ transform: 'translateY(14px) scale(.96)' }, { transform: 'none' }], { duration: 240, easing: 'ease-out' });
     const q = i => blok.querySelector(i), knop = q('#rl-ja'), naar = n => { h.klank(); k = n; toon(true); };
     const verder = () => { if (s.keuze) stop('ja'); else if (!laatste) { k++; toon(true); } else stop('eind'); };
-    licht.onclick = s.vol ? null : () => { h.klank(); s.zelf ? stop('doe') : verder(); }; if (q('#rl-nee')) q('#rl-nee').onclick = () => { h.klank(); stop('nee'); };
+    licht.onclick = s.vol ? null : () => { h.klank(); verder(); }; if (q('#rl-nee')) q('#rl-nee').onclick = () => { h.klank(); stop('nee'); };
     knop.onclick = () => { h.klank(); verder(); }; if (q('#rl-terug')) q('#rl-terug').onclick = () => naar(k - 1); if (q('#rl-weer')) q('#rl-weer').onclick = () => naar(1); if (q('#rl-over')) q('#rl-over').onclick = () => { h.klank(); stop(); }; knop.focus({ preventScroll: true });
     /* voorlezen; wat (nog) geen opname heeft of niet mag klinken, krijgt leestijd. Daarna loopt de knop vol en gaat het vanzelf door, net als in de lessen */
     const E = [...blok.querySelectorAll('[data-r]')], K = q('[data-k]'), T = spraak(s), Z = s.rijen ? T.map((t, i) => [t, i ? E[i - 1] : K]) : [[T[0], [...(s.kop ? [K] : []), ...E].flatMap((e, i) => (e.textContent.match(/[^.!?]+[.!?]+/g) || ['']).map(() => e))]];
