@@ -6,14 +6,13 @@
 .splash2 p{margin:0}
 .sp-top{--mw:clamp(118px,35vw,158px);display:flex;justify-content:space-between;align-items:flex-start;gap:8px;width:100%;flex:none;height:calc(var(--mw)*1.47)}
 .sp-lock{display:block;flex:1 1 0;min-width:0;max-width:205px;height:auto;margin-top:clamp(6px,2vh,17px)}
-/* ballon van Lucy: vraagt om een tik, dan stelt ze zich voor */
+/* luidsprekerknop naast Lucy. Zolang ze nog niet gehoord is, klopt de knop en huppelt Lucy */
 .sp-top{position:relative}.slot.sp-mascot{cursor:pointer}
-.sphoi{position:absolute;left:0;bottom:0;z-index:5;max-width:calc(100% - var(--mw)*1.12);min-height:46px;display:flex;align-items:center;gap:8px;padding:8px 14px 8px 9px;border-radius:20px;background:#fff;color:#1d1d55;font:600 clamp(14.5px,4.1vw,17px)/1.25 var(--display);text-align:left;box-shadow:0 10px 22px -8px rgba(0,0,30,.6)}
-.sphoi::after{content:"";position:absolute;right:-10px;top:50%;margin-top:-9px;border:9px solid transparent;border-right-width:0;border-left:12px solid #fff}
-.sphoi b{font-weight:700}
-.sphoi svg{flex:none;width:30px;height:30px;padding:6px;border-radius:50%;background:#f07f1a;color:#fff}
-.sphoi.roep{animation:roep 1.5s ease-in-out infinite}.sphoi.roep svg{animation:roepring 1.5s ease-out infinite}.sphoi.roep b{font-size:1.15em}
-@keyframes roep{0%,55%,100%{transform:none}15%{transform:translateX(9px) scale(1.05)}30%{transform:none}42%{transform:translateX(6px) scale(1.03)}}@keyframes roepring{0%{box-shadow:0 0 0 0 rgba(240,127,26,.75)}100%{box-shadow:0 0 0 15px rgba(240,127,26,0)}}
+.sphoi{--k:clamp(44px,12.8vw,54px);position:absolute;right:calc(var(--mw)*.93);bottom:0;z-index:5;width:var(--k);height:var(--k);border-radius:50%;display:grid;place-items:center;background:#f07f1a;color:#fff;box-shadow:0 0 0 3px #fff,0 10px 18px -6px rgba(0,0,30,.65)}
+.sphoi svg{width:54%;height:54%}.sphoi::before,.sphoi::after{content:"";position:absolute;inset:-3px;border-radius:50%;border:3px solid #fff;opacity:0;pointer-events:none}
+.sphoi.roep{animation:klop 2.4s ease-in-out infinite}.sphoi.roep::before,.sphoi.roep::after{animation:golf 2.4s ease-out infinite}.sphoi.roep::after{animation-delay:.45s}
+#app.roept[data-scherm=start] #lucky{animation:huppel 2.4s ease-in-out infinite}
+@keyframes klop{0%,40%,100%{transform:none}10%{transform:scale(1.16)}20%{transform:none}30%{transform:scale(1.1)}}@keyframes golf{0%{transform:none;opacity:.9}55%,100%{transform:scale(1.95);opacity:0}}@keyframes huppel{0%,44%,100%{translate:0 0}11%{translate:0 -13px}22%{translate:0 0}33%{translate:0 -7px}}
 /* Lucky zweeft groot rechtsboven, met schaduw */
 .slot.sp-mascot{flex:none;width:calc(var(--mw)*1.44);height:calc(var(--mw)*1.56);margin:calc(var(--mw)*.02) -16px 0 calc(var(--mw)*-.42)}
 #app[data-scherm=start] #lucky{filter:drop-shadow(0 14px 9px rgba(5,8,50,.5)) drop-shadow(0 4px 3px rgba(5,8,50,.3))}
@@ -46,12 +45,13 @@
 .spbot{display:flex;flex-direction:column;align-items:center;gap:8px;width:100%}
 .start{display:grid;grid-template-columns:1fr auto;align-items:center;width:min(100%,360px);padding:14px 20px;border-radius:24px;background:#f07f1a;color:#fff;font:700 26px/1.5 var(--display);text-align:left;box-shadow:0 14px 30px -12px rgba(240,127,26,.85),inset 0 1px 0 rgba(255,255,255,.35);animation:puls 2.2s ease-in-out infinite}.start svg{width:30px;height:30px}
 @keyframes puls{50%{transform:scale(1.03)}}
-.sprow{display:flex;justify-content:center;gap:8px}
+/* even breed als de knop Start */
+.sprow{display:flex;gap:8px;width:min(100%,360px)}.sprow .pil{justify-content:space-between;padding-inline:11px;font-size:clamp(12.5px,3.45vw,13.5px);line-height:1.2;text-align:left}#spniet{flex:1}.sprow .sw{flex:none}#spsnd svg{display:none}@media (max-width:350px){#spniet{white-space:normal}}
 .pil{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 12px;font-size:14px;white-space:nowrap;color:#e6eaff;min-height:36px;cursor:pointer;position:relative}button.pil{font-weight:700}
 .pil::after{content:"";position:absolute;inset:-5px 0}
 .pil svg{width:18px;height:18px}.pil input{accent-color:#ff9a3d;margin:3px 4px}
 .sw{position:relative;width:28px;height:16px;border-radius:999px;background:rgba(255,255,255,.3);transition:background .15s}.sw::after{content:'';position:absolute;left:2px;top:2px;width:12px;height:12px;border-radius:50%;background:#fff;transition:transform .15s}.spsnd svg{width:15px;height:15px}.spsnd.on .sw{background:#ff9a3d}.spsnd.on .sw::after{transform:translateX(12px)}.spsnd:not(.on) svg{opacity:.6}
 .splash2 .copy{font-size:11px;letter-spacing:1px;color:#aab4e8}
 @media (max-height:700px){.sp-top{--mw:clamp(96px,27vw,120px)}.spname{padding:12px 14px 14px}.sp-in input{height:46px;padding-inline:52px}.spav{--a:60px}.start{padding-block:10px}}
-@media (prefers-reduced-motion:reduce){.sphoi.roep,.sphoi.roep svg{animation:none}.sp-fly{display:none}}
-@media (max-height:700px){.sphoi{bottom:-11px;min-height:40px;padding:5px 12px 5px 6px}.sphoi svg{width:28px;height:28px}}
+@media (prefers-reduced-motion:reduce){.sphoi.roep,.sphoi.roep::after,#app.roept[data-scherm=start] #lucky{animation:none}.sphoi.roep::before{animation:none;opacity:.6;transform:scale(1.2)}.sp-fly{display:none}}
+@media (max-height:700px){.sphoi{--k:40px;bottom:-9px;right:calc(var(--mw)*.97)}}
