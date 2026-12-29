@@ -1,4 +1,4 @@
-/* Introductie per niveau: al = wat je al kunt, nu = wat je hier leert, straks = wat er hierna komt. Elke zin wordt apart voorgelezen. */
+/* Introductie per niveau: nu = wat je hier leert. Elke zin wordt apart voorgelezen. al (wat je al kunt) en straks (wat er hierna komt) staan niet meer op het scherm: Jos wilde minder uitleg vooraf */
 export const INTRO = {
   1: { zin: 'Welkom bij niveau 1! Hier leer je de basis van badminton.', nu: ['Hoe je een punt wint, en ook dat je tijdens een wedstrijd tot 21 telt.', 'Wanneer de shuttle in of uit is.', 'Racket vasthouden, en onderhands en bovenhands slaan.', 'Wat fout is, en wanneer je opnieuw speelt.'], straks: 'In elk niveau komen dezelfde onderwerpen terug. Je leert er steeds iets meer over.' },
   2: { zin: 'In niveau 2 leer je hoe je echt samen een rally speelt.', al: 'Je weet al wat in, uit en fout is, en hoe je telt.', nu: ['Hoe je slim speelt, door naar de lege plek te slaan.', 'Welke lijnen tellen bij enkelspel en bij dubbelspel.', 'Waar je staat bij de service.', 'Twee nieuwe slagen: de lob en de drop.'], straks: 'In niveau 3 leer je uit welk vak je serveert, en hoe je de stand zegt.' },

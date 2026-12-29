@@ -71,6 +71,7 @@ export function maakSpelen(h) {
     <div class="tegels spt">${VOLGORDE.map(id => { const t = TRAININGEN[id], o = open(id); return `<button class="tegel ${o ? '' : 'dicht'}" data-id="${id}" aria-label="${t.kort}${o ? `, ${st(id)} van 3 sterren` : `, open vanaf niveau ${t.nv}`}"><img src="${plaatje(t.foto) || ''}" alt=""><span>${t.kort}</span>${o ? `<u class="st">${[1, 2, 3].map(i => `<i class="${i <= st(id) ? 'aan' : ''}">${IC.ster}</i>`).join('')}</u>` : `<small>Vanaf niveau ${t.nv}</small><em>${IC.slot}</em>`}</button>`; }).join('')}</div></div>`;
     h.tabsKlaar(); h.plaatsLucky(false); $('duel').onclick = () => { h.klank(); mo ? wedstrijd.keuze() : h.meld('De wedstrijd gaat open als je bij niveau 3 bent.'); };
     pan.querySelectorAll('.tegel').forEach(k => k.onclick = () => { h.klank(); const id = k.dataset.id; open(id) ? training.start(id) : h.meld(`Deze training gaat open als je bij niveau ${TRAININGEN[id].nv} bent.`); });
+    h.tip('spelen', () => { h.lucky().zet('sport'); h.plaatsLucky(false); });
   }
   X.open = open;
   return { overzicht, training: training.start, wedstrijd, get bezig() { return bezig; }, get mikt() { return !!mikL; }, stop() { h.stopVraag(`${wedstrijd.speelt() ? 'Dan telt deze wedstrijd niet mee.' : 'Dan begint deze training de volgende keer opnieuw.'} Je shuttles houd je.`, overzicht); }, eind, plaatsMik, X, RACKET };
