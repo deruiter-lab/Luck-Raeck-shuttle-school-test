@@ -86,7 +86,7 @@ function snij(bestand, goed, mis) { const url = URL.createObjectURL(bestand), im
 const BOOG = 'M60 870 Q150 520 455 465';
 /* achtergrond: baan in lichte lijnen en de shuttle die heen en weer vliegt */
 export const ACHTER = `<svg id="opbg" viewBox="0 0 400 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g transform="translate(259 233) rotate(28) scale(1.2)" opacity=".12"><g fill="none" stroke="#fff" stroke-width="4"><rect x="0" y="0" width="305" height="670"/><path d="M23 0V670M282 0V670M0 38H305M0 632H305M0 236.0H305M0 434.0H305M152.5 0V236.0M152.5 434.0V670"/><path d="M-30 335.0H335" stroke-width="7" stroke-dasharray="3 5"/></g></g><path d="${BOOG}" fill="none" stroke="#ffb06a" stroke-width="3" stroke-dasharray="9 11" stroke-linecap="round" opacity=".55"/><g class="sp-fly"><animateMotion dur="5.2s" repeatCount="indefinite" rotate="auto" calcMode="spline" keyTimes="0;.5;1" keyPoints="0;.5;1" keySplines=".3 .15 .6 .9;.3 .15 .6 .9" path="${BOOG} Q150 520 60 870"/><g transform="rotate(-90) scale(1.9) translate(-16 -22.5)">${SHUTTLE.replace(/#2b3bd8/g, '#1d1d55')}</g></g></svg>`;
-export const VERSIE = '2.0 test 2';
+export const VERSIE = '2.0 test 3';
 export const WELKOM = ['Welkom bij Luck Raeck’s Shuttle-school!', 'Met Shuttle-school maak je spelenderwijs en stapje voor stapje kennis met de badmintonsport.', 'Maak elke toets foutloos, dan gaat de volgende stap open.', 'En met elk goed antwoord spaar je shuttles.'];
 export const NAAM_EERST = 'Vul eerst je voornaam in.';
 

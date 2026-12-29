@@ -10,6 +10,7 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
+| 2.0 test 3 | 29 dec 2026 | ✓ |  | Uitleg van Lucy: ze zwaait twee seconden en praat daarna met handgebaren |
 | 2.0 test 2 | 29 dec 2026 | ✓ |  | Lucy zegt in de uitleg nu ook de zin over de knop Beeld hardop |
 | 2.0 test 1 | 29 dec 2026 | ✓ |  | Eerste versie van 2.0 op de testserver, in de map `2.0/` naast 1.034. Op het beginscherm te zetten, werkt zonder internet, diploma bewaren en printen |
 | 1.034 | 4 dec 2026 | ✓ |  | Animaties met Pixar-principes: ogen volgen de shuttle en knipperen, diepere aanloop en uitrekken in de sprong, doorzwaai die doorveert, veeg achter een snelle slag, mond open bij een harde slag, schaduw van de shuttle, schok bij een smash, shuttle stuitert na de landing |
