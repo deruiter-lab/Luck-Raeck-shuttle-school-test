@@ -6,19 +6,14 @@
   const stil = () => { const a = document.getElementById('app'); return document.hidden || (a && a.dataset.scherm === 'start' && !(window.APP && APP.stem && APP.stem.golf) && document.activeElement?.id !== 'nm' && !document.getElementById('nm')?.value); };
   let reg = null, gewisseld = false, had = !!SW.controller;
   /* nieuwe versie: alleen wisselen op het startscherm of als de app niet in beeld is, nooit midden in een les of terwijl Lucy praat */
-  const wissel = () => { if (reg && reg.waiting && had && stil()) { gewisseld = true; reg.waiting.postMessage('wissel'); } };
-  SW.addEventListener('controllerchange', () => { if (gewisseld) return location.reload(); if (!had) { had = true; inhalen(); } });
+  const wissel = () => { if (reg && reg.waiting && reg.active && had && stil()) { gewisseld = true; reg.waiting.postMessage('wissel'); } };
+  SW.addEventListener('controllerchange', () => { if (gewisseld) return location.reload(); had = true; inhalen(); });
   /* de stemmen die al geladen waren voordat de service worker meedeed, alsnog bewaren */
   const inhalen = () => { for (const r of performance.getEntriesByType('resource')) if (/\/opnames-[\w-]+\.js$/.test(r.name)) fetch(r.name).catch(() => { }); };
   addEventListener('load', () => SW.register('sw.js', { updateViaCache: 'none' }).then(r => {
     reg = r; wissel(); r.addEventListener('updatefound', () => { const n = r.installing; n && n.addEventListener('statechange', () => { if (n.state === 'installed') wissel(); }); });
     document.addEventListener('visibilitychange', () => { if (document.hidden) wissel(); else r.update().catch(() => { }); });
   }).catch(() => { }));
-  /* testserver: staat de oude testapp ook op dit toestel, dan heeft die bij het eerste bezoek deze pagina als zijn startpagina bewaard. Zet zijn eigen startpagina terug. */
-  if (NAAM === 'ss2-test') addEventListener('load', () => setTimeout(async () => { try {
-    const app = new URL('../index.html', location.href).href; let r = null;
-    for (const n of await caches.keys()) if (n.startsWith('shuttle-test-')) { const c = await caches.open(n); if (await c.match(app)) { r = r || await fetch(app, { cache: 'no-store' }); if (r.ok) await c.put(app, r.clone()); } }
-  } catch (e) { } }, 1500));
 
   const lijst = async () => (await fetch('lijst.json')).json(); /* [naam, grootte, controlegetal] */
   const mist = async L => { const c = await caches.open(NAAM), H = new Set((await c.keys()).map(k => k.url)); return L.filter(([f, , h]) => !H.has(new URL(f, document.baseURI).href + '?h=' + h)); };
