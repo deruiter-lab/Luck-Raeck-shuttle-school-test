@@ -4,7 +4,7 @@
 export const STAPPEN = [
   { vol: 1, lucky: 'groet', kop: 'Hoi!', zin: ['Ik ben Lucy, en ik help je namens Luck Raeck.', 'In deze app ben ik er altijd voor je.', 'Samen leren we alle regels van badminton, stapje voor stapje.', 'Kijk maar mee, dan laat ik je zien hoe alles werkt.'] },
   { op: '#nu', lucky: 'wijsvertel', zin: ['Tik op de oranje knop om je les te beginnen.', 'Eerst leg ik iets uit, en daarna krijg je een paar vragen.'] },
-  { lucky: 'vertelhint', kop: 'In een les help ik je', rijen: [['lamp', 'Tik op het lampje, dan geef ik je een hint.'], ['hoor', 'Tik op de luidspreker, dan lees ik alles nog een keer voor.'], ['kijk', 'Met de knop Beeld zie je opnieuw wat er op de baan gebeurt.'], ['huis', 'En met het huisje ga je altijd terug naar het menu.']] },
+  { lucky: 'vertelhint', kop: 'In een les help ik je', rijen: [['lamp', 'Tik op het lampje, dan geef ik je een hint.'], ['hoor', 'Tik op de luidspreker, dan lees ik alles nog een keer voor.'], ['kijk', 'Met de knop Beeld zie je opnieuw wat er op de baan gebeurt.'], ['boven', 'Met de knop Boven kijk je van bovenaf, en met Gewoon weer normaal.'], ['huis', 'En met het huisje ga je altijd terug naar het menu.']] },
   { op: '.tegel:nth-child(-n+3)', lucky: 'wijsvertel', zin: ['Dit zijn de lessen van dit niveau.', 'Heb je een les gehaald? Dan gaat de volgende open.'] },
   { op: '#et', lucky: 'wijsvertel', zin: ['Heb je alle lessen gehaald? Dan mag je de eindtoets maken.', 'Heb je alles in één keer goed? Dan krijg je een diploma!'] },
   { op: '.saldo', lucky: 'feest', zin: ['Met elk goed antwoord verdien je shuttles.', 'Hier zie je hoeveel je er al hebt.'] },
@@ -12,11 +12,11 @@ export const STAPPEN = [
   { lucky: 'feest', eind: 1, zin: ['Dat was het!', 'Ben je er klaar voor? Dan gaan we beginnen!'] }
 ];
 /* hetzelfde woord als onder de knop in de les */
-const ONDER = { hoor: 'Geluid', kijk: 'Beeld', huis: 'Menu' };
+const ONDER = { hoor: 'Geluid', kijk: 'Beeld', boven: 'Boven', huis: 'Menu' };
 /* wat Lucy per stap zegt: één opname per item */
 export const spraak = s => s.rijen ? [s.kop + '.', ...s.rijen.map(r => r[1])] : [[...(s.kop ? [s.kop] : []), ...s.zin].join(' ')];
 
-/* h = { app, IC, naam, lees, zwijg, klank, opnames, aan(), lucky, plaatsLucky, rustig, klaar } */
+/* h = { app, IC, naam, vol(), lees, zwijg, klank, opnames, aan(), lucky, plaatsLucky, rustig, klaar } */
 export function rondleiding(h) {
   const { app, IC } = h, esc = t => t.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])), wacht = ms => new Promise(r => setTimeout(r, ms));
   const o = document.createElement('div'); o.id = 'rond'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-label', 'Uitleg van Lucy'); o.innerHTML = '<div class="rl-licht"></div><div class="rl-b"></div>'; app.append(o);
@@ -26,8 +26,8 @@ export function rondleiding(h) {
   /* zet het licht om wat er wordt aangewezen, en het tekstvak eronder of erboven */
   function plek() {
     const s = STAPPEN[k], a = app.getBoundingClientRect(), E = s.op ? [...pan.querySelectorAll(s.op)].map(e => e.getBoundingClientRect()) : []; licht.hidden = !!s.vol; blok.style.cssText = '';
-    /* past de lijst met knoppen niet op een klein scherm, dan compacter; helpt dat niet, dan ook gewone letters */
-    blok.classList.remove('krap', 'krap2'); if (s.rijen) for (const c of ['krap', 'krap2']) if (blok.offsetHeight > a.height - 20) blok.classList.add(c);
+    /* past de lijst met knoppen niet op een klein scherm, dan compacter; helpt dat niet, dan ook gewone letters, en op de kleinste schermen kleinere plaatjes */
+    blok.classList.remove('krap', 'krap2', 'krap3'); if (s.rijen) for (const c of ['krap', 'krap2', 'krap3']) if (blok.offsetHeight > a.height - 20) blok.classList.add(c);
    
     if (!E.length) { licht.className = 'rl-licht uit'; if (!s.vol) blok.style.top = Math.max(12, (a.height - blok.offsetHeight) / 2) + 'px'; return h.plaatsLucky(false); }
     const l = Math.min(...E.map(r => r.left)) - a.left - 7, t = Math.min(...E.map(r => r.top)) - a.top - 7, r = Math.max(...E.map(r => r.right)) - a.left + 7, b = Math.max(...E.map(r => r.bottom)) - a.top + 7;
@@ -48,7 +48,7 @@ export function rondleiding(h) {
     const E = [...blok.querySelectorAll('[data-r]')], K = q('[data-k]'), T = spraak(s), Z = s.rijen ? T.map((t, i) => [t, i ? E[i - 1] : K]) : [[T[0], [...(s.kop ? [K] : []), ...E].flatMap((e, i) => (e.textContent.match(/[^.!?]+[.!?]+/g) || ['']).map(() => e))]];
     const klinkt = t => h.aan() && !!h.opnames(t), tel = L => L.reduce((n, t) => n + t.split(/\s+/).length, 0), luid = T.filter(klinkt), t0 = performance.now(), gelukt = luid.length && await h.lees(Z.filter(z => klinkt(z[0]))); if (!vrij()) return;
     const nog = gelukt ? T.filter(t => !luid.includes(t)) : T; if (nog.length) await wacht(Math.max(0, 1000 + 400 * tel(nog) - (gelukt ? 0 : performance.now() - t0))); if (s.eind) return;
-    while (vrij()) { if (h.weg()) { await wacht(400); continue; } knop.style.setProperty('--ag', '3000ms'); const v = document.createElement('i'); knop.append(v); await wacht(3000); if (vrij() && !h.weg()) return verder(); v.remove(); }
+    while (vrij()) { if (h.weg()) { await wacht(400); continue; } const vol = h.vol(); knop.style.setProperty('--ag', vol + 'ms'); const v = document.createElement('i'); knop.append(v); await wacht(vol); if (vrij() && !h.weg()) return verder(); v.remove(); }
   }
   addEventListener('resize', plek); addEventListener('keydown', toets); toon();
   return { plek, stop, naar: n => { k = n; toon(); } };

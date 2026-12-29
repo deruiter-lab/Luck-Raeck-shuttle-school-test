@@ -3,6 +3,9 @@
 import { plaatjeVan, VERSIE, vindNaam } from './opening.js';
 export const RATE_BASE = 1.15; /* 1.x bewaart de voorleessnelheid als 1,15 keer het tempo */
 export const tempo = S => Math.min(1.25, Math.max(.6, (S.rate || RATE_BASE) / RATE_BASE)) || 1;
+/* hoe snel de app vanzelf verdergaat (S.verder: 0 rustig, 1 gewoon, 2 snel), in ms: vol = knop loopt vol na uitleg, goed = na een goed antwoord zonder uitleg of beeld */
+const VERDER = [{ vol: 3000, goed: 1900 }, { vol: 1500, goed: 1500 }, { vol: 700, goed: 1300 }];
+export const verderKeus = S => [0, 1, 2].includes(S.verder) ? S.verder : 1, vanzelfNa = S => VERDER[verderKeus(S)];
 const TRAINER_CODE = 'luckraeck'; let trainer = false;
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const net = t => String(t || '').trim().replace(/\s+/g, ' ').slice(0, 16);
@@ -30,7 +33,7 @@ export async function leesCode(code) {
 /* ---------- teksten voor ouders ---------- */
 export const OUDERS = [
   ['Hoe werkt de app?', ['Je kind leert de spelregels van badminton, stap voor stap in vijf niveaus. In elk niveau komen dezelfde onderwerpen terug, en steeds leert je kind er iets meer over.', 'Elke les begint met een korte uitleg. Daarna komen er een paar vragen. Gaat er iets fout? Dan ziet je kind wat er misging en oefent het die vragen opnieuw, tot alles goed is. Dan gaat de volgende les open.', 'Een niveau eindigt met een eindtoets van 12 vragen, die in één keer goed moeten. Lukt dat? Dan krijgt je kind een diploma en gaat het volgende niveau open.']],
-  ['Hulp tijdens een les', ['Lucy helpt je kind namens Luck Raeck. Ze leest alle uitleg en vragen voor.', 'Met de knoppen onder in het beeld kan je kind het beeld of het geluid opnieuw afspelen, of van boven kijken.', 'Het lampje geeft een hint, zonder het antwoord te verklappen.', 'Bij Algemeen kun je het voorlezen langzamer zetten en de letters groter maken.']],
+  ['Hulp tijdens een les', ['Lucy helpt je kind namens Luck Raeck. Ze leest alle uitleg en vragen voor.', 'Met de knoppen onder in het beeld kan je kind het beeld of het geluid opnieuw afspelen, of van boven kijken.', 'Het lampje geeft een hint, zonder het antwoord te verklappen.', 'Bij Algemeen kun je het voorlezen langzamer zetten en de letters groter maken. Daar kies je ook hoe snel de app vanzelf verdergaat.']],
   ['Gegevens en privacy', ['De voortgang, de shuttles en een eventuele foto staan alleen op dit apparaat, bij de voornaam van je kind. De app stuurt ze nergens naartoe, ook niet naar de club.', 'We tellen wel hoe vaak de app wordt geopend, met GoatCounter. Daarbij zien we bijvoorbeeld het land en het soort apparaat, maar nooit de naam of de voortgang van je kind. Er worden geen cookies geplaatst.', 'Wis je de gegevens van je browser? Dan is de voortgang weg. Met een bewaarcode kun je die van tevoren veiligstellen. Die maak je bij Spelers.']]
 ];
 
@@ -41,10 +44,11 @@ export function instellingen(h) {
   const namen = () => Object.keys(S.profiles), pagina = s => { sub = s; teken(); };
   const VLAK = {
     algemeen() {
-      const v = tempo(S), k = v < .93 ? 0 : v > 1.07 ? 2 : 1;
-      return [schuif('iv', 'Voorlezen', h.stem.aan) + `<div class="stil seg"><span id="itl">Tempo</span><div role="group" aria-labelledby="itl">${['Rustig', 'Gewoon', 'Snel'].map((t, i) => `<button data-t="${[.85, 1, 1.15][i]}" class="${i === k ? 'aan' : ''}" aria-pressed="${i === k}">${t}</button>`).join('')}</div></div>` + schuif('ig', 'Appgeluiden', !S.nosound) + schuif('il', 'Grotere letters', S.big) + schuif('io', 'Openingsscherm', !S.nosplash) + door('ib', 'Bekijk het openingsscherm') + door('iu', 'Uitleg van Lucy'), () => {
+      const v = tempo(S), k = v < .93 ? 0 : v > 1.07 ? 2 : 1, vk = verderKeus(S);
+      return [schuif('iv', 'Voorlezen', h.stem.aan) + `<div class="stil seg"><span id="itl">Tempo</span><div role="group" aria-labelledby="itl">${['Rustig', 'Gewoon', 'Snel'].map((t, i) => `<button data-t="${[.85, 1, 1.15][i]}" class="${i === k ? 'aan' : ''}" aria-pressed="${i === k}">${t}</button>`).join('')}</div></div><div class="stil seg"><span id="ivv">Vanzelf verder</span><div role="group" aria-labelledby="ivv">${['Rustig', 'Gewoon', 'Snel'].map((t, i) => `<button data-v="${i}" class="${i === vk ? 'aan' : ''}" aria-pressed="${i === vk}">${t}</button>`).join('')}</div></div>` + schuif('ig', 'Appgeluiden', !S.nosound) + schuif('il', 'Grotere letters', S.big) + schuif('io', 'Openingsscherm', !S.nosplash) + door('ib', 'Bekijk het openingsscherm') + door('iu', 'Uitleg van Lucy'), () => {
         $('iv').onclick = () => { h.klank(); h.zetStem(!h.stem.aan); S.auto = h.stem.aan; h.bewaar(); teken(); };
         b.querySelectorAll('[data-t]').forEach(e => e.onclick = () => { h.klank(); S.rate = +(e.dataset.t * RATE_BASE).toFixed(3); h.bewaar(); teken(); h.lees([['Dat was het! Ben je er klaar voor? Dan gaan we beginnen!']], true); });
+        b.querySelectorAll('[data-v]').forEach(e => e.onclick = () => { h.klank(); S.verder = +e.dataset.v; h.bewaar(); teken(); });
         $('ig').onclick = () => { S.nosound = !S.nosound; h.bewaar(); h.klank(); teken(); if (!S.nosound) h.geluid.klik(); };
         $('il').onclick = () => { S.big = !S.big; h.bewaar(); h.letters(); teken(); }; $('io').onclick = () => { S.nosplash = !S.nosplash; h.bewaar(); teken(); };
         $('ib').onclick = () => { dicht(); h.start('inst'); }; $('iu').onclick = () => { dicht(); h.klank(); h.leidRond(); };
