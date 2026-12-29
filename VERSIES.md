@@ -10,6 +10,7 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
+| 2.0 test 10 | 29 dec 2026 | ✓ |  | Geen leeg blauw scherm meer bij de eerste start: laadbeeld, laden in één bestand en een knop als het laden mislukt |
 | 2.0 test 9 | 29 dec 2026 | ✓ |  | 2.0 staat nu op het hoofdadres van de testserver, in plaats van 1.034 (terughalen: zie README) |
 | 2.0 test 8 | 29 dec 2026 | ✓ |  | De uitleg van Lucy opent nooit meer zelf een les |
 | 2.0 test 7 | 29 dec 2026 | ✓ |  | Lucy stelt zich voor op het startscherm, met stem; na de start komt een kind altijd eerst op het hoofdscherm |
