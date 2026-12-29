@@ -128,7 +128,13 @@ const kaching = (v = .5) => { const a = stem.ctx; if (!a || S.nosound) return; t
 let straks = null;
 function start(terug) {
   nieuw(); speelt = false; zetScherm('start'); if (!$('opbg')) app.insertAdjacentHTML('afterbegin', ACHTER); if (lucky) lucky.zet('racket');
-  opening(pan, { S, bewaar, kiezer: o => app.classList.toggle('kiezer', o), geluid: v => { S.auto = v; S.nosound = !v; bewaar(); klank(); zetStem(v); if (v) kaching(); }, lees: Z => { klank(); lees([[Z.join(' ')]], true); }, naam: () => { klank(); if (S.auto) lees([['Vul eerst je voornaam in.']]); },
+  const kent = S.current && S.profiles[S.current] && S.profiles[S.current].rond;
+  opening(pan, { S, bewaar, nieuw: !kent && !terug,
+    /* zelf = zonder tik geprobeerd: weigert het toestel dat, dan blijft de ballon om een tik vragen */
+    async hoi(Z, zelf, klinkt) {
+      if (!zelf) { klank(); klinkt(); } const w = lees([[Z.join(' ')]], !zelf), id = stem.id; let klaar = false; w.then(() => { klaar = true; });
+      while (zelf && !klaar && id === stem.id) { if (stem.golf && stem.pl.currentTime > .05) return klinkt(); await wacht(60); }
+    }, kiezer: o => app.classList.toggle('kiezer', o), geluid: v => { S.auto = v; S.nosound = !v; bewaar(); klank(); zetStem(v); if (v) kaching(); }, lees: Z => { klank(); lees([[Z.join(' ')]], true); }, naam: () => { klank(); if (S.auto) lees([['Vul eerst je voornaam in.']]); },
     begin: (n, keus) => { klank(); zwijg(); if (S.current === 'Speler' && S.profiles.Speler && !S.profiles[n] && !S.profiles.Speler.shuttles) { S.profiles[n] = S.profiles.Speler; delete S.profiles.Speler; } S.current = n; const p = P(); if (keus) { const oud = p.photo; if (keus.photo) p.photo = keus.photo; else { p.av = keus.av; delete p.photo; } try { localStorage.setItem(SLEUTEL, JSON.stringify(S)); } catch (e) { if (oud) p.photo = oud; else delete p.photo; } } bewaar(); zetStem(S.auto !== false);
       const door = () => { straks = null; app.classList.remove('kiezer'); zetNiveau(hoogste()); route(); if (terug === 'inst' && !rond && scherm === 'route') instellingen(); }; if (window.APP.klaar) return door(); straks = door; const b = $('ja').firstElementChild; b.textContent = 'Even laden…'; } });
   plaatsLucky(false);

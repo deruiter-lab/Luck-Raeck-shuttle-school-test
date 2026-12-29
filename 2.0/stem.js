@@ -3644,5 +3644,6 @@ export const STEM = {
 "De shuttle komt hoog bij jou en je staat goed. Wat kies je?": ["hint2","241f538010",[2.74]],
 "Moet je nu verdedigen, of kun je juist aanvallen?": ["hint2","af511365fb"],
 "Met de knop Beeld zie je opnieuw wat er op de baan gebeurt.": ["rond-d2","95c077a2d0"],
-"Met de knop Boven kijk je van bovenaf, en met Gewoon weer normaal.": ["rond-d3","f024b7b16d"]
+"Met de knop Boven kijk je van bovenaf, en met Gewoon weer normaal.": ["rond-d3","f024b7b16d"],
+"Hoi! Ik ben Lucy, en ik help je namens Luck Raeck. In deze app ben ik er altijd voor je. Samen leren we alle regels van badminton, stapje voor stapje.": ["rond-d3","8ad136dba2",[0.91,3.5,5.58]]
 };

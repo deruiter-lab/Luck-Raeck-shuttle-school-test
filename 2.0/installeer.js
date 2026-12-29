@@ -3,9 +3,9 @@
 (() => {
   if (!('serviceWorker' in navigator) || !window.caches || window.top !== window) return;
   const NAAM = 'ss2-test', SW = navigator.serviceWorker, los = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
-  const stil = () => { const a = document.getElementById('app'); return document.hidden || (a && a.dataset.scherm === 'start' && document.activeElement?.id !== 'nm' && !document.getElementById('nm')?.value); };
+  const stil = () => { const a = document.getElementById('app'); return document.hidden || (a && a.dataset.scherm === 'start' && !(window.APP && APP.stem && APP.stem.golf) && document.activeElement?.id !== 'nm' && !document.getElementById('nm')?.value); };
   let reg = null, gewisseld = false, had = !!SW.controller;
-  /* nieuwe versie: alleen wisselen op het startscherm of als de app niet in beeld is, nooit midden in een les */
+  /* nieuwe versie: alleen wisselen op het startscherm of als de app niet in beeld is, nooit midden in een les of terwijl Lucy praat */
   const wissel = () => { if (reg && reg.waiting && had && stil()) { gewisseld = true; reg.waiting.postMessage('wissel'); } };
   SW.addEventListener('controllerchange', () => { if (gewisseld) return location.reload(); if (!had) { had = true; inhalen(); } });
   /* de stemmen die al geladen waren voordat de service worker meedeed, alsnog bewaren */
