@@ -1,0 +1,29 @@
+name: Stem van Lucy voor de promovideo
+on:
+  push:
+    branches: ['claude/project-thread-c3kmev']
+    paths: ['promo/stem.json', 'promo/stem.py']
+permissions:
+  contents: write
+concurrency: promo-stem
+jobs:
+  opnemen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q faster-whisper
+      - name: Inspreken en uitschrijven
+        env:
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+        run: python3 promo/stem.py
+      - name: Op deze tak bewaren
+        run: |
+          git config user.name "stemmen-bot"
+          git config user.email "stemmen-bot@users.noreply.github.com"
+          git add promo/stem
+          git diff --cached --quiet && exit 0
+          git commit -qm "Opnames van Lucy voor de promovideo"
+          git pull -q --rebase origin "$GITHUB_REF_NAME"
+          git push -q origin "HEAD:$GITHUB_REF_NAME"
