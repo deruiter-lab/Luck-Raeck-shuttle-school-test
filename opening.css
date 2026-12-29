@@ -46,8 +46,8 @@
 .spbot{display:flex;flex-direction:column;align-items:center;gap:8px;width:100%}
 .start{display:grid;grid-template-columns:1fr auto;align-items:center;width:min(100%,360px);padding:14px 20px;border-radius:24px;background:#f07f1a;color:#fff;font:700 26px/1.5 var(--display);text-align:left;box-shadow:0 14px 30px -12px rgba(240,127,26,.85),inset 0 1px 0 rgba(255,255,255,.35);animation:puls 2.2s ease-in-out infinite}.start svg{width:30px;height:30px}
 @keyframes puls{50%{transform:scale(1.03)}}
-.sprow{display:flex;justify-content:center;gap:6px 8px;flex-wrap:wrap}
-.pil{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 12px;font-size:13px;color:#e6eaff;min-height:33px;cursor:pointer;position:relative}button.pil{font-weight:700}
+.sprow{display:flex;justify-content:center;gap:8px}
+.pil{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 12px;font-size:14px;white-space:nowrap;color:#e6eaff;min-height:36px;cursor:pointer;position:relative}button.pil{font-weight:700}
 .pil::after{content:"";position:absolute;inset:-5px 0}
 .pil svg{width:18px;height:18px}.pil input{accent-color:#ff9a3d;margin:3px 4px}
 .sw{position:relative;width:28px;height:16px;border-radius:999px;background:rgba(255,255,255,.3);transition:background .15s}.sw::after{content:'';position:absolute;left:2px;top:2px;width:12px;height:12px;border-radius:50%;background:#fff;transition:transform .15s}.spsnd svg{width:15px;height:15px}.spsnd.on .sw{background:#ff9a3d}.spsnd.on .sw::after{transform:translateX(12px)}.spsnd:not(.on) svg{opacity:.6}
