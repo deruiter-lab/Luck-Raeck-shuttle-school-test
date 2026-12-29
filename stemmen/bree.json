@@ -1,8 +1,8 @@
 [
  {
-  "id": "95c077a2d0",
-  "t": "Met de knop Beeld zie je opnieuw wat er op de baan gebeurt.",
-  "s": "Met de knop Beeld zie je opnieuw wat er op de baan gebeurt.",
+  "id": "bbb0da2721",
+  "t": "Hoi! Ik ben Lucy, en ik help je namens Luck Raeck. In deze app ben ik er altijd voor je. Zal ik je uitleggen hoe alles werkt?",
+  "s": "Hoi! Ik ben Lucy, en ik help je namens Luk Ráák. In deze app ben ik er altijd voor je. Zal ik je uitleggen hoe alles werkt?",
   "n": [
    1,
    2,
@@ -12,18 +12,30 @@
    6,
    7,
    8,
-   9
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
   ],
   "v": {
-   "1": "Met de knop \"Beeld\" zie je opnieuw wat er op de baan gebeurt.",
-   "2": "Met de knop Beeld, zie je opnieuw wat er op de baan gebeurt.",
-   "3": "Met de knop Beeld zie je opnieuw wat er op de baan gebeurt.",
-   "4": "Met de knop \"Beeld\" zie je opnieuw wat er op de baan gebeurt.",
-   "5": "Met de knop Beeld, zie je opnieuw wat er op de baan gebeurt.",
-   "6": "Met de knop Beeld zie je opnieuw wat er op de baan gebeurt.",
-   "7": "Met de knop \"Beeld\" zie je opnieuw wat er op de baan gebeurt.",
-   "8": "Met de knop Beeld, zie je opnieuw wat er op de baan gebeurt.",
-   "9": "Met de knop Beeld zie je opnieuw wat er op de baan gebeurt."
+   "1": "Hoi! Ik ben Lucy, en ik help je namens Luk Ráák. In deze app ben ik er altijd voor je. Zal ik je uitleggen hoe alles werkt??",
+   "2": "Hoi! Ik ben Lucy, en ik help je namens Luk Ráák. In deze app ben ik er altijd voor je. Zal ik je uitleggen, hoe alles werkt?!",
+   "3": "Hoi! Ik ben Lucy, en ik help je namens Luk Ráák. In deze app ben ik er altijd voor je. Zal ik je uitleggen hoe alles werkt?",
+   "4": "Hoi! Ik ben Lucy, en ik help je namens Luk Ráák. In deze app ben ik er altijd voor je. Zal ik je uitleggen hoe alles werkt??",
+   "5": "Hoi! Ik ben Lucy, en ik help je namens Luk Ráák. In deze app ben ik er altijd voor je. Zal ik je uitleggen, hoe alles werkt?!",
+   "6": "Hoi! Ik ben Lucy, en ik help je namens Luk Ráák. In deze app ben ik er altijd voor je. Zal ik je uitleggen hoe alles werkt?",
+   "7": "Hoi! Ik ben Lucy, en ik help je namens Luk Ráák. In deze app ben ik er altijd voor je. Zal ik je uitleggen hoe alles werkt??",
+   "8": "Hoi! Ik ben Lucy, en ik help je namens Luk Ráák. In deze app ben ik er altijd voor je. Zal ik je uitleggen, hoe alles werkt?!",
+   "9": "Hoi! Ik ben Lucy, en ik help je namens Luk Ráák. In deze app ben ik er altijd voor je. Zal ik je uitleggen hoe alles werkt?",
+   "10": "Hoi! Ik ben Lucy, en ik help je namens Luk Ráák. In deze app ben ik er altijd voor je. Zal ik je uitleggen hoe alles werkt??",
+   "11": "Hoi! Ik ben Lucy, en ik help je namens Luk Ráák. In deze app ben ik er altijd voor je. Zal ik je uitleggen, hoe alles werkt?!",
+   "12": "Hoi! Ik ben Lucy, en ik help je namens Luk Ráák. In deze app ben ik er altijd voor je. Zal ik je uitleggen hoe alles werkt?",
+   "13": "Hoi! Ik ben Lucy, en ik help je namens Luk Ráák. In deze app ben ik er altijd voor je. Zal ik je uitleggen hoe alles werkt??",
+   "14": "Hoi! Ik ben Lucy, en ik help je namens Luk Ráák. In deze app ben ik er altijd voor je. Zal ik je uitleggen, hoe alles werkt?!",
+   "15": "Hoi! Ik ben Lucy, en ik help je namens Luk Ráák. In deze app ben ik er altijd voor je. Zal ik je uitleggen hoe alles werkt?"
   }
  }
 ]
