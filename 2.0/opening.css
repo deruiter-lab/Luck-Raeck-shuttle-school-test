@@ -2,7 +2,7 @@
 #app[data-scherm=start]{background:#1d1d55 radial-gradient(130% 85% at 30% 18%,#3a48e0 0%,#2b3bd8 42%,#1d1d55 100%) no-repeat;--display:Fredoka,"Trebuchet MS",system-ui,sans-serif}
 #opbg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
 #app#app[data-scherm=start] #paneel{display:block;max-width:none;padding:0 16px;text-align:center;overflow:hidden auto;scrollbar-width:none}
-.splash2{height:100%;min-height:min-content;max-width:440px;margin-inline:auto;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:clamp(8px,2vh,20px);padding-block:clamp(10px,4.5vh,44px) calc(clamp(6px,2.9vh,29px) + env(safe-area-inset-bottom));color:#fff;font:400 16px/1.4 "Atkinson Hyperlegible",Nunito,system-ui,sans-serif}
+.splash2{height:100%;min-height:min-content;max-width:440px;margin-inline:auto;display:flex;flex-direction:column;align-items:center;--g:clamp(8px,2vh,20px);--tus:12px;gap:var(--g);padding-block:clamp(10px,4.5vh,44px) calc(clamp(6px,2.9vh,29px) + env(safe-area-inset-bottom));color:#fff;font:400 16px/1.4 "Atkinson Hyperlegible",Nunito,system-ui,sans-serif}
 .splash2 p{margin:0}
 .sp-top{--mw:clamp(118px,35vw,158px);display:flex;justify-content:space-between;align-items:flex-start;gap:8px;width:100%;flex:none;height:calc(var(--mw)*1.47)}
 .sp-lock{display:block;flex:1 1 0;min-width:0;max-width:205px;height:auto;margin-top:clamp(6px,2vh,17px)}
@@ -42,7 +42,8 @@
 .splash2 .spp-m{margin-top:6px;font-size:14px;line-height:1.35;color:#5a6485}.spp-m:empty{display:none}
 .splash2 .spwarn{background:#fff;color:#b3261e;border-radius:12px;padding:5px 14px;font:600 15px/1.35 var(--display);margin-top:4px}
 .shake{animation:schud .4s}@keyframes schud{20%{transform:translateX(-8px)}40%{transform:translateX(7px)}60%{transform:translateX(-5px)}80%{transform:translateX(3px)}}
-.spbot{display:flex;flex-direction:column;align-items:center;gap:8px;width:100%}
+/* naamvak, Start, schakelaars en versie: overal precies dezelfde tussenruimte (--tus). Wat er aan hoogte over is, verdeelt zich over de rest en onderaan */
+.sp-title,.sp-catch,.splash2 .spname{margin-top:auto}.spbot{display:flex;flex-direction:column;align-items:center;gap:var(--tus);width:100%;margin:calc(var(--tus) - var(--g)) 0 auto}
 .start{display:grid;grid-template-columns:1fr auto;align-items:center;width:min(100%,360px);padding:14px 20px;border-radius:24px;background:#f07f1a;color:#fff;font:700 26px/1.5 var(--display);text-align:left;box-shadow:0 14px 30px -12px rgba(240,127,26,.85),inset 0 1px 0 rgba(255,255,255,.35);animation:puls 2.2s ease-in-out infinite}.start svg{width:30px;height:30px}
 @keyframes puls{50%{transform:scale(1.03)}}
 /* even breed als de knop Start */
@@ -55,3 +56,4 @@
 @media (max-height:700px){.sp-top{--mw:clamp(96px,27vw,120px)}.spname{padding:12px 14px 14px}.sp-in input{height:46px;padding-inline:52px}.spav{--a:60px}.start{padding-block:10px}}
 @media (prefers-reduced-motion:reduce){.sphoi.roep,.sphoi.roep::after,#app.roept[data-scherm=start] #lucky{animation:none}.sphoi.roep::before{animation:none;opacity:.6;transform:scale(1.2)}.sp-fly{display:none}}
 @media (max-height:700px){.sphoi{--k:40px;bottom:-9px;right:calc(var(--mw)*.97)}}
+@media (max-height:620px){.splash2{--tus:8px}}
