@@ -10,6 +10,7 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
+| 2.0 test 9 | 29 dec 2026 | ✓ |  | 2.0 staat nu op het hoofdadres van de testserver, in plaats van 1.034 (terughalen: zie README) |
 | 2.0 test 8 | 29 dec 2026 | ✓ |  | De uitleg van Lucy opent nooit meer zelf een les |
 | 2.0 test 7 | 29 dec 2026 | ✓ |  | Lucy stelt zich voor op het startscherm, met stem; na de start komt een kind altijd eerst op het hoofdscherm |
 | 2.0 test 6 | 29 dec 2026 | ✓ |  | Lucy vraagt eerst of ze de app moet uitleggen en legt daarna alles uit op het moment dat het nodig is; de nieuwe begroeting heeft nog geen stem |
