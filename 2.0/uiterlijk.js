@@ -226,6 +226,10 @@ export function maakHand(c, K, soort) {
     palm(15, 38, 33, 0, 22, 0);
     [[-24, .9, -8], [-8, 1, -3], [9, .97, 3], [24, .82, 9]].forEach(([z, l, w]) => vinger(B, [V(0, 44 * m, z * m), V(3 * m, (44 + 24 * l) * m, (z + w * .4) * m), V(5 * m, (44 + 46 * l) * m, (z + w * .8) * m), V(9 * m, (44 + 62 * l) * m, (z + w) * m)], 9.6 * m, h, t, 40));
     vinger(B, [V(4 * m, 4 * m, -22 * m), V(28 * m, 4 * m, -34 * m), V(50 * m, 18 * m, -36 * m), V(52 * m, 46 * m, -30 * m)], 11 * m, h, t, 40);
+  } else if (soort === 'telefoon') {                                   // houdt een telefoon vast: palm achter de onderste helft, vier vingers om de ene lange rand, duim om de andere
+    palm(14, 40, 33, -1, 24, 0);
+    [[14, 34, 0], [28, 57, 1], [42, 80, 1], [54, 102, .4]].forEach(([y0, y, d]) => vinger(B, [V(-2 * m, y0 * m, 16 * m), V(-1 * m, (y - 6) * m, 40 * m), V(6 * m, y * m, 63 * m), V(24 * m, (y + 2) * m, 68 * m), V(37 * m, (y + 3) * m, 57 * m), V(37 * m, (y + 4) * m, (42 - d * 3) * m)], 9.6 * m, h, t, 30));
+    vinger(B, [V(2 * m, 6 * m, -20 * m), V(4 * m, 24 * m, -48 * m), V(16 * m, 48 * m, -69 * m), V(35 * m, 68 * m, -63 * m), V(39 * m, 88 * m, -47 * m)], 11 * m, h, t, 30);
   } else if (soort === 'boks') {                                       // gesloten vuist: knokkels naar +y, vingers opgerold tegen de handpalm (+x), duim erover (+z)
     palm(25, 35, 34, 10, 19, 0);
     [[-25, .92], [-8.5, 1], [8.5, 1.02], [25, .96]].forEach(([z, l]) => vinger(B, [V(-4 * m, 36 * m, z * m), V(4 * m, 47 * l * m, z * m), V(24 * m, 49 * l * m, z * m), V(38 * m, 42 * l * m, z * m), V(40 * m, 27 * m, z * m), V(30 * m, 17 * m, z * m), V(18 * m, 18 * m, z * m)], 10.6 * m, h, t));
