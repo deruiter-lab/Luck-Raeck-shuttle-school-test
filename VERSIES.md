@@ -10,6 +10,7 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
+| 2.0 test 15 | 29 dec 2026 | ✓ |  | Lucy praat in de wedstrijd en de trainingen altijd eerst uit; de volgende zin begint pas daarna |
 | 2.0 test 14 | 29 dec 2026 | ✓ |  | Startscherm: Start en de schakelaars staan hoger, met overal precies dezelfde tussenruimte |
 | 2.0 test 13 | 29 dec 2026 | ✓ |  | Geen zwarte plaatjes meer bij de lessen: de plaatjes zitten nu kant-en-klaar in de app |
 | 2.0 test 12 | 29 dec 2026 | ✓ |  | Startscherm: luidsprekerknop bij Lucy in plaats van de tekstballon; de schakelaars zijn samen even breed als Start |
