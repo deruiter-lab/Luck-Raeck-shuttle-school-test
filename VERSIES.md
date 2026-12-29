@@ -10,6 +10,7 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
+| 2.0 test 6 | 29 dec 2026 | ✓ |  | Lucy vraagt eerst of ze de app moet uitleggen en legt daarna alles uit op het moment dat het nodig is; de nieuwe begroeting heeft nog geen stem |
 | 2.0 test 5 | 29 dec 2026 | ✓ |  | Uitleg van Lucy over de knop Boven; de app gaat sneller vanzelf verder, met een keuze bij Instellingen; knop Klaar blijft op kleine schermen in beeld |
 | 2.0 test 4 | 29 dec 2026 | ✓ |  | Vernieuwd scherm "Draai je telefoon", met Lucy die een telefoon vasthoudt |
 | 2.0 test 3 | 29 dec 2026 | ✓ |  | Uitleg van Lucy: ze zwaait twee seconden en praat daarna met handgebaren |

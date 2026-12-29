@@ -12,7 +12,7 @@ import { INTRO, KOPJES } from './intro.js';
 import { omgeving } from './hal.js';
 import { opening, plaatjeVan, ACHTER } from './opening.js';
 import { maakSpelen, RACKET } from './spelen.js';
-import { rondleiding } from './rondleiding.js';
+import { rondleiding, BEGIN, MOMENT } from './rondleiding.js';
 import { LAMPBEELD } from './lampje.js';
 import { maakDiploma, bewaar as bewaarBeeld, print as printBeeld } from './diploma.js';
 import { instellingen as insBlad, tempo, vanzelfNa } from './instellingen.js';
@@ -136,20 +136,38 @@ function start(terug) {
 /* sommige telefoons vergroten nadruk een tweede keer: meet dat en trek het recht */
 function meetNadruk() { const p = document.createElement('p'); p.className = 'zeg'; p.style.cssText = 'position:absolute;visibility:hidden;white-space:nowrap'; p.innerHTML = '<span><i style="font-style:normal">Hx</i><strong>Hx</strong></span>'; app.append(p); const [a, b] = [p.querySelector('i'), p.querySelector('strong')], h = e => e.getBoundingClientRect().height; app.style.removeProperty('--sf'); const f = h(b) / h(a); if (f > 1.03 || f < .97) app.style.setProperty('--sf', f.toFixed(3)); p.remove(); }
 addEventListener('resize', meetNadruk); setTimeout(meetNadruk, 1200);
-/* ---------- introductie van een niveau: vanzelf de eerste keer, daarna via het gekozen niveau in de lesroute ---------- */
-function intro(n) {
+/* ---------- introductie van een niveau: vanzelf als de eerste les van dat niveau opengaat (i = die les), daarna via het gekozen niveau in de lesroute ---------- */
+const openLes = i => { les = i; if ($('mel')) $('mel').remove(); !(P().intro || {})[nv] && !LESSEN.some(klaarMet) ? intro(nv, i) : uitleg(0); };
+function intro(n, i) {
   nieuw(); veeg(); speelt = false; T = null; zetNiveau(n); zetScherm('intro'); lucky.zet('uitleg'); const I = INTRO[n], p = P(), deel = (kop, k, L) => L.length ? `<section class="${k}"><h3>${kop}</h3>${L.map(z => `<p data-z>${z}</p>`).join('')}</section>` : '';
-  pan.innerHTML = `<div class="ik"><div class="slot links"></div><div><h1>Niveau ${n}</h1><p class="sub">${NAAM}</p></div></div><div class="ib"><p class="zeg" data-z>${I.zin}</p>${deel(KOPJES[0], 'al', I.al ? [I.al] : [])}${deel(KOPJES[1], 'nu', I.nu)}${deel(n < 5 ? KOPJES[2] : 'Daarna', 'str', [I.straks])}</div><div class="rij"><button class="rond" id="luister" aria-label="Lees voor">${IC.hoor}</button><button class="go" id="verder">${(p.intro || {})[n] ? 'Naar de lessen' : `Start niveau ${n}`}</button></div>`;
+  pan.innerHTML = `<div class="ik"><div class="slot links"></div><div><h1>Niveau ${n}</h1><p class="sub">${NAAM}</p></div></div><div class="ib"><p class="zeg" data-z>${I.zin}</p>${deel(KOPJES[1], 'nu', I.nu)}</div><div class="rij"><button class="rond" id="luister" aria-label="Lees voor">${IC.hoor}</button><button class="go" id="verder">${i == null ? 'Naar de lessen' : `Start les ${i + 1}`}</button></div>`;
   plaatsLucky(false); const Z = () => [...pan.querySelectorAll('[data-z]')].map(e => [e.textContent, e]); $('luister').onclick = () => { klank(); lees(Z(), true); }; lees(Z());
-  $('verder').onclick = () => { klank(); (p.intro = p.intro || {})[n] = 1; bewaar(); route(); };
+  $('verder').onclick = () => { klank(); (p.intro = p.intro || {})[n] = 1; bewaar(); i == null ? route() : openLes(i); };
 }
 /* ---------- lesroute ---------- */
 const volgendeLes = () => LESSEN.findIndex(l => !klaarMet(l));
 const veeg = () => document.querySelectorAll('.snip').forEach(s => s.remove());
-/* de eerste keer: Lucy stelt zich voor en wijst in het menu aan hoe alles werkt (rondleiding.js). Daarna de introductie van het niveau */
+/* de eerste keer: Lucy stelt zich voor en vraagt of ze de app moet uitleggen (rondleiding.js). Bij ja komt elk stukje op het moment dat het nodig is */
 let rond = null;
 function leidRond() {
-  if (rond) return; rond = {}; route(); const t = { weg, app, IC, naam: S.current || '', vol: () => vanzelfNa(S).vol, lees, zwijg, klank, opnames, aan: () => stem.aan, lucky, plaatsLucky, rustig, klaar: () => { rond = null; P().rond = 1; bewaar(); route(); } }; rond = rondleiding(t);
+  if (rond) return; rond = {}; route(); lucyLegtUit(undefined, hoe => { P().rond = 1; if (hoe === 'eind') P().tips = {}; bewaar(); route(); });
+}
+function begroet() {
+  rond = {}; route(); lucyLegtUit(BEGIN, hoe => { const p = P(); p.rond = 1; p.tips = hoe === 'ja' ? Object.fromEntries(Object.keys(MOMENT).map(k => [k, 1])) : {}; bewaar(); route(); if (hoe === 'nee') meld('Je vindt de uitleg later bij Instellingen.'); });
+}
+/* laat stukje k zien als dat nog moet; true = Lucy is bezig, na() volgt als ze klaar is */
+function tip(k, na) {
+  const p = P(); if (rond || !(p.tips || {})[k]) return false; speelt = false; zwijg();
+  lucyLegtUit(MOMENT[k], hoe => { delete p.tips[k]; bewaar(); na(hoe); }); return true;
+}
+/* op het hoofdscherm: eerst de oranje knop, na de eerste les de shuttles en de lessen, en de eindtoets zodra die open is */
+function menuTip() {
+  const terug = () => { lucky.zet('juf'); plaatsLucky(false); menuTip(); }, eerste = LESSEN.some(klaarMet);
+  if (!eerste && tip('nu', hoe => { if (hoe === 'doe' && $('nu')) $('nu').click(); else terug(); })) return;
+  if (eerste && tip('na', terug)) return; if (LESSEN.every(klaarMet) && !P().passed[nv]) tip('eind', terug);
+}
+function lucyLegtUit(L, na) {
+  rond = {}; const t = { weg, app, IC, naam: S.current || '', vol: () => vanzelfNa(S).vol, lees, zwijg, klank, opnames, aan: () => stem.aan, lucky, plaatsLucky, rustig, klaar: hoe => { rond = null; na(hoe); } }; rond = rondleiding(t, L);
 }
 /* bovenkant van het hoofdscherm: wie er speelt, en de tabs Lessen en Spellen. De actieve tab heeft dezelfde kleur als het blad eronder (.tabblad) */
 const kopTabs = nu => `<div class="top"><span class="mijn">${plaatjeVan(S.current, P())}</span><h2>Hoi ${esc(S.current)}!</h2><span class="saldo" aria-label="${P().shuttles} shuttles">${IC.sh}${P().shuttles}</span><button class="knopje" id="inst" aria-label="Instellingen">${IC.tand}</button></div>
@@ -158,20 +176,21 @@ IC.boek = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wid
 const hoofdknop = (id, icoon, klein, groot, dicht) => `<button class="go hk ${dicht ? 'dicht' : ''}" id="${id}"><u>${icoon}</u><span><small>${klein}</small>${groot}</span></button>`;
 function tabsKlaar() { $('inst').onclick = instellingen; $('lessen').onclick = () => { klank(); if (scherm !== 'route') route(); }; $('spelen').onclick = () => { klank(); hoog = false; if (scherm !== 'spelen') spelen.overzicht(); }; pan.querySelector('.tabs').onkeydown = e => { if (!/^Arrow(Left|Right)$/.test(e.key)) return; const n = scherm === 'route' ? 'spelen' : 'lessen'; $(n).click(); $(n).focus(); }; }
 function route() {
-  if (!rond) { if (!P().rond) return leidRond(); if (!(P().intro || {})[nv] && nivOpen(nv)) return intro(nv); }
+  if (!rond && !P().rond) return begroet();
   if (spelen && spelen.bezig) spelen.eind(); nieuw(); veeg(); speelt = false; T = null; hoog = false; meetNadruk(); zetScherm('route'); nodig(...LESSEN.filter(l => l === LESSEN[volgendeLes()])); for (const l of LESSEN) if (!foto[l.foto]) maakFoto(l.foto); const p = P(), v = volgendeLes(), gehaald = !!p.passed[nv]; lucky.rustig = rustig; lucky.zet('juf');
   const wat = v >= 0 ? [`Verder met les ${v + 1}`, LESSEN[v].t] : gehaald ? [`Niveau ${nv} gehaald`, 'Bekijk je diploma'] : ['Alle lessen klaar', 'Doe de eindtoets'];
   pan.innerHTML = `${kopTabs('lessen')}<div class="tabblad" role="tabpanel"><div class="nu"><div class="slot links"></div>${hoofdknop('nu', IC.start, ...wat)}</div>
   <div class="nvk">${Object.keys(NIV).map(n => `<button class="${+n === nv ? 'aan' : ''} ${nivOpen(+n) ? '' : 'dicht'}" data-n="${n}" aria-label="Niveau ${n}${nivOpen(+n) ? +n === nv ? ', bekijk de introductie' : '' : ', nog dicht'}" aria-pressed="${+n === nv}">${p.passed[n] ? IC.ster : nivOpen(+n) ? '' : IC.slot}${+n === nv ? `Niveau ${n}<i>i</i>` : n}</button>`).join('')}</div>
   <div class="tegels ${LESSEN.length > 10 ? 'tien elf' : LESSEN.length > 9 ? 'tien' : ''}">${LESSEN.map((l, i) => { const k = klaarMet(l), o = lesOpen(i); return `<button class="tegel ${o ? '' : 'dicht'} ${i === v ? 'nu1' : ''}" data-i="${i}" aria-label="Les ${i + 1}: ${l.t}${k ? ', gehaald' : o ? '' : ', nog dicht'}"><img src="${foto[l.foto] || ''}" alt=""><b>${i + 1}</b><span>${l.t}</span>${k ? `<em>${IC.ster}</em>` : o ? '' : `<em>${IC.slot}</em>`}</button>`; }).join('')}<button class="toetsknop ${toetsOpen() ? 'open' : ''}" id="et">${toetsOpen() ? IC.ster : IC.slot}<span>Eindtoets${toetsOpen() ? '' : `<small>Open na les ${LESSEN.length}</small>`}</span></button></div></div>`;
-  tabsKlaar(); plaatsLucky(false); { const T = pan.querySelector('.tegels'), t = T.querySelector('.nu1') || $('et'); T.scrollTop = Math.max(0, t.offsetTop + t.offsetHeight - T.offsetTop - T.clientHeight + 8); } const doe = i => { les = i; uitleg(0); };
+  tabsKlaar(); plaatsLucky(false); { const T = pan.querySelector('.tegels'), t = T.querySelector('.nu1') || $('et'); T.scrollTop = Math.max(0, t.offsetTop + t.offsetHeight - T.offsetTop - T.clientHeight + 8); } const doe = openLes;
   $('nu').onclick = () => { klank(); v >= 0 ? doe(v) : gehaald ? diploma() : eindtoets(); };
   pan.querySelectorAll('.tegel').forEach(b => b.onclick = () => { klank(); const i = +b.dataset.i; lesOpen(i) ? doe(i) : meld('Haal eerst de les hiervoor. Dan gaat deze open.'); });
   pan.querySelectorAll('.nvk button').forEach(b => b.onclick = () => { klank(); const n = +b.dataset.n; if (n === nv) return intro(n); if (!nivOpen(n)) return meld(`Haal eerst de eindtoets van niveau ${n - 1}. Dan gaat niveau ${n} open.`); zetNiveau(n); route(); });
   $('et').onclick = () => { klank(); if (toetsOpen()) return eindtoets(); meld('Haal eerst alle lessen. Dan gaat de eindtoets open.'); lees([['De eindtoets gaat open als je alle lessen van dit niveau hebt gehaald.']]); };
+  menuTip();
 }
 /* ---------- Spelen: trainingen en wedstrijd ---------- */
-let spelen = null; const maakSpel = () => { spelen = maakSpelen({ weg, $, app, pan, IC, get S() { return S; }, P, bewaar, foto, maakFoto, schud, speel, verder, zetScherm, plaatsLucky, nieuw, kopTabs, tabsKlaar, hoofdknop, beurt: () => beurt, klokNu, stopVraag, tijd: () => tijd, namen, namen4: (a, b) => { scherm4 = [a, b]; }, beginStand, voort, lees, zwijg, hint, wissel, klank, geluid, snippers, meld, veeg, route, nivOpen, zetTik: f => { tikken = f; $('podium').classList.toggle('tik', !!f); }, nodigSpel: () => { voorlaad(['Goed zo!', 'Top!', 'Helemaal goed!', 'Knap!', 'Bijna!']); }, lucky: () => lucky, pod: () => pod, M: () => M }); };
+let spelen = null; const maakSpel = () => { spelen = maakSpelen({ weg, tip, $, app, pan, IC, get S() { return S; }, P, bewaar, foto, maakFoto, schud, speel, verder, zetScherm, plaatsLucky, nieuw, kopTabs, tabsKlaar, hoofdknop, beurt: () => beurt, klokNu, stopVraag, tijd: () => tijd, namen, namen4: (a, b) => { scherm4 = [a, b]; }, beginStand, voort, lees, zwijg, hint, wissel, klank, geluid, snippers, meld, veeg, route, nivOpen, zetTik: f => { tikken = f; $('podium').classList.toggle('tik', !!f); }, nodigSpel: () => { voorlaad(['Goed zo!', 'Top!', 'Helemaal goed!', 'Knap!', 'Bijna!']); }, lucky: () => lucky, pod: () => pod, M: () => M }); };
 let mt = 0; function meld(t) { let m = $('mel'); if (!m) { m = document.createElement('p'); m.id = 'mel'; m.setAttribute('role', 'status'); app.append(m); } m.textContent = t; clearTimeout(mt); mt = setTimeout(() => m.remove(), 3200); }
 const instellingen = () => insBlad({ S, app, IC, stem, lees, zwijg, klank, geluid, bewaar, zetStem, start, leidRond, meld, terug: scherm === 'spelen' ? spelen.overzicht : route, letters: pasLetters, blog: () => blog, alles: () => alles,
   wissel(n) { S.current = n; P(); bewaar(); zetNiveau(hoogste()); }, zetAlles(v) { alles = v; if (!nivOpen(nv)) zetNiveau(hoogste()); }, vrij(n) { P().unlock = n; bewaar(); if (!nivOpen(nv)) zetNiveau(hoogste()); },
@@ -203,7 +222,7 @@ async function uitleg(i, terug = false) {
     while (vrij()) { if (weg() || $('blad')) { await wacht(400); continue; } const vol = vanzelfNa(S).vol; knop.style.setProperty('--ag', vol + 'ms'); const vul = document.createElement('i'); knop.append(vul); await wacht(vol); if (vrij() && !weg() && !$('blad')) return verder(); vul.remove(); }
   };
   $('weer').onclick = () => { film = new Promise(k => { gezien = k; }); if (sc.lus) setTimeout(gezien, 6000); draai(); vanzelf(false); };
-  $('vorig').onclick = () => { klank(); uitleg(i - 1, true); }; $('vooruit').onclick = () => { klank(); uitleg(i + 1, i + 1 < verst); }; $('verder').onclick = () => { klank(); verder(); }; $('hoor').onclick = () => { klank(); vanzelf(true, true); }; pauze = () => { ronde++; const v = $('verder') && $('verder').querySelector('i'); if (v) v.remove(); }; vanzelf(true);
+  $('vorig').onclick = () => { klank(); uitleg(i - 1, true); }; $('vooruit').onclick = () => { klank(); uitleg(i + 1, i + 1 < verst); }; $('verder').onclick = () => { klank(); verder(); }; $('hoor').onclick = () => { klank(); vanzelf(true, true); }; pauze = () => { ronde++; const v = $('verder') && $('verder').querySelector('i'); if (v) v.remove(); }; if (i || !tip('les', () => uitleg(0))) vanzelf(true);
 }
 $('podium').addEventListener('click', e => { if (e.target.closest('button') || !cur || cur !== M.scenes.rok) return; if (pauze) pauze(); cur.tik = cur.tik == null ? tijd : null; geluid.goed(); });
 let tekst = null;
@@ -266,7 +285,7 @@ function vraag() {
     pan.innerHTML = `<div class="slot hoek"></div><p class="zeg" id="vr">${qh}</p><div class="rij ${mc ? 'stapel' : ''} ${v.t === 'ref' || v.t === 'keus2' && v.o.length === 3 ? 'drie' : ''}" id="keuzes">${K.map(([c, t], i) => `<button class="kleur keus ${c}" data-i="${i}">${t}</button>`).join('')}</div><div class="rij" id="hulp">${knop}</div><div id="fb" hidden></div>`; v.lees = [[qh, $('vr')]]; if (mc) v.lees.push(...mc.map((x, i) => [x[0] + '?', pan.querySelectorAll('.keus')[i]])); } voorlaad([v.why, v.h]);
   plaatsLucky(); const kn = [...pan.querySelectorAll('.keus')]; let gedaan = false;
   if (TIK) ({ tik: tikVraag, vak: vakVraag, plaats: plaatsVraag })[v.t](b, v, (...a) => klik(...a)); else if (!plaat) { const sc = M.scenes[v.s]; beginStand(v.bord || sc.bord || (/^toss/.test(v.s) ? [0, 0] : null)); if (v.t === 'waar' || mc) { const rond = () => { if (b !== beurt) return; if (!v.tot && sc.lus) return speel(v.s, sc.start ?? sc.lus[0], Infinity); speel(v.s, sc.begin, v.tot || sc.vraag, async () => { await wacht(1700); rond(); }); }; rond(); } else { const af = () => { speel(v.s, sc.begin, sc.vraag, () => { if (b === beurt && !gedaan) kn.forEach(k => k.disabled = false); }); }; kn.forEach(k => k.disabled = true); af(); $('weer').onclick = () => { if (!gedaan) af(); else speel(v.s, sc.begin, sc.eind); }; } }
-  $(plaat ? 'luister' : 'hoor').onclick = () => { klank(); lees(v.lees, true); }; lees(v.lees);
+  $(plaat ? 'luister' : 'hoor').onclick = () => { klank(); lees(v.lees, true); }; if (!tip('hint', vraag)) lees(v.lees);
   $('hint').onclick = () => { klank(); wissel(v.h); };
   kn.forEach(k => k.onclick = () => klik(+k.dataset.i, +k.dataset.i === ok));
   async function klik(i, goed) {
@@ -309,7 +328,7 @@ function slot() {
   else if (n) { [kop, sub, onder] = ['Bijna klaar!', `${tot - n} van de ${tot} goed`, s === 'oefen' ? 'Oefen de vragen die fout gingen nog een keer.' : 'Oefen nu alleen de vragen die fout gingen. Heb je die goed, dan ben je klaar.']; knop = n === 1 ? 'Oefen de foute vraag' : `Oefen de ${n} foute vragen`; na = () => toets(T.fout.slice(), s); zin = [`${tot - n} van de ${tot} goed.`, onder]; }
   else if (s === 'oefen') { [kop, sub, onder] = ['Goed geoefend!', 'Nu maak je een nieuwe eindtoets.', 'Weer twaalf vragen. Alles in één keer goed? Dan krijg je je diploma!']; knop = 'Nieuwe eindtoets'; na = eindtoets; zin = ['Goed geoefend! Nu maak je een nieuwe eindtoets.']; }
   else if (s === 'eind') { const nw = !p.passed[nv]; if (nw) { p.passed[nv] = true; p.unlock = Math.max(p.unlock || 1, nv + 1); p.passedAt[nv] = vandaag(); T.totaal += 12; p.shuttles += 12; } bewaar(); [kop, sub, onder] = ['Foutloos!', NIV[nv + 1] ? `Je hebt niveau ${nv} gehaald!` : 'Je hebt alle niveaus gehaald!', shut()]; knop = 'Bekijk je diploma'; na = diploma; zin = NIV[nv + 1] ? [`Foutloos! Je hebt niveau ${nv} gehaald. Niveau ${nv + 1} is open!`, `Je hebt ${T.totaal} shuttles verdiend.`] : [`Foutloos! Je hebt niveau ${nv} gehaald.`, 'Je hebt alle niveaus gehaald!', `Je hebt ${T.totaal} shuttles verdiend.`]; }
-  else { const nw = !p.lessons[l.id]; p.lessons[l.id] = true; if (nw) { T.totaal += 3; p.shuttles += 3; } bewaar(); const v = volgendeLes(); [kop, sub, onder] = ['Foutloos!', `Les ${les + 1} is klaar: ${l.t.toLowerCase().replace(/[?.]$/, '')}.`, shut()]; if (v >= 0) { nodig(LESSEN[v]); knop = `Les ${v + 1}: ${LESSEN[v].t}`; na = () => { les = v; uitleg(0); }; zin = ['Foutloos!', ...(v === les + 1 ? ['De volgende les is open.'] : []), `Je hebt ${T.totaal} shuttles verdiend.`]; } else { knop = 'Naar de eindtoets'; na = eindtoets; zin = ['Foutloos!', 'Alle lessen zijn klaar.', 'Nu mag je de eindtoets maken!']; } }
+  else { const nw = !p.lessons[l.id]; p.lessons[l.id] = true; if (nw) { T.totaal += 3; p.shuttles += 3; } bewaar(); const v = volgendeLes(); [kop, sub, onder] = ['Foutloos!', `Les ${les + 1} is klaar: ${l.t.toLowerCase().replace(/[?.]$/, '')}.`, shut()]; if (v >= 0) { nodig(LESSEN[v]); knop = `Les ${v + 1}: ${LESSEN[v].t}`; na = () => openLes(v); zin = ['Foutloos!', ...(v === les + 1 ? ['De volgende les is open.'] : []), `Je hebt ${T.totaal} shuttles verdiend.`]; } else { knop = 'Naar de eindtoets'; na = eindtoets; zin = ['Foutloos!', 'Alle lessen zijn klaar.', 'Nu mag je de eindtoets maken!']; } }
   lucky.zet(blij ? 'juich' : 'uitleg'); const totaal = T.totaal;
   pan.innerHTML = `<div><h1>${kop}</h1><p class="sub">${sub}</p></div><div class="slot groot"></div><div class="kolom">${onder.startsWith('<') ? onder : `<p class="zeg">${onder}</p>`}<button class="go" id="na">${knop}</button><button class="stil metico" id="naar">${IC.huis}Naar het menu</button></div>`;
   plaatsLucky(); lees(zin.map(z => [z])); $('na').onclick = () => { klank(); na(); }; $('naar').onclick = route; if (blij) { geluid.feest(); if ($('tel')) { let i = 0; const b = beurt, tk = () => { if (b !== beurt || !$('tel')) return; $('tel').textContent = i; if (i++ < totaal) setTimeout(tk, 90); else if (totaal) kaching(.4); }; tk(); } if (s !== 'oefen') snippers(); }
