@@ -10,6 +10,7 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
+| 2.0 test 12 | 29 dec 2026 | ✓ |  | Startscherm: luidsprekerknop bij Lucy in plaats van de tekstballon; de schakelaars zijn samen even breed als Start |
 | 2.0 test 11 | 29 dec 2026 | ✓ |  | Startscherm: Lucy vertelt in één keer door, "Lees voor" is weg, "Geluid" en "Elke keer tonen" naast elkaar; de vraag of Lucy de app moet uitleggen heeft stem |
 | 2.0 test 10 | 29 dec 2026 | ✓ |  | Geen leeg blauw scherm meer bij de eerste start: laadbeeld, laden in één bestand en een knop als het laden mislukt |
 | 2.0 test 9 | 29 dec 2026 | ✓ |  | 2.0 staat nu op het hoofdadres van de testserver, in plaats van 1.034 (terughalen: zie README) |
