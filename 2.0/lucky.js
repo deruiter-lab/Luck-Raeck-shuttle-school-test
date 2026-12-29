@@ -35,6 +35,22 @@ const H = {
   racket: { l: [.12, -.24, .36], r: [.24, .04, -.3], kan: -.245, draai: 0, buk: 0, lach: 1, open: .62, br: .03, brs: 0, dicht: 0, hop: 0, snel: 1.85, racket: 1, kader: [-1.2, .84, -.12, 1.8] }
 };
 Object.assign(H, ROL);
+/* vertellen met de handen, zoals een weerman: open handen die rustig van gebaar naar gebaar gaan. na = houding na TWEE seconden */
+const TWEE = 2; H.vertel = { r: [.34, -.1, -.28], l: [.34, -.1, .28], kan: 0, draai: 0, buk: 0, lach: 1, open: .45, br: .035, brs: 0, dicht: 0, hop: .012, snel: 2.4, praat: 'rl' };
+H.zwaai.na = 'rust'; H.groet = { ...H.zwaai, na: 'vertel' }; H.feest = { ...H.juich, na: 'vertel', hoog: 1 }; H.vertelhint = { ...H.vertel, lamp: 1 }; H.wijsvertel = { ...H.uitleg, praat: 'l' };
+/* gebaren: [hoe lang, rechterhand, linkerhand, overhellen, draaien]; handen als [naar voren, omhoog, naar buiten] vanaf de schouder. Rechts = in beeld rechts */
+const GEBAAR = [
+  [1.15, [.22, .0, .42], [.22, .0, .42], 0, 0],
+  [1.35, [.16, .3, .42], [.36, -.24, .12], .06, .16],
+  [1.05, [.42, -.14, .06], [.36, -.1, .22], .01, .04],
+  [1.35, [.36, -.24, .12], [.16, .3, .42], -.06, -.16],
+  [1.1, [.4, -.16, .02], [.4, -.16, .02], 0, 0],
+  [1.3, [.16, .18, .46], [.16, .18, .46], 0, 0],
+  [1.3, [.18, .12, .48], [.42, -.12, -.1], .07, .2],
+  [1.0, [.34, -.18, .22], [.2, .08, .42], -.03, -.08]
+], GDUUR = GEBAAR.reduce((n, g) => n + g[0], 0);
+/* stand van een hand (1 = rechts, 2 = links) of het lijf (3, 4) op tijd t: vloeiend erheen in .7 s, daarna even blijven hangen */
+const gebaar = (t, w) => { let u = ((t % GDUUR) + GDUUR) % GDUUR, i = 0; while (u >= GEBAAR[i][0]) u -= GEBAAR[i++][0]; const a = GEBAAR[(i || GEBAAR.length) - 1][w], b = GEBAAR[i][w], k = smooth(clamp(u / .7, 0, 1)), m = (x, y) => x + (y - x) * k; return Array.isArray(b) ? b.map((y, j) => m(a[j], y)) : m(a, b); };
 /* zelfde ritme als de getekende Lucky: 1,6 s, met een uithaal op 30% en een tegenzwaai op 55% */
 const slinger = t => { const u = (t / 1.6) % 1, k = [[0, 0], [.3, .28], [.55, -.14], [1, 0]]; let i = 0; while (u > k[i + 1][0]) i++; return k[i][1] + (k[i + 1][1] - k[i][1]) * smooth((u - k[i][0]) / (k[i + 1][0] - k[i][0])); };
 
@@ -94,7 +110,7 @@ export class Lucky {
     this.zweet = mesh(L, new THREE.LatheGeometry([[0, .09], [.012, .06], [.035, .012], [.04, -.012], [.03, -.036], [0, -.05]].map(q => new THREE.Vector2(...q)), 20), M.druppel, [op(1.0, .4), 1.02, .43]);
     const sv = kleurTex(canvas(128, 128, x => { const g = x.createRadialGradient(64, 64, 4, 64, 64, 64); g.addColorStop(0, 'rgba(14,20,80,.55)'); g.addColorStop(.5, 'rgba(14,20,80,.25)'); g.addColorStop(1, 'rgba(14,20,80,0)'); x.fillStyle = g; x.fillRect(0, 0, 128, 128); })); this.sch = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: sv, transparent: true, depthWrite: false })); this.sch.rotation.x = -PI / 2; this.scene.add(this.sch);
   }
-  zet(n) { this.doel = H[n] || H.rust; this.naam = n; if (n === 'juich') this.t = 0; }
+  zet(n) { this.doel = H[n] || H.rust; this.naam = n; this.sinds = 0; if (n === 'juich' || n === 'feest') this.t = 0; }
   maakR(doek) { const R = new THREE.WebGLRenderer({ canvas: doek, antialias: true, alpha: true }); R.setPixelRatio(Math.min(devicePixelRatio || 1, 2)); R.toneMapping = THREE.NeutralToneMapping; R.toneMappingExposure = 1.22; R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFShadowMap; return R; }
   /* laat de telefoon het beeld los, dan krijgt Lucky een nieuw doek */
   herstel(nu, dwing) {
@@ -113,7 +129,11 @@ export class Lucky {
     const zicht = open < .06; this.naad.mesh.visible = zicht; if (zicht) { for (let i = 0; i <= 24; i++) { const u = (i / 12 - 1) * 1.07; C.push(punt(u, cy + bg(u), .008 + VOL * .62 * Math.max(0, 1 - u * u))); } this.naad.update(C, C.map((_, i) => .0062 * (.55 + .45 * Math.sin(i / 24 * PI))), V(1, 0, 0)); }
   }
   teken(dt) {
-    if (!this.w) return; dt = Math.min(dt, .05); this.t += dt; const t = this.t, s = this.st, d = this.doel, veer = (k, doel, st = 170, dm = 17) => { const v = this.sn[k] || (this.sn[k] = { x: doel, v: 0 }); const n = 3; for (let i = 0; i < n; i++) { v.v += ((doel - v.x) * st - v.v * dm) * dt / n; v.x += v.v * dt / n; } return v.x; };
+    if (!this.w) return; this.sinds = (this.sinds || 0) + Math.min(dt, .25); dt = Math.min(dt, .05); this.t += dt; const om = this.doel.na && this.sinds > TWEE, t = this.t, s = this.st, d0 = om ? H[this.doel.na] : this.doel;
+    /* pr = tijd binnen het vertellen; de linkerhand loopt een tikje achter, anders beweegt ze als een pop */
+    const pr = this.sinds - (this.doel.na ? TWEE : 0) + .7, vt = d0.praat && !this.rustig, hd = (w, sg) => { const [x, y, z] = gebaar(pr - (w - 1) * .09, w); return [x, y + Math.sin(pr * 5.2 + w) * .012, sg * z]; }, d1 = !vt ? d0 : d0.praat === 'l' ? { ...d0, l: hd(2, 1) } : { ...d0, r: hd(1, -1), l: hd(2, 1), kan: gebaar(pr, 3), draai: gebaar(pr, 4) },
+      /* na het zwaaien of juichen zakken de armen rustig, in .8 s */
+      zk = om ? smooth(clamp((this.sinds - TWEE) / .8, 0, 1)) : 1, mix = k => d1[k].map((q, i) => this.doel[k][i] + (q - this.doel[k][i]) * zk), d = zk < 1 ? { ...d1, r: mix('r'), l: mix('l') } : d1, veer = (k, doel, st = 170, dm = 17) => { const v = this.sn[k] || (this.sn[k] = { x: doel, v: 0 }); const n = 3; for (let i = 0; i < n; i++) { v.v += ((doel - v.x) * st - v.v * dm) * dt / n; v.x += v.v * dt / n; } return v.x; };
     const G = this.rol.gebaar(dt, this.rustig); const zw = d.zw ? Math.sin(t * 9) * .13 : 0, r = d.r.map((x, i) => veer('r' + i, x + (i === 2 ? zw : 0) + (i === 1 ? Math.sin(t * d.snel + 1) * .015 : 0))), l = d.l.map((x, i) => veer('l' + i, x + (i === 1 ? Math.sin(t * d.snel) * .015 : 0)));
     if (G.duw) [.44, .3, -.13].forEach((x, i) => { r[i] += (x - r[i]) * G.duw; });
     if (d.racket) { const draai = (q, a) => { const [y, z] = [q[1], q[2]]; q[1] = y * Math.cos(a) - z * Math.sin(a); q[2] = z * Math.cos(a) + y * Math.sin(a); }; this.zw = slinger(t); draai(r, this.zw); draai(l, -.157 * (.5 - .5 * Math.cos(t * Math.PI / 1.2))); }
@@ -131,6 +151,6 @@ export class Lucky {
         this.racket.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(vl, om, vl.clone().cross(om))); this.racket.position.copy(H1.g.position); H1.g.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(palm, om, kn.clone().negate())); H1.g.scale.set(1, 1, -1); H1.wijs.visible = H1.los.visible = false; if (metRol) { this.rol.stok.quaternion.copy(this.racket.quaternion); this.rol.stok.position.copy(this.racket.position); } } }
     const lm = veer('lamp', d.lamp ? 1 : 0, 220, 16); this.lamp.visible = lm > .02; this.lamp.scale.setScalar(Math.max(.01, lm)); this.lamp.rotation.y = Math.sin(t * 2) * .2; this.zweet.visible = !!d.zweet; const zt = (t * .7) % 1; this.zweet.position.y = 1.08 - zt * .3; this.zweet.scale.setScalar(Math.min(1, zt * 5) * (1 - smooth((zt - .8) * 5)));
     this.sch.scale.setScalar(.95 - hh * 1.4); this.sch.material.opacity = 1 - hh * 2.5;
-    const c = this.cam, asp = c.aspect; if (this.doel.kader) { const [z0, z1, y0, y1] = this.doel.kader, H = Math.max(y1 - y0, (z1 - z0) / asp), D = H / 2 / Math.tan(c.fov * PI / 360), y = (y0 + y1) / 2, z = (z0 + z1) / 2; const zw = t * Math.PI * 2 / 3.4; this.g.rotation.x = Math.cos(zw) * -.026; this.g.position.set(0, .024 * (1 - Math.cos(zw)), -.02 * Math.cos(zw)); this.sch.visible = false; this.R.toneMappingExposure = 1.7; c.position.set(D, y + .12, z); c.lookAt(0, y, z); c.updateProjectionMatrix(); this.R.render(this.scene, c); return; } this.R.toneMappingExposure = 1.22; this.g.rotation.x = 0; this.g.position.z = 0; this.sch.visible = true; const top = this.doel.lamp || this.doel.zw || this.naam === 'juich' ? 2.3 : this.doel.rol != null ? 1.86 : 1.78, tp = veer('top', this.vast || top, 60, 14), H0 = Math.max(tp + .16, veer('br0', this.doel.rol != null ? 2.12 : 1.95, 60, 14) / asp), D = H0 / 2 / Math.tan(c.fov * PI / 360); c.position.set(D, H0 * .5 - .06 + .5, D * -.04); c.lookAt(0, H0 * .5 - .1, 0); c.updateProjectionMatrix(); this.R.render(this.scene, c);
+    const c = this.cam, asp = c.aspect; if (this.doel.kader) { const [z0, z1, y0, y1] = this.doel.kader, H = Math.max(y1 - y0, (z1 - z0) / asp), D = H / 2 / Math.tan(c.fov * PI / 360), y = (y0 + y1) / 2, z = (z0 + z1) / 2; const zw = t * Math.PI * 2 / 3.4; this.g.rotation.x = Math.cos(zw) * -.026; this.g.position.set(0, .024 * (1 - Math.cos(zw)), -.02 * Math.cos(zw)); this.sch.visible = false; this.R.toneMappingExposure = 1.7; c.position.set(D, y + .12, z); c.lookAt(0, y, z); c.updateProjectionMatrix(); this.R.render(this.scene, c); return; } this.R.toneMappingExposure = 1.22; this.g.rotation.x = 0; this.g.position.z = 0; this.sch.visible = true; const top = this.doel.lamp || this.doel.zw || this.doel.hoog || this.naam === 'juich' ? 2.3 : this.doel.rol != null ? 1.86 : 1.78, tp = veer('top', this.vast || top, 60, 14), H0 = Math.max(tp + .16, veer('br0', this.doel.rol != null ? 2.12 : 1.95, 60, 14) / asp), D = H0 / 2 / Math.tan(c.fov * PI / 360); c.position.set(D, H0 * .5 - .06 + .5, D * -.04); c.lookAt(0, H0 * .5 - .1, 0); c.updateProjectionMatrix(); this.R.render(this.scene, c);
   }
 }

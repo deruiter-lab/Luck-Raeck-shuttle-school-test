@@ -2,14 +2,14 @@
    Verschijnt één keer per speler (rond in het profiel) en is terug te vinden bij Instellingen.
    zin = tekst die op het scherm staat en wordt voorgelezen, op = wat er wordt aangewezen, rijen = [plaatje, zin] */
 export const STAPPEN = [
-  { vol: 1, lucky: 'zwaai', kop: 'Hoi!', zin: ['Ik ben Lucy, en ik help je namens Luck Raeck.', 'In deze app ben ik er altijd voor je.', 'Samen leren we alle regels van badminton, stapje voor stapje.', 'Kijk maar mee, dan laat ik je zien hoe alles werkt.'] },
-  { op: '#nu', lucky: 'uitleg', zin: ['Tik op de oranje knop om je les te beginnen.', 'Eerst leg ik iets uit, en daarna krijg je een paar vragen.'] },
-  { lucky: 'hint', kop: 'In een les help ik je', rijen: [['lamp', 'Tik op het lampje, dan geef ik je een hint.'], ['hoor', 'Tik op de luidspreker, dan lees ik alles nog een keer voor.'], ['kijk', 'Met de knop Beeld zie je opnieuw wat er op de baan gebeurt.'], ['huis', 'En met het huisje ga je altijd terug naar het menu.']] },
-  { op: '.tegel:nth-child(-n+3)', lucky: 'uitleg', zin: ['Dit zijn de lessen van dit niveau.', 'Heb je een les gehaald? Dan gaat de volgende open.'] },
-  { op: '#et', lucky: 'uitleg', zin: ['Heb je alle lessen gehaald? Dan mag je de eindtoets maken.', 'Heb je alles in één keer goed? Dan krijg je een diploma!'] },
-  { op: '.saldo', lucky: 'juich', zin: ['Met elk goed antwoord verdien je shuttles.', 'Hier zie je hoeveel je er al hebt.'] },
-  { op: '#spelen', lucky: 'uitleg', zin: ['Hier kun je trainen en wedstrijden spelen.', 'Hoe verder je komt, hoe meer er opengaat.'] },
-  { lucky: 'juich', eind: 1, zin: ['Dat was het!', 'Ben je er klaar voor? Dan gaan we beginnen!'] }
+  { vol: 1, lucky: 'groet', kop: 'Hoi!', zin: ['Ik ben Lucy, en ik help je namens Luck Raeck.', 'In deze app ben ik er altijd voor je.', 'Samen leren we alle regels van badminton, stapje voor stapje.', 'Kijk maar mee, dan laat ik je zien hoe alles werkt.'] },
+  { op: '#nu', lucky: 'wijsvertel', zin: ['Tik op de oranje knop om je les te beginnen.', 'Eerst leg ik iets uit, en daarna krijg je een paar vragen.'] },
+  { lucky: 'vertelhint', kop: 'In een les help ik je', rijen: [['lamp', 'Tik op het lampje, dan geef ik je een hint.'], ['hoor', 'Tik op de luidspreker, dan lees ik alles nog een keer voor.'], ['kijk', 'Met de knop Beeld zie je opnieuw wat er op de baan gebeurt.'], ['huis', 'En met het huisje ga je altijd terug naar het menu.']] },
+  { op: '.tegel:nth-child(-n+3)', lucky: 'wijsvertel', zin: ['Dit zijn de lessen van dit niveau.', 'Heb je een les gehaald? Dan gaat de volgende open.'] },
+  { op: '#et', lucky: 'wijsvertel', zin: ['Heb je alle lessen gehaald? Dan mag je de eindtoets maken.', 'Heb je alles in één keer goed? Dan krijg je een diploma!'] },
+  { op: '.saldo', lucky: 'feest', zin: ['Met elk goed antwoord verdien je shuttles.', 'Hier zie je hoeveel je er al hebt.'] },
+  { op: '#spelen', lucky: 'wijsvertel', zin: ['Hier kun je trainen en wedstrijden spelen.', 'Hoe verder je komt, hoe meer er opengaat.'] },
+  { lucky: 'feest', eind: 1, zin: ['Dat was het!', 'Ben je er klaar voor? Dan gaan we beginnen!'] }
 ];
 /* hetzelfde woord als onder de knop in de les */
 const ONDER = { hoor: 'Geluid', kijk: 'Beeld', huis: 'Menu' };
