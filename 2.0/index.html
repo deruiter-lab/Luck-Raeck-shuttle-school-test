@@ -25,7 +25,7 @@ button:focus-visible{outline:4px solid #ffd34d;outline-offset:2px}
 button:not(:disabled):not(.go):active{filter:brightness(.9);scale:.96}button{transition:scale .08s}
 #app{position:relative;height:100dvh;padding-top:env(safe-area-inset-top);display:grid;grid-template-rows:auto minmax(0,1fr) auto;grid-template-columns:minmax(0,1fr);overflow:hidden}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-#draai{position:fixed;inset:0;z-index:99;background:#2536c4;color:#fff;display:flex;align-items:center;justify-content:center;gap:28px;padding:20px 40px}#draai img{height:min(70vh,240px);width:auto}#draai h2{font:400 34px/1.1 var(--kop);margin:0 0 8px}#draai p{font-size:20px;line-height:1.4;margin:0;max-width:16em}/* hoofdscherm: tabs Lessen en Spellen. De actieve tab en het blad eronder hebben dezelfde kleur, de andere tab ligt er donkerder achter */
+#draai{position:fixed;inset:0;z-index:99;background:#2536c4;color:#fff;display:flex;align-items:center;justify-content:center;gap:28px;padding:20px 40px}#draai .lucy{position:relative;flex:none;width:min(46vw,84vh,350px);aspect-ratio:1.1}#draai .lucy>*{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}#draai h2{font:400 34px/1.1 var(--kop);margin:0 0 8px}#draai p{font-size:20px;line-height:1.4;margin:0;max-width:16em}/* hoofdscherm: tabs Lessen en Spellen. De actieve tab en het blad eronder hebben dezelfde kleur, de andere tab ligt er donkerder achter */
 #app{--blad:#4458e2}
 #app:is([data-scherm=route],[data-scherm=spelen]) #paneel:has(.tabs){grid-template-rows:auto auto minmax(0,1fr);gap:0;padding:12px 0 0}
 #paneel:has(.tabs)>.top{padding:0 14px 12px}
