@@ -1,4 +1,5 @@
 /* Spelen: het overzicht met de wedstrijd en de negen trainingen, en alles wat die twee samen gebruiken */
+import { vanzelfNa } from './instellingen.js';
 import { mikken } from './spel3d.js';
 import { TRAININGEN, VOLGORDE, maakTraining } from './trainingen.js';
 import { maakWedstrijd } from './wedstrijd.js';
@@ -44,7 +45,7 @@ export function maakSpelen(h) {
     }));
   }
   /* antwoord: goed gaat vanzelf verder, fout wacht op een tik */
-  function reactie(goed, kop, txt = '', { knop = goed === true ? '' : 'Verder', duur = 1900, info = false, stil = false } = {}) {
+  function reactie(goed, kop, txt = '', { knop = goed === true ? '' : 'Verder', duur = txt ? 1900 : vanzelfNa(h.S).goed, info = false, stil = false } = {}) {
     h.lucky().zet(info ? 'uitleg' : goed ? 'juich' : 'oei'); if (!info && !stil) goed ? h.geluid.goed() : h.geluid.fout();
     pan.innerHTML = `<div class="slot hoek"></div><div class="terug ${info ? 'info' : goed ? 'ja' : 'nee'}"><div><b>${kop}</b>${txt ? `<p class="zeg" id="wy">${txt}</p>` : ''}</div></div><div class="rij">${`<button class="go" id="verder">${knop || 'Verder'}${knop ? '' : '<i></i>'}</button>`}</div>`;
     if (!knop) pan.querySelector('.go').style.setProperty('--ag', duur + 'ms'); hoogte(); h.plaatsLucky(false); h.lees([[plat(kop)], ...(txt ? [[txt.replace(/<br>/g, ' '), $('wy')]] : [])]);
