@@ -10,6 +10,7 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
+| 2.0 test 20 | 30 dec 2026 | ✓ |  | Appgeluiden komen weer terug als je de stem aanzet nadat het geluid op het startscherm uit stond. Het tekstvak onder het beeld is licht doorzichtig, met de zaal erachter. Een traag toestel bouwt de zaal niet meer steeds opnieuw op |
 | 2.0 test 19 | 30 dec 2026 | ✓ |  | Enter in het naamvak sluit alleen het toetsenbord; pas de knop Start gaat verder |
 | 2.0 test 18 | 30 dec 2026 | ✓ |  | Lucy begint te praten bij de eerste tik op het startscherm, waar dan ook, ook bij een speler die de app al kent |
 | 2.0 test 17 | 30 dec 2026 | ✓ |  | Nieuwe profielplaatjes: zestien shuttle-figuren in 3D, vier om vrij te spelen. Achtergrond van het startscherm op alle blauwe schermen, grotere Lucy met racket bij de begroeting, luidsprekerknop weg zolang Lucy praat |
