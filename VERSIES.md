@@ -10,6 +10,7 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
+| 2.0 test 17 | 30 dec 2026 | ✓ |  | Nieuwe profielplaatjes: zestien shuttle-figuren in 3D, vier om vrij te spelen. Achtergrond van het startscherm op alle blauwe schermen, grotere Lucy met racket bij de begroeting, luidsprekerknop weg zolang Lucy praat |
 | 2.0 test 16 | 30 dec 2026 | ✓ |  | Startscherm: Lucy is groter, met een kloppende knop over haar heen, en groeit na Start door tot de grote Lucy van de begroeting |
 | 2.0 test 15 | 29 dec 2026 | ✓ |  | Lucy praat in de wedstrijd en de trainingen altijd eerst uit; de volgende zin begint pas daarna |
 | 2.0 test 14 | 29 dec 2026 | ✓ |  | Startscherm: Start en de schakelaars staan hoger, met overal precies dezelfde tussenruimte |
