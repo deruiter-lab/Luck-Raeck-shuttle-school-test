@@ -1,22 +1,24 @@
 /* openingsscherm, zelfde maten en kleuren als Shuttle-school 1.x */
-#app[data-scherm=start]{background:#1d1d55 radial-gradient(130% 85% at 30% 18%,#3a48e0 0%,#2b3bd8 42%,#1d1d55 100%) no-repeat;--display:Fredoka,"Trebuchet MS",system-ui,sans-serif}
+/* ook achter de begroeting van Lucy (rondleiding.js) */
+#app[data-scherm=start],#rond.vol{background:#1d1d55 radial-gradient(130% 85% at 30% 18%,#3a48e0 0%,#2b3bd8 42%,#1d1d55 100%) no-repeat}#app[data-scherm=start]{--display:Fredoka,"Trebuchet MS",system-ui,sans-serif}
 #opbg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
 #app#app[data-scherm=start] #paneel{display:block;max-width:none;padding:0 16px;text-align:center;overflow:hidden auto;scrollbar-width:none}
 .splash2{height:100%;min-height:min-content;max-width:440px;margin-inline:auto;display:flex;flex-direction:column;align-items:center;--g:clamp(8px,2vh,20px);--tus:12px;gap:var(--g);padding-block:clamp(10px,4.5vh,44px) calc(clamp(6px,2.9vh,29px) + env(safe-area-inset-bottom));color:#fff;font:400 16px/1.4 "Atkinson Hyperlegible",Nunito,system-ui,sans-serif}
 .splash2 p{margin:0}
-.sp-top{--mw:clamp(118px,35vw,158px);display:flex;justify-content:space-between;align-items:flex-start;gap:8px;width:100%;flex:none;height:calc(var(--mw)*1.47)}
-.sp-lock{display:block;flex:1 1 0;min-width:0;max-width:205px;height:auto;margin-top:clamp(6px,2vh,17px)}
-/* luidsprekerknop naast Lucy. Zolang ze nog niet gehoord is, klopt de knop en huppelt Lucy */
+.sp-top{--mw:clamp(136px,43vw,196px);display:flex;justify-content:space-between;align-items:flex-start;gap:8px;width:100%;flex:none;height:calc(var(--mw)*1.4)}
+.sp-lock{display:block;flex:1 1 0;min-width:0;max-width:240px;height:auto;margin-top:clamp(6px,2vh,17px)}
+/* luidsprekerknop naast Lucy. Hij ligt over haar dop heen en klopt als een hart tot ze gaat praten; bij een nieuw kind huppelt Lucy ook */
 .sp-top{position:relative}.slot.sp-mascot{cursor:pointer}
-.sphoi{--k:clamp(44px,12.8vw,54px);position:absolute;right:calc(var(--mw)*.93);bottom:0;z-index:5;width:var(--k);height:var(--k);border-radius:50%;display:grid;place-items:center;background:#f07f1a;color:#fff;box-shadow:0 0 0 3px #fff,0 10px 18px -6px rgba(0,0,30,.65)}
+.sphoi{--k:clamp(48px,14.5vw,62px);position:absolute;right:calc(var(--mw)*.66);bottom:calc(var(--mw)*.03);z-index:5;width:var(--k);height:var(--k);border-radius:50%;display:grid;place-items:center;background:#f07f1a;color:#fff;box-shadow:0 0 0 3px #fff,0 10px 18px -6px rgba(0,0,30,.65)}
 .sphoi svg{width:54%;height:54%}.sphoi::before,.sphoi::after{content:"";position:absolute;inset:-3px;border-radius:50%;border:3px solid #fff;opacity:0;pointer-events:none}
-.sphoi.roep{animation:klop 2.4s ease-in-out infinite}.sphoi.roep::before,.sphoi.roep::after{animation:golf 2.4s ease-out infinite}.sphoi.roep::after{animation-delay:.45s}
+.sphoi.roep{animation:klop 1.5s ease-in-out infinite}.sphoi.roep::before,.sphoi.roep::after{animation:golf 1.5s ease-out infinite}.sphoi.roep::after{animation-delay:.3s}
 #app.roept[data-scherm=start] #lucky{animation:huppel 2.4s ease-in-out infinite}
-@keyframes klop{0%,40%,100%{transform:none}10%{transform:scale(1.16)}20%{transform:none}30%{transform:scale(1.1)}}@keyframes golf{0%{transform:none;opacity:.9}55%,100%{transform:scale(1.95);opacity:0}}@keyframes huppel{0%,44%,100%{translate:0 0}11%{translate:0 -13px}22%{translate:0 0}33%{translate:0 -7px}}
+@keyframes klop{0%,46%,100%{transform:none}10%{transform:scale(1.2)}21%{transform:scale(1.02)}32%{transform:scale(1.14)}}@keyframes golf{0%,6%{transform:none;opacity:0}12%{opacity:.95}70%,100%{transform:scale(1.8);opacity:0}}@keyframes huppel{0%,44%,100%{translate:0 0}11%{translate:0 -13px}22%{translate:0 0}33%{translate:0 -7px}}
 /* Lucky zweeft groot rechtsboven, met schaduw */
-.slot.sp-mascot{flex:none;width:calc(var(--mw)*1.44);height:calc(var(--mw)*1.56);margin:calc(var(--mw)*.02) -16px 0 calc(var(--mw)*-.42)}
+.slot.sp-mascot{flex:none;width:calc(var(--mw)*1.44);height:calc(var(--mw)*1.56);margin:calc(var(--mw)*-.03) -16px 0 calc(var(--mw)*var(--ov,-.47))}
 #app[data-scherm=start] #lucky{filter:drop-shadow(0 14px 9px rgba(5,8,50,.5)) drop-shadow(0 4px 3px rgba(5,8,50,.3))}
-#app.kiezer #lucky{z-index:1}
+/* Lucy staat voor het logo en de knop voor Lucy; met de plaatjeskiezer open staat ze achter alles */
+#app[data-scherm=start] #paneel{z-index:auto}#app.kiezer[data-scherm=start] #paneel{z-index:2}#app.kiezer #lucky{z-index:1}#app.kiezer .sphoi{visibility:hidden}
 .sp-title{width:100%;max-width:400px;display:flex;flex-direction:column;align-items:center;gap:4px}
 .sp-title svg{display:block;width:100%;height:auto}
 .sp-tg{font:600 clamp(15px,4.3vw,18px)/1.4 var(--display)}
@@ -53,7 +55,7 @@
 .pil svg{width:18px;height:18px}.pil input{accent-color:#ff9a3d;margin:3px 4px}
 .sw{position:relative;width:28px;height:16px;border-radius:999px;background:rgba(255,255,255,.3);transition:background .15s}.sw::after{content:'';position:absolute;left:2px;top:2px;width:12px;height:12px;border-radius:50%;background:#fff;transition:transform .15s}.spsnd svg{width:15px;height:15px}.spsnd.on .sw{background:#ff9a3d}.spsnd.on .sw::after{transform:translateX(12px)}.spsnd:not(.on) svg{opacity:.6}
 .splash2 .copy{font-size:11px;letter-spacing:1px;color:#aab4e8}
-@media (max-height:700px){.sp-top{--mw:clamp(96px,27vw,120px)}.spname{padding:12px 14px 14px}.sp-in input{height:46px;padding-inline:52px}.spav{--a:60px}.start{padding-block:10px}}
+@media (max-height:700px){.sp-top{--mw:clamp(112px,34vw,140px)}.spname{padding:12px 14px 14px}.sp-in input{height:46px;padding-inline:52px}.spav{--a:60px}.start{padding-block:10px}}
 @media (prefers-reduced-motion:reduce){.sphoi.roep,.sphoi.roep::after,#app.roept[data-scherm=start] #lucky{animation:none}.sphoi.roep::before{animation:none;opacity:.6;transform:scale(1.2)}.sp-fly{display:none}}
-@media (max-height:700px){.sphoi{--k:40px;bottom:-9px;right:calc(var(--mw)*.97)}}
-@media (max-height:620px){.splash2{--tus:8px}}
+@media (max-height:700px){.sphoi{--k:44px}.sp-top{--ov:-.38}}
+@media (max-height:620px){.splash2{--tus:8px}.sp-top{--mw:100px}}
