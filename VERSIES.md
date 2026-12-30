@@ -10,6 +10,7 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
+| 2.0 test 24 | 30 dec 2026 | ✓ |  | Bij een hint is er nog maar één lampje: de knop zelf, die dan oplicht |
 | 2.0 test 23 | 30 dec 2026 | ✓ |  | Het hintlampje ligt op de rand van het witte vak, waardoor de zaal groter in beeld is |
 | 2.0 test 22 | 30 dec 2026 | ✓ |  | Appgeluiden herstellen zich als de iPhone ze stilzet |
 | 2.0 test 21 | 30 dec 2026 | ✓ |  | Nieuwe instelling Beeldkwaliteit (laag, midden, hoog); de app gaat zelf een stap terug als het beeld hapert |
