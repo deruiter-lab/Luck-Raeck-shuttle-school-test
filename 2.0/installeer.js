@@ -3,6 +3,10 @@
 (() => {
   if (!('serviceWorker' in navigator) || !window.caches || window.top !== window) return;
   const NAAM = 'ss2-test', SW = navigator.serviceWorker, los = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
+  /* Chrome op Android meldt dat de app op het beginscherm kan. We bewaren dat, zodat de app het zelf op een rustig moment kan vragen (beginschermAanbod in app.js) */
+  let vraagApp = null; addEventListener('beforeinstallprompt', e => { e.preventDefault(); vraagApp = e; }); addEventListener('appinstalled', () => { vraagApp = null; });
+  /* vraag de browser de voortgang niet zelf op te ruimen als de telefoon vol raakt; Chrome doet dat zonder melding, Firefox zou het kind iets vragen */
+  if (/Chrome\//.test(navigator.userAgent) && navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => { });
   const stil = () => { const a = document.getElementById('app'); return document.hidden || (a && a.dataset.scherm === 'start' && !(window.APP && APP.stem && APP.stem.golf) && document.activeElement?.id !== 'nm' && !document.getElementById('nm')?.value); };
   let reg = null, gewisseld = false, had = !!SW.controller;
   /* nieuwe versie: alleen wisselen op het startscherm of als de app niet in beeld is, nooit midden in een les of terwijl Lucy praat */
@@ -27,6 +31,8 @@
   }
   const iOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1), android = /Android/.test(navigator.userAgent);
   window.alsApp = {
+    kan: () => !!vraagApp && !los, zet() { const v = vraagApp; vraagApp = null; if (v) v.prompt(); },
+    losVenster: android && /; wv\)/.test(navigator.userAgent), naarChrome() { location.href = `intent://${location.host}${location.pathname}#Intent;scheme=https;package=com.android.chrome;end`; },
     async toon(vak, knop) {
       const zet = P => { if (vak.isConnected) vak.innerHTML = P.map(t => `<p>${t}</p>`).join(''); };
       const hoe = los ? ['Je gebruikt Shuttle-school nu als app.'] : iOS ? ['Open deze pagina in Safari. Tik op de deelknop en kies <b>Zet op beginscherm</b>. Daarna start je Shuttle-school met het shuttle-icoon.'] : android ? ['Open deze pagina in Chrome. Tik op de drie puntjes en kies <b>Toevoegen aan startscherm</b> of <b>App installeren</b>. Daarna start je Shuttle-school met het shuttle-icoon.'] : ['Op een telefoon of tablet kun je Shuttle-school op het beginscherm zetten. Open daar deze pagina, ga naar Instellingen en kijk bij Ouders.'];
