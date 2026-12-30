@@ -10,6 +10,7 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
+| 2.0 test 22 | 30 dec 2026 | ✓ |  | Appgeluiden herstellen zich als de iPhone ze stilzet |
 | 2.0 test 21 | 30 dec 2026 | ✓ |  | Nieuwe instelling Beeldkwaliteit (laag, midden, hoog); de app gaat zelf een stap terug als het beeld hapert |
 | 2.0 test 20 | 30 dec 2026 | ✓ |  | Appgeluiden komen weer terug als je de stem aanzet nadat het geluid op het startscherm uit stond. Het tekstvak onder het beeld is licht doorzichtig, met de zaal erachter. Een traag toestel bouwt de zaal niet meer steeds opnieuw op |
 | 2.0 test 19 | 30 dec 2026 | ✓ |  | Enter in het naamvak sluit alleen het toetsenbord; pas de knop Start gaat verder |
