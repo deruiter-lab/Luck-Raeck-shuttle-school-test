@@ -1,6 +1,12 @@
 /* openingsscherm, zelfde maten en kleuren als Shuttle-school 1.x */
-/* ook achter de begroeting van Lucy (rondleiding.js) */
-#app[data-scherm=start],#rond.vol{background:#1d1d55 radial-gradient(130% 85% at 30% 18%,#3a48e0 0%,#2b3bd8 42%,#1d1d55 100%) no-repeat}#app[data-scherm=start]{--display:Fredoka,"Trebuchet MS",system-ui,sans-serif}
+/* op elk scherm zonder zaal of tabs: ook de begroeting van Lucy (rondleiding.js), de niveaus, vragen met plaatjes, uitslagen en het klaarzetten van een spel */
+#app:is([data-scherm=start],[data-scherm=intro],[data-scherm=klaar],[data-scherm=plaat]),#app[data-scherm=spelen]:not(:has(.tabs)),#rond.vol{background:#1d1d55 radial-gradient(130% 85% at 30% 18%,#3a48e0 0%,#2b3bd8 42%,#1d1d55 100%) no-repeat}#app[data-scherm=start]{--display:Fredoka,"Trebuchet MS",system-ui,sans-serif}
+#app[data-scherm=beeld]>#opbg,#app:has(.tabs)>#opbg{display:none}
+/* bij een vraag geen vliegende shuttle: die leidt af */
+#app[data-scherm=plaat]>#opbg .sp-fly{display:none}
+/* witte tekstvakken op deze achtergrond zijn licht doorzichtig (Jos, 30 dec); .88 houdt alle letters goed leesbaar */
+#app:is([data-scherm=intro],[data-scherm=klaar],[data-scherm=plaat],[data-scherm=spelen]),#rond.vol{--wit:rgba(255,255,255,.88)}#rond:not(.vol){--wit:#fff}
+#app .ib,#app .wolk,#app#app[data-scherm=plaat] .terug{background:var(--wit,#fff)}#app .wolk::before{border-right-color:var(--wit,#fff)}#rond .rl-b.hoog .wolk::before,#rond .rl-b.vol .wolk::before{border-right-color:transparent;border-bottom-color:var(--wit,#fff)}
 #opbg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
 #app#app[data-scherm=start] #paneel{display:block;max-width:none;padding:0 16px;text-align:center;overflow:hidden auto;scrollbar-width:none}
 .splash2{height:100%;min-height:min-content;max-width:440px;margin-inline:auto;display:flex;flex-direction:column;align-items:center;--g:clamp(8px,2vh,20px);--tus:12px;gap:var(--g);padding-block:clamp(10px,4.5vh,44px) calc(clamp(6px,2.9vh,29px) + env(safe-area-inset-bottom));color:#fff;font:400 16px/1.4 "Atkinson Hyperlegible",Nunito,system-ui,sans-serif}
@@ -10,6 +16,7 @@
 /* luidsprekerknop naast Lucy. Hij ligt over haar dop heen en klopt als een hart tot ze gaat praten; bij een nieuw kind huppelt Lucy ook */
 .sp-top{position:relative}.slot.sp-mascot{cursor:pointer}
 .sphoi{--k:clamp(48px,14.5vw,62px);position:absolute;right:calc(var(--mw)*.66);bottom:calc(var(--mw)*.03);z-index:5;width:var(--k);height:var(--k);border-radius:50%;display:grid;place-items:center;background:#f07f1a;color:#fff;box-shadow:0 0 0 3px #fff,0 10px 18px -6px rgba(0,0,30,.65)}
+.sphoi{transition:opacity .35s,scale .35s,visibility 0s}.sphoi.praat{opacity:0;scale:.5;visibility:hidden;pointer-events:none;transition:opacity .25s,scale .25s,visibility 0s .25s}
 .sphoi svg{width:54%;height:54%}.sphoi::before,.sphoi::after{content:"";position:absolute;inset:-3px;border-radius:50%;border:3px solid #fff;opacity:0;pointer-events:none}
 .sphoi.roep{animation:klop 1.5s ease-in-out infinite}.sphoi.roep::before,.sphoi.roep::after{animation:golf 1.5s ease-out infinite}.sphoi.roep::after{animation-delay:.3s}
 #app.roept[data-scherm=start] #lucky{animation:huppel 2.4s ease-in-out infinite}
