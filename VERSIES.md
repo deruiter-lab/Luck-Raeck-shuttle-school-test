@@ -10,7 +10,8 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
-| 2.0 test 27 | 30 dec 2026 | ✓ |  | Na een hint komt de reactie op een antwoord weer meteen, in trainingen en de wedstrijd (duurde ruim 7 seconden) |
+| 2.0 test 28 | 30 dec 2026 | ✓ | ✓ 2.0.1 | Voortgang verdwijnt niet meer als de app in twee vensters openstaat of hard wordt afgesloten; het hoofdscherm biedt aan om verder te gaan waar je was; aanbod voor het beginscherm op Android |
+| 2.0 test 27 | 30 dec 2026 | ✓ | ✓ 2.0 | Na een hint komt de reactie op een antwoord weer meteen, in trainingen en de wedstrijd (duurde ruim 7 seconden) |
 | 2.0 test 26 | 30 dec 2026 | ✓ |  | Bedekt de hintballon de shuttle of de cirkel, dan schuift het beeld van de zaal omhoog, en na het sluiten weer terug |
 | 2.0 test 25 | 30 dec 2026 | ✓ |  | Twee versies door elkaar: de app merkt het en laadt zelf opnieuw. Het lampje staat weer in de hintballon en de hintknop is weer donkerblauw als de hint open is |
 | 2.0 test 24 | 30 dec 2026 | ✓ |  | Bij een hint is er nog maar één lampje: de knop zelf, die dan oplicht |
