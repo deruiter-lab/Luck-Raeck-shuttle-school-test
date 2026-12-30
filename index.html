@@ -66,8 +66,8 @@ body:has(#app[data-scherm=start]){background:#1d1d55}
 </style>
 <header id="kop"><button id="stop" class="menu" aria-label="Naar het menu"></button><div id="baan" role="progressbar" aria-label="Voortgang in de les" aria-valuemin="0" aria-valuemax="11"><i></i></div><span id="chips"></span><button id="stem" aria-pressed="true" aria-label="Voorlezen aan of uit"></button></header>
 <style>
-#podium{position:relative;overflow:hidden;background:#d6e1f8;border-radius:22px 22px 0 0}
-#podium canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#podium{position:relative;min-width:0;min-height:0;clip-path:inset(0 0 -100vh 0 round 22px 22px 0 0);background:#d6e1f8}
+#podium canvas{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
 .naam{position:absolute;left:0;top:0;padding:2px 11px;border-radius:20px;color:#fff;font-size:15px;line-height:1.45;white-space:nowrap;pointer-events:none;will-change:transform}
 #nb{background:var(--blauw)}#no{background:#b9560a}
 #punt{position:absolute;left:14px;top:12px;font:400 30px/1 var(--kop);background:#fff;color:var(--ink);padding:11px 17px;border-radius:16px;transform:scale(0);transform-origin:0 0;transition:transform .35s cubic-bezier(.3,1.6,.5,1);pointer-events:none}
@@ -240,7 +240,7 @@ h1{font:400 clamp(36px,11vw,54px)/1.02 var(--kop);margin:6px 0 0;text-wrap:balan
 @media (min-width:820px) and (min-aspect-ratio:11/10){
  #app:not([data-scherm=start]):not([data-scherm=klaar]):not([data-scherm=intro]):not([data-scherm=spelen]){grid-template-columns:minmax(0,1.55fr) minmax(340px,1fr);grid-template-rows:auto minmax(0,1fr)}
  #kop{grid-column:1/-1;padding:12px 20px}
- #app[data-scherm=beeld] #podium{border-radius:0 26px 0 0}
+ #app[data-scherm=beeld] #podium{clip-path:inset(0 -100vw 0 0)}
  #balk{left:20px;bottom:20px;gap:4px;padding:5px;border-radius:20px}#balk button{width:64px;height:56px}#balk svg{width:29px;height:29px}#balk small{font-size:13px}
  #app[data-scherm=beeld] #paneel{margin:0 0 0 -26px;border-radius:26px 0 0 0;padding:24px 30px 26px 34px;align-content:center;gap:22px}
  #app[data-scherm=beeld] .slot.hoek{position:static;width:100%;height:clamp(180px,34vh,300px)}
