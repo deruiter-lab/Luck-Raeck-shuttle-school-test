@@ -9,6 +9,8 @@
 #app .ib,#app .wolk,#app#app[data-scherm=plaat] .terug{background:var(--wit,#fff)}#app .wolk::before{border-right-color:var(--wit,#fff)}#rond .rl-b.hoog .wolk::before,#rond .rl-b.vol .wolk::before{border-right-color:transparent;border-bottom-color:var(--wit,#fff)}
 /* paneel onder het beeld: ook licht doorzichtig, de zaal loopt erachter door (podium.js, maat) */
 #app[data-scherm=beeld]{--wit:rgba(255,255,255,.88)}#app[data-scherm=beeld]>#paneel{background:var(--wit)}
+/* beeldkwaliteit laag: daar tekent podium.js de zaal alleen in het beeld zelf, dus is het paneel dekkend */
+#app[data-kwal="0"][data-scherm=beeld]{--wit:#fff}
 #opbg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
 #app#app[data-scherm=start] #paneel{display:block;max-width:none;padding:0 16px;text-align:center;overflow:hidden auto;scrollbar-width:none}
 .splash2{height:100%;min-height:min-content;max-width:440px;margin-inline:auto;display:flex;flex-direction:column;align-items:center;--g:clamp(8px,2vh,20px);--tus:12px;gap:var(--g);padding-block:clamp(10px,4.5vh,44px) calc(clamp(6px,2.9vh,29px) + env(safe-area-inset-bottom));color:#fff;font:400 16px/1.4 "Atkinson Hyperlegible",Nunito,system-ui,sans-serif}
