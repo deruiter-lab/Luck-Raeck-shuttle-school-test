@@ -14,7 +14,7 @@
 /* het lampje ligt op de bovenrand van het paneel, half over het veld, tussen de navigatiebalk en Lucy (Jos, 30 dec); zo is er geen aparte rij voor nodig */
 #app[data-scherm=beeld]>#paneel #hulp{display:contents}
 #app[data-scherm=beeld]>#paneel #hint{--l:clamp(44px,12.2vw,56px);position:absolute;z-index:1;top:calc(var(--l)*-.52);right:calc(clamp(88px,24vw,124px)*.82 + 4px);width:var(--l);height:var(--l);min-height:0;border-radius:50%;background:#fff;box-shadow:0 4px 12px rgba(14,18,80,.32)}
-#app[data-scherm=beeld]>#paneel #hint::before{content:"";position:absolute;inset:-4px;border-radius:50%}
+#app[data-scherm=beeld]>#paneel #hint[aria-expanded=true]{background:var(--diep)}#app[data-scherm=beeld]>#paneel #hint::before{content:"";position:absolute;inset:-4px;border-radius:50%}
 #app[data-scherm=beeld]>#paneel #hint .lampje{width:78%;height:78%}
 #app[data-scherm=beeld]>#paneel:has(#hulp:not([hidden]) #hint){padding-top:30px}
 @media (max-width:350px){#app[data-scherm=beeld]>#paneel #hint{top:-4px}#app[data-scherm=beeld]>#paneel:has(#hulp:not([hidden]) #hint){padding-top:44px}}
@@ -79,3 +79,5 @@
 @media (prefers-reduced-motion:reduce){.sphoi.roep,.sphoi.roep::after,#app.roept[data-scherm=start] #lucky{animation:none}.sphoi.roep::before{animation:none;opacity:.6;transform:scale(1.2)}.sp-fly{display:none}}
 @media (max-height:700px){.sphoi{--k:44px}.sp-top{--ov:-.38}}
 @media (max-height:620px){.splash2{--tus:8px}.sp-top{--mw:100px}}
+
+:root{--bouw:"bouw-c5a03984b9"}
