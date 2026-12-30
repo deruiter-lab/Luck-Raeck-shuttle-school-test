@@ -10,6 +10,7 @@
 
 | Versie | Datum | Test | Live | Wat is er nieuw |
 |---|---|---|---|---|
+| 2.0 test 16 | 30 dec 2026 | ✓ |  | Startscherm: Lucy is groter, met een kloppende knop over haar heen, en groeit na Start door tot de grote Lucy van de begroeting |
 | 2.0 test 15 | 29 dec 2026 | ✓ |  | Lucy praat in de wedstrijd en de trainingen altijd eerst uit; de volgende zin begint pas daarna |
 | 2.0 test 14 | 29 dec 2026 | ✓ |  | Startscherm: Start en de schakelaars staan hoger, met overal precies dezelfde tussenruimte |
 | 2.0 test 13 | 29 dec 2026 | ✓ |  | Geen zwarte plaatjes meer bij de lessen: de plaatjes zitten nu kant-en-klaar in de app |
